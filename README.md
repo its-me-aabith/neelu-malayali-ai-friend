@@ -1,5 +1,5 @@
 # ZELLA — Malayali AI Friend
-Created by Aabith · Version 1.3.1
+Created by Aabith · Version 1.3.2
 
 ## Run cheyyan (simple steps)
 

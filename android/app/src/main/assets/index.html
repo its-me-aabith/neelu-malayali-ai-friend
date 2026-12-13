@@ -334,6 +334,15 @@
   <div class="card set-card" data-setcat="device">
     <b data-i18n="geminiConn">Gemini Connection</b>
     <p id="geminiStatus" class="muted">Status nokkunnu...</p>
+    <label><span data-i18n="apiKey">Gemini API Key</span>
+      <input id="apiKeyInput" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" data-i18n-ph="apiKeyPh" placeholder="Ninte key ivide paste cheyyu"></label>
+    <p class="muted small" id="apiKeyState"></p>
+    <div class="row">
+      <button class="btn primary" id="apiKeySaveBtn" data-i18n="apiKeySave">Key Save Cheyyu</button>
+      <button class="btn soft" id="apiKeyShowBtn" data-i18n="apiKeyShow">Kaanikku</button>
+      <button class="btn soft" id="apiKeyClearBtn" data-i18n="apiKeyClear">Key Remove Cheyyu</button>
+    </div>
+    <p class="muted small" data-i18n="apiKeyHelp">Free key: aistudio.google.com/apikey</p>
     <button class="btn soft" id="geminiTestBtn" data-i18n="testConn">Test Connection</button>
     <p id="geminiTestOut" class="muted small"></p>
   </div>
@@ -402,7 +411,7 @@
   </div>
   <div class="card set-card" data-setcat="feedback">
     <b data-i18n="updateTitle">App Update</b>
-    <p class="muted small"><span data-i18n="versionLabel">Version</span> <b id="versionText">1.3.1</b></p>
+    <p class="muted small"><span data-i18n="versionLabel">Version</span> <b id="versionText">1.3.2</b></p>
     <button class="btn soft" id="updateCheckBtn" data-i18n="checkUpdate">Check for Update</button>
     <p class="muted small" id="updateOut"></p>
   </div>

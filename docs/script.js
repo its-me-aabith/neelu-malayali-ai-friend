@@ -4,7 +4,7 @@
    localStorage "zella-site-lang". First Version only: 28 live V1
    features in 7 category tabs + 1 Coming Soon tab. */
 /* === UPDATE AFTER APK BUILD: version + size strings live HERE === */
-const APK_VERSION = "v1.3.1";
+const APK_VERSION = "v1.3.2";
 const APK_SIZE = "1.8 MB";
 /* Existing download mechanism kept: direct GitHub Release asset. */
 const APK_URL = "https://github.com/its-me-aabith/zella-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
@@ -69,10 +69,22 @@ const I18N = {
   "farming_li4": "Hints are vague mood clues, never direct answers",
   "demo_eyebrow": "// Try It",
   "demo_title": "Chat Demo",
-  "demo_intro": "A tiny offline taste of Zella, in your selected language. The real Zella lives in the app — with memory, voice and Gemini.",
+  "demo_intro": "Chat with Zella in your selected language. Offline demo replies by default — add your own free Gemini API key below for real online replies, here and in the app.",
   "demo_sub": "demo · offline replies",
   "demo_send": "Send",
   "demo_placeholder": "Message Zella...",
+  "key_label": "Gemini API Key (online chat)",
+  "key_ph": "Paste your key here",
+  "key_save": "Save Key", "key_clear": "Remove Key", "key_show": "Show", "key_hide": "Hide",
+  "key_test": "Test Connection",
+  "key_saved": "Key saved in this browser only. Online replies on.",
+  "key_not_saved": "No key saved — offline demo replies only.",
+  "key_help": "Free key: aistudio.google.com/apikey — sign in, Create API key, copy and paste here. The key stays only in your browser and is sent only to Google Gemini. The same key works in the app (Settings).",
+  "key_empty": "Paste a key first.", "key_removed": "Key removed.",
+  "key_testing": "Testing key...", "key_ok": "Gemini connected with your key.",
+  "key_bad": "Key did not work (invalid or blocked). Offline reply given.",
+  "key_quota": "Gemini quota/rate limit reached. Offline reply given.",
+  "key_net": "No internet for Gemini. Offline reply given.",
   "footer_quote": "\"Zella is not just an app,<br><em>she is a friend.</em>\"",
   "footer_line": "ZELLA {version} — Malayali AI Friend · Created by Aabith",
   "license_line": "License: personal, non-commercial use only. No renaming, republishing, or selling. Created by Aabith — credit must remain.",
@@ -514,10 +526,22 @@ const I18N = {
   "farming_li4": "Hints vague mood clues mathram, direct answer orikkalum illa",
   "demo_eyebrow": "// Try Cheyyu",
   "demo_title": "Chat Demo",
-  "demo_intro": "Nee select cheytha bhaashayil Zella-yude cheriya offline taste. Real Zella app-il aanu — memory, voice, Gemini ellaamodu koodi.",
+  "demo_intro": "Select cheytha bhaashayil Zella-yodu chat cheyyu. Default offline demo replies — real online replies-inu thazhe ninte swantham free Gemini API key add cheyyu, ivideyum app-ilum work aakum.",
   "demo_sub": "demo · offline replies",
   "demo_send": "Send",
   "demo_placeholder": "Zella-kku message ayakkuka...",
+  "key_label": "Gemini API Key (online chat)",
+  "key_ph": "Ninte key ivide paste cheyyu",
+  "key_save": "Key Save Cheyyu", "key_clear": "Key Remove Cheyyu", "key_show": "Kaanikku", "key_hide": "Maraykku",
+  "key_test": "Test Connection",
+  "key_saved": "Key ee browser-il mathram save aayi. Online replies on.",
+  "key_not_saved": "Key save cheythittilla — offline demo replies mathram.",
+  "key_help": "Free key: aistudio.google.com/apikey — sign in cheythu Create API key amarthi copy cheythu ivide paste cheyyu. Key ninte browser-il mathram, Google Gemini-kku mathram pokum. Same key app-ilum (Settings) work aakum.",
+  "key_empty": "Aadyam key paste cheyyu.", "key_removed": "Key remove cheythu.",
+  "key_testing": "Key test cheyyunnu...", "key_ok": "Ninte key vechu Gemini connect aayi.",
+  "key_bad": "Key work aayilla (invalid/blocked). Offline reply thannu.",
+  "key_quota": "Gemini quota/rate limit aayi. Offline reply thannu.",
+  "key_net": "Gemini-kku internet illa. Offline reply thannu.",
   "footer_quote": "\"Zella oru app mathram alla,<br><em>aval oru friend aanu.</em>\"",
   "footer_line": "ZELLA {version} — Malayali AI Friend · Undaakkiyathu Aabith",
   "license_line": "License: personal, non-commercial use mathram. Rename, republish, sell cheyyan paadilla. Created by Aabith — credit nilanirthanam.",
@@ -959,10 +983,22 @@ const I18N = {
   "farming_li4": "ഹിന്റുകൾ അവ്യക്തമായ മൂഡ് സൂചനകൾ മാത്രം, നേരിട്ടുള്ള ഉത്തരം ഒരിക്കലുമില്ല",
   "demo_eyebrow": "// ശ്രമിക്കൂ",
   "demo_title": "ചാറ്റ് ഡെമോ",
-  "demo_intro": "നീ തിരഞ്ഞെടുത്ത ഭാഷയിൽ Zella-യുടെ ചെറിയ ഓഫ്‌ലൈൻ രുചി. യഥാർത്ഥ Zella ആപ്പിലാണ് — ഓർമ്മ, ശബ്ദം, Gemini എല്ലാമോട് കൂടി.",
+  "demo_intro": "തിരഞ്ഞെടുത്ത ഭാഷയിൽ Zella-യോട് ചാറ്റ് ചെയ്യൂ. സ്ഥിരമായി ഓഫ്‌ലൈൻ ഡെമോ മറുപടികൾ — യഥാർത്ഥ ഓൺലൈൻ മറുപടികൾക്ക് താഴെ നിങ്ങളുടെ സൗജന്യ Gemini API കീ ചേർക്കൂ, ഇവിടെയും ആപ്പിലും പ്രവർത്തിക്കും.",
   "demo_sub": "ഡെമോ · ഓഫ്‌ലൈൻ മറുപടികൾ",
   "demo_send": "അയക്കൂ",
   "demo_placeholder": "Zella-യ്ക്ക് മെസ്സേജ് അയക്കൂ...",
+  "key_label": "Gemini API കീ (ഓൺലൈൻ ചാറ്റ്)",
+  "key_ph": "നിങ്ങളുടെ കീ ഇവിടെ ഒട്ടിക്കൂ",
+  "key_save": "കീ സേവ് ചെയ്യൂ", "key_clear": "കീ നീക്കൂ", "key_show": "കാണിക്കൂ", "key_hide": "മറയ്ക്കൂ",
+  "key_test": "കണക്ഷൻ പരിശോധിക്കൂ",
+  "key_saved": "കീ ഈ ബ്രൗസറിൽ മാത്രം സേവ് ചെയ്തു. ഓൺലൈൻ മറുപടികൾ ഓൺ.",
+  "key_not_saved": "കീ സേവ് ചെയ്തിട്ടില്ല — ഓഫ്‌ലൈൻ ഡെമോ മറുപടികൾ മാത്രം.",
+  "key_help": "സൗജന്യ കീ: aistudio.google.com/apikey — സൈൻ ഇൻ ചെയ്ത് Create API key അമർത്തി കോപ്പി ചെയ്ത് ഇവിടെ ഒട്ടിക്കൂ. കീ നിങ്ങളുടെ ബ്രൗസറിൽ മാത്രം, Google Gemini-ക്ക് മാത്രം പോകും. അതേ കീ ആപ്പിലും (ക്രമീകരണങ്ങൾ) പ്രവർത്തിക്കും.",
+  "key_empty": "ആദ്യം കീ ഒട്ടിക്കൂ.", "key_removed": "കീ നീക്കി.",
+  "key_testing": "കീ പരിശോധിക്കുന്നു...", "key_ok": "നിങ്ങളുടെ കീ ഉപയോഗിച്ച് Gemini കണക്ട് ആയി.",
+  "key_bad": "കീ പ്രവർത്തിച്ചില്ല (അസാധു/തടഞ്ഞു). ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
+  "key_quota": "Gemini ക്വാട്ട/റേറ്റ് ലിമിറ്റ് എത്തി. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
+  "key_net": "Gemini-ക്ക് ഇന്റർനെറ്റ് ഇല്ല. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
   "footer_quote": "\"Zella ഒരു ആപ്പ് മാത്രമല്ല,<br><em>അവൾ ഒരു ഫ്രണ്ട് ആണ്.</em>\"",
   "footer_line": "ZELLA {version} — മലയാളി AI ഫ്രണ്ട് · ഉണ്ടാക്കിയത് Aabith",
   "license_line": "ലൈസൻസ്: വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം മാത്രം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. Created by Aabith — ക്രെഡിറ്റ് നിലനിർത്തണം.",
@@ -1482,13 +1518,74 @@ function resetDemo() {
       setTimeout(() => addMsg(demoReply(chip.textContent, lang), "zella"), 450); };
   });
 }
-$("#demoForm").onsubmit = (e) => {
+
+/* ---------- user's own Gemini API key (website demo, v1.3.2) ----------
+   Key only in this browser's localStorage, sent only to Google. */
+const SITE_KEY_LS = "zella_gemini_key";
+const siteKey = () => { try { return (localStorage.getItem(SITE_KEY_LS) || "").trim(); } catch { return ""; } };
+function renderSiteKey() {
+  const t = I18N[lang];
+  const inp = $("#siteApiKey"); if (!inp) return;
+  inp.placeholder = t.key_ph;
+  if (document.activeElement !== inp) inp.value = "";
+  $("#siteKeyState").textContent = siteKey() ? t.key_saved : t.key_not_saved;
+  $("#siteKeyShow").textContent = inp.type === "password" ? t.key_show : t.key_hide;
+}
+async function siteGemini(text) {
+  const key = siteKey(); if (!key) return { error: "nokey" };
+  const langName = lang === "ml" ? "Malayalam script" : lang === "mg" ? "Manglish (Malayalam in Roman script)" : "English";
+  const sys = "You are Zella, a friendly Malayali AI friend created by Aabith. Reply in " + langName +
+    ", short and natural. Never explain emojis. Safe and family friendly.";
+  for (const model of ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]) {
+    try {
+      const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent", {
+        method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+        body: JSON.stringify({ system_instruction: { parts: [{ text: sys }] },
+          contents: [{ role: "user", parts: [{ text }] }],
+          generationConfig: { temperature: 0.8, maxOutputTokens: 400 } }) });
+      if (r.status === 429) return { error: "key_quota" };
+      if ([400,401,403].includes(r.status)) return { error: "key_bad" };
+      if (!r.ok) continue;
+      const d = await r.json();
+      const out = ((d.candidates || [])[0]?.content?.parts || []).map((x) => x.text || "").join("").trim();
+      if (out) return { reply: out };
+    } catch { return { error: "key_net" }; }
+  }
+  return { error: "key_bad" };
+}
+$("#siteKeySave").onclick = () => {
+  const v = $("#siteApiKey").value.trim(), t = I18N[lang];
+  if (!v) { $("#siteKeyOut").textContent = t.key_empty; return; }
+  try { localStorage.setItem(SITE_KEY_LS, v); } catch {}
+  $("#siteApiKey").value = ""; $("#siteApiKey").type = "password";
+  $("#siteKeyOut").textContent = t.key_saved; renderSiteKey();
+};
+$("#siteKeyClear").onclick = () => {
+  try { localStorage.removeItem(SITE_KEY_LS); } catch {}
+  $("#siteApiKey").value = ""; $("#siteKeyOut").textContent = I18N[lang].key_removed; renderSiteKey();
+};
+$("#siteKeyShow").onclick = () => {
+  const inp = $("#siteApiKey"); inp.type = inp.type === "password" ? "text" : "password"; renderSiteKey();
+};
+$("#siteKeyTest").onclick = async () => {
+  const t = I18N[lang];
+  if (!siteKey()) { $("#siteKeyOut").textContent = t.key_not_saved; return; }
+  $("#siteKeyOut").textContent = t.key_testing;
+  const g = await siteGemini("Hai ennu mathram parayu");
+  $("#siteKeyOut").textContent = g.reply ? t.key_ok + " Reply: " + g.reply : t[g.error] || t.key_bad;
+};
+$("#demoForm").onsubmit = async (e) => {
   e.preventDefault();
   const input = $("#demoInput");
   const text = input.value.trim();
   if (!text) return;
   input.value = "";
   addMsg(text, "user");
+  if (siteKey()) {
+    const g = await siteGemini(text);
+    if (g.reply) { addMsg(g.reply, "zella"); return; }
+    $("#siteKeyOut").textContent = I18N[lang][g.error] || I18N[lang].key_bad;
+  }
   setTimeout(() => addMsg(demoReply(text, lang), "zella"), 450);
 };
 
@@ -1543,6 +1640,7 @@ function applyLang(next) {
     if (typeof v === "string") el.innerHTML = fillVer(v);
   });
   $("#demoInput").placeholder = t.demo_placeholder;
+  renderSiteKey();
   $("#suggName").placeholder = t.sugg_name_placeholder;
   $("#suggText").placeholder = t.sugg_text_placeholder;
 

@@ -36,7 +36,7 @@ function applyGraphics(level) {
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const KEY = "zella2_state";
-const APP_VERSION = "1.3.1";
+const APP_VERSION = "1.3.2";
 const avatarSrc = () => window.ZELLA_AVATAR || (window.ZELLA_ANDROID ? "static/zella-avatar.jpg" : "/static/zella-avatar.jpg");
 const LEVELS = [
   { lv: 1, name: "New", xp: 0 }, { lv: 2, name: "Friend", xp: 150 },
@@ -258,6 +258,22 @@ voiceSpeed:["Voice Speed","Voice Speed","ശബ്ദ വേഗത","आवा�
 musicNote:["Music volume and click sounds are in the Music / Appearance cards below.","Music volume-um click sounds-um thazhe Music / Appearance cards-il undu.","സംഗീത വോളിയവും ക്ലിക്ക് ശബ്ദങ്ങളും താഴെയുള്ള കാർഡുകളിൽ ഉണ്ട്.","संगीत वॉल्यूम और क्लिक ध्वनि नीचे के कार्ड में हैं।","இசை ஒலியளவும் கிளிக் ஒலிகளும் கீழே உள்ள அட்டைகளில் உள்ளன."],
 geminiConn:["Gemini Connection","Gemini Connection","Gemini കണക്ഷൻ","Gemini कनेक्शन","Gemini இணைப்பு"],
 testConn:["Test Connection","Test Connection","കണക്ഷൻ പരിശോധിക്കൂ","कनेक्शन जाँचें","இணைப்பைச் சோதி"],
+apiKey:["Gemini API Key","Gemini API Key","Gemini API കീ","Gemini API कुंजी","Gemini API விசை"],
+apiKeyPh:["Paste your key here","Ninte key ivide paste cheyyu","നിങ്ങളുടെ കീ ഇവിടെ ഒട്ടിക്കൂ","अपनी कुंजी यहाँ चिपकाएँ","உங்கள் விசையை இங்கே ஒட்டவும்"],
+apiKeySave:["Save Key","Key Save Cheyyu","കീ സേവ് ചെയ്യൂ","कुंजी सेव करें","விசையைச் சேமி"],
+apiKeyClear:["Remove Key","Key Remove Cheyyu","കീ നീക്കൂ","कुंजी हटाएँ","விசையை நீக்கு"],
+apiKeyShow:["Show","Kaanikku","കാണിക്കൂ","दिखाएँ","காட்டு"],
+apiKeyHide:["Hide","Maraykku","മറയ്ക്കൂ","छिपाएँ","மறை"],
+apiKeySaved:["Key saved on this device only.","Key ee device-il mathram save aayi.","കീ ഈ ഉപകരണത്തിൽ മാത്രം സേവ് ചെയ്തു.","कुंजी केवल इस डिवाइस पर सेव है।","விசை இந்த சாதனத்தில் மட்டும் சேமிக்கப்பட்டது."],
+apiKeyNotSaved:["No key saved. Offline mode only.","Key save cheythittilla. Offline mode mathram.","കീ സേവ് ചെയ്തിട്ടില്ല. ഓഫ്‌ലൈൻ മോഡ് മാത്രം.","कोई कुंजी सेव नहीं। केवल ऑफ़लाइन मोड।","விசை சேமிக்கப்படவில்லை. ஆஃப்லைன் முறை மட்டும்."],
+apiKeyHelp:["Free key: aistudio.google.com/apikey — sign in, Create API key, copy and paste here. The key stays only on your phone/browser, is never in backup files, and is sent only to Google Gemini.","Free key: aistudio.google.com/apikey — sign in cheythu Create API key amarthi copy cheythu ivide paste cheyyu. Key ninte phone/browser-il mathram, backup file-il varilla, Google Gemini-kku mathram pokum.","സൗജന്യ കീ: aistudio.google.com/apikey — സൈൻ ഇൻ ചെയ്ത് Create API key അമർത്തി കോപ്പി ചെയ്ത് ഇവിടെ ഒട്ടിക്കൂ. കീ നിങ്ങളുടെ ഫോൺ/ബ്രൗസറിൽ മാത്രം, ബാക്കപ്പിൽ വരില്ല, Google Gemini-ക്ക് മാത്രം പോകും.","मुफ़्त कुंजी: aistudio.google.com/apikey — साइन इन करके Create API key दबाएँ, कॉपी करके यहाँ चिपकाएँ। कुंजी केवल आपके फ़ोन/ब्राउज़र में रहती है।","இலவச விசை: aistudio.google.com/apikey — உள்நுழைந்து Create API key அழுத்தி நகலெடுத்து இங்கே ஒட்டவும். விசை உங்கள் தொலைபேசி/உலாவியில் மட்டும் இருக்கும்."],
+apiKeyEmpty:["Paste a key first.","Aadyam key paste cheyyu.","ആദ്യം കീ ഒട്ടിക്കൂ.","पहले कुंजी चिपकाएँ।","முதலில் விசையை ஒட்டவும்."],
+apiKeyRemoved:["Key removed.","Key remove cheythu.","കീ നീക്കി.","कुंजी हटाई गई।","விசை நீக்கப்பட்டது."],
+apiKeyTesting:["Testing key...","Key test cheyyunnu...","കീ പരിശോധിക്കുന്നു...","कुंजी जाँच रहे हैं...","விசையைச் சோதிக்கிறது..."],
+apiKeyOk:["Gemini connected with your key.","Ninte key vechu Gemini connect aayi.","നിങ്ങളുടെ കീ ഉപയോഗിച്ച് Gemini കണക്ട് ആയി.","आपकी कुंजी से Gemini जुड़ गया।","உங்கள் விசையுடன் Gemini இணைந்தது."],
+apiKeyBad:["Key did not work (invalid or blocked). Offline reply given.","Key work aayilla (invalid/blocked). Offline reply thannu.","കീ പ്രവർത്തിച്ചില്ല (അസാധു/തടഞ്ഞു). ഓഫ്‌ലൈൻ മറുപടി നൽകി.","कुंजी काम नहीं की। ऑफ़लाइन जवाब दिया।","விசை வேலை செய்யவில்லை. ஆஃப்லைன் பதில் தந்தது."],
+apiKeyQuota:["Gemini quota/rate limit reached. Offline reply given.","Gemini quota/rate limit aayi. Offline reply thannu.","Gemini ക്വാട്ട/റേറ്റ് ലിമിറ്റ് എത്തി. ഓഫ്‌ലൈൻ മറുപടി നൽകി.","Gemini सीमा पूरी हुई। ऑफ़लाइन जवाब दिया।","Gemini வரம்பு எட்டியது. ஆஃப்லைன் பதில் தந்தது."],
+apiKeyNet:["No internet for Gemini. Offline reply given.","Gemini-kku internet illa. Offline reply thannu.","Gemini-ക്ക് ഇന്റർനെറ്റ് ഇല്ല. ഓഫ്‌ലൈൻ മറുപടി നൽകി.","Gemini के लिए इंटरनेट नहीं। ऑफ़लाइन जवाब दिया।","Gemini-க்கு இணையம் இல்லை. ஆஃப்லைன் பதில் தந்தது."],
 appearance:["Appearance","Appearance","രൂപം","रूप","தோற்றம்"],
 darkMode:["Dark Mode","Dark Mode","ഡാർക്ക് മോഡ്","डार्क मोड","இருண்ட பயன்முறை"],
 chatColour:["Chat Colour","Chat Colour","ചാറ്റ് നിറം","चैट रंग","சாட் நிறம்"],
@@ -277,7 +293,7 @@ clearChat:["Clear Chat","Clear Chat","ചാറ്റ് മായ്ക്ക�
 clearAllData:["Clear All Data","Clear All Data","എല്ലാ ഡാറ്റയും മായ്ക്കൂ","सारा डेटा साफ़ करें","எல்லா தரவையும் அழி"],
 dataNote:["Profile, chat and memory stay only on this device.","Profile, chat, memory ellaam ee device-il mathram.","പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ എല്ലാം ഈ ഉപകരണത്തിൽ മാത്രം.","प्रोफ़ाइल, चैट और यादें केवल इस डिवाइस पर रहती हैं।","சுயவிவரம், சாட், நினைவு எல்லாம் இந்த சாதனத்தில் மட்டுமே."],
 aboutTitle:["Info / Credits / About","Info / Credits / About","വിവരങ്ങൾ / ക്രെഡിറ്റ്സ് / കുറിച്ച്","जानकारी / क्रेडिट / बारे में","தகவல் / கிரெடிட்ஸ் / பற்றி"],
-aboutText:["ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.1 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.1 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.1 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","ZELLA — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.1 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","ZELLA — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.1 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
+aboutText:["ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.2 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.2 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.2 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","ZELLA — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.2 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","ZELLA — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.2 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
 followCreator:["Follow Creator","Follow Creator","സ്രഷ്ടാവിനെ ഫോളോ ചെയ്യൂ","निर्माता को फॉलो करें","உருவாக்கியவரைப் பின்தொடர்"],
 viewLicense:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
 creatorLine:["Creator @its.me_aabith_","Creator @its.me_aabith_","സ്രഷ്ടാവ് @its.me_aabith_","निर्माता @its.me_aabith_","உருவாக்கியவர் @its.me_aabith_"],
@@ -1153,7 +1169,7 @@ $("#clearChatBtn").onclick = () => confirmModal("Clear Chat", "Ella chat history
 });
 $("#clearDataBtn").onclick = () => confirmModal("Clear All Data",
   "Profile, XP, chat, memory ellaam delete aakum. Sure aano?", "Yes, delete all", () => {
-    localStorage.removeItem(KEY); location.reload();
+    localStorage.removeItem(KEY); try { localStorage.removeItem("zella_gemini_key"); } catch {} location.reload();
   });
 
 /* ---------- care system ---------- */
@@ -1643,21 +1659,68 @@ async function wikiText(topic) {
   } catch { return t("wikiNet"); }
 }
 
-/* ---------- Gemini status ---------- */
+/* ---------- Gemini status + user's own API key (v1.3.2) ----------
+   Key lives ONLY in this device/browser localStorage under its own
+   entry (not in state S, so backup export never contains it) and is
+   sent only to Google Gemini. Never log or display the full key. */
+const GEMINI_KEY_LS = "zella_gemini_key";
+const geminiKey = () => { try { return (localStorage.getItem(GEMINI_KEY_LS) || "").trim(); } catch { return ""; } };
+function renderApiKeyUI() {
+  const inp = $("#apiKeyInput"), st = $("#apiKeyState");
+  if (inp && document.activeElement !== inp) inp.value = "";
+  if (st) st.textContent = geminiKey() ? t("apiKeySaved") : t("apiKeyNotSaved");
+}
 function setGeminiStatus(state, detail) {
   geminiLabel = state === "connected" ? "Gemini Connected" :
-    state === "error" ? "Gemini Error" : "Offline Mode";
+    state === "error" ? "Gemini Error" :
+    state === "keysaved" ? "Gemini Key Saved" : "Offline Mode";
   const cs = $("#chatStatus"); if (cs && !speaking) cs.textContent = "● " + geminiLabel;
   const gs = $("#geminiStatus");
   if (gs) gs.textContent = geminiLabel + (detail ? " — " + detail : "") +
-    (state === "offline" ? " (.env-il GEMINI_API_KEY add cheythu server restart cheyyu)" : "");
+    (state === "offline" ? " (" + t("apiKeyNotSaved") + ")" : "");
+  renderApiKeyUI();
 }
 async function refreshGeminiStatus() {
+  if (geminiKey()) { setGeminiStatus("keysaved"); return { gemini_configured: true, own_key: true }; }
   try {
     const d = await (await fetch("/api/status")).json();
     setGeminiStatus(d.gemini_configured ? "connected" : "offline", d.model ? "model: " + d.model : "");
     return d;
-  } catch { setGeminiStatus("error", "server connect aayilla"); return null; }
+  } catch { setGeminiStatus("offline"); return null; }
+}
+const GEMINI_MODELS_132 = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"];
+async function geminiDirect132(text, history) {
+  const key = geminiKey();
+  if (!key) return { error: "nokey" };
+  const langName = lang() === "ml" ? "Malayalam script" : lang() === "en" ? "English" : "Manglish (Malayalam in Roman script)";
+  const sys = "You are Zella, a friendly Malayali AI friend created by Aabith. The user's name is " +
+    (userName() || "friend") + ". Reply in " + langName + ", short and natural like a friend. " +
+    "Never read or explain emojis. Safe and family friendly. If you do not know, say so honestly.";
+  const contents = (history || []).filter((h) => h && h.text).slice(-8).map((h) => ({
+    role: h.role === "user" ? "user" : "model", parts: [{ text: String(h.text).slice(0, 1000) }] }));
+  contents.push({ role: "user", parts: [{ text }] });
+  let lastErr = "net";
+  for (const model of GEMINI_MODELS_132) {
+    try {
+      const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+        body: JSON.stringify({ system_instruction: { parts: [{ text: sys }] }, contents,
+          generationConfig: { temperature: 0.8, maxOutputTokens: 400 } }) });
+      if (r.status === 429) return { error: "quota" };
+      if (r.status === 400 || r.status === 401 || r.status === 403) return { error: "badkey" };
+      if (!r.ok) { lastErr = "http" + r.status; continue; }
+      const d = await r.json();
+      const out = ((d.candidates || [])[0]?.content?.parts || []).map((p) => p.text || "").join("").trim();
+      if (out) return { reply: out, model };
+      lastErr = "empty";
+    } catch { return { error: "net" }; }
+  }
+  return { error: lastErr };
+}
+function geminiErrorToast132(err) {
+  const k = err === "quota" ? "apiKeyQuota" : err === "net" ? "apiKeyNet" : "apiKeyBad";
+  setGeminiStatus("error", t(k)); toast(t(k));
 }
 
 /* ---------- send flow ---------- */
@@ -1675,7 +1738,12 @@ async function sendMessageBase110(text, speakReply = true, displayText = null) {
   $("#messages").appendChild(typing); window.scrollTo(0, document.body.scrollHeight);
   const started = Date.now();
   let reply = await handleCommand(text);
-  if (reply === null) {
+  if (reply === null && geminiKey()) {
+    const c = activeChat();
+    const g = await geminiDirect132(text, c.msgs.slice(-9, -1));
+    if (g.reply) { reply = g.reply; setGeminiStatus("connected", g.model || ""); }
+    else { geminiErrorToast132(g.error); reply = variedFallback110(); }
+  } else if (reply === null) {
     try {
       const c = activeChat();
       const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" },
@@ -1851,14 +1919,40 @@ $("#voiceOnToggle").onchange = (e) => {
   if (!e.target.checked) speechSynthesis.cancel();
   toast(t(e.target.checked ? "voiceOn" : "voiceOff"));
 };
+$("#apiKeySaveBtn").onclick = () => {
+  const v = $("#apiKeyInput").value.trim();
+  if (!v) { toast(t("apiKeyEmpty")); return; }
+  try { localStorage.setItem(GEMINI_KEY_LS, v); } catch {}
+  $("#apiKeyInput").value = ""; $("#apiKeyInput").type = "password";
+  $("#apiKeyShowBtn").textContent = t("apiKeyShow");
+  setGeminiStatus("keysaved"); toast(t("apiKeySaved"));
+};
+$("#apiKeyClearBtn").onclick = () => {
+  try { localStorage.removeItem(GEMINI_KEY_LS); } catch {}
+  $("#apiKeyInput").value = "";
+  setGeminiStatus("offline"); toast(t("apiKeyRemoved"));
+};
+$("#apiKeyShowBtn").onclick = () => {
+  const inp = $("#apiKeyInput");
+  const show = inp.type === "password";
+  inp.type = show ? "text" : "password";
+  $("#apiKeyShowBtn").textContent = t(show ? "apiKeyHide" : "apiKeyShow");
+};
 $("#geminiTestBtn").onclick = async () => {
-  $("#geminiTestOut").textContent = "Test cheyyunnu...";
+  $("#geminiTestOut").textContent = t("apiKeyTesting");
+  if (geminiKey()) {
+    const g = await geminiDirect132("Hai ennu mathram parayu", []);
+    if (g.reply) { setGeminiStatus("connected", g.model || "");
+      $("#geminiTestOut").textContent = t("apiKeyOk") + " Reply: " + g.reply; }
+    else { geminiErrorToast132(g.error); $("#geminiTestOut").textContent =
+      t(g.error === "quota" ? "apiKeyQuota" : g.error === "net" ? "apiKeyNet" : "apiKeyBad"); }
+    return;
+  }
   try {
     const d = await (await fetch("/api/gemini/test")).json();
     if (d.ok) { setGeminiStatus("connected", d.model || ""); $("#geminiTestOut").textContent = "Gemini Connected. Reply: " + (d.reply || ""); }
-    else { setGeminiStatus(d.error && d.error.includes(".env") ? "offline" : "error", d.error || "");
-      $("#geminiTestOut").textContent = "Gemini connect aayilla: " + (d.error || "unknown error"); }
-  } catch { setGeminiStatus("error", "server connect aayilla"); $("#geminiTestOut").textContent = "Server connect aayilla."; }
+    else { setGeminiStatus("offline", ""); $("#geminiTestOut").textContent = t("apiKeyNotSaved"); }
+  } catch { setGeminiStatus("offline", ""); $("#geminiTestOut").textContent = t("apiKeyNotSaved"); }
 };
 
 /* call / video mock */

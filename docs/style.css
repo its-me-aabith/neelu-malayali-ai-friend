@@ -194,3 +194,8 @@ footer .safe-line{margin-top:.5rem}
 #download .apk-box{align-items:flex-start}
 .apk-box .muted{max-width:720px}
 @media(max-width:760px){.tabbar{border-radius:22px;top:60px}.tab-btn{padding:.5rem .8rem;font-size:.85rem}}
+.demo-key{padding:0 1.2rem 1.2rem;border-top:1px solid var(--border);padding-top:1rem}
+.demo-key label{display:block;font-weight:600;margin-bottom:.5rem}
+.demo-key input{width:100%;box-sizing:border-box;margin-top:.4rem;padding:.8rem 1.1rem;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:1rem;outline:none}
+.demo-key input:focus{border-color:var(--pink)}
+.demo-key-btns{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}
