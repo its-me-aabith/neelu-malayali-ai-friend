@@ -382,3 +382,42 @@ body.chat-open #app{flex:1 1 auto;min-height:0;width:100%;padding:.5rem 1rem 0}
 #scrollBottomBtn:hover{border-color:var(--primary)}
 #scrollBottomBtn .ic{margin:0}
 #scrollBottomBtn .ic svg{width:24px;height:24px}
+
+/* ================= v1.3.4 =================
+   Chat overlap root cause: #messages is a flex column; its children
+   (.msg/.typing) had the default flex-shrink:1, so once messages filled
+   the column they were squeezed below their content height and bubbles,
+   timestamps and Copy/Retry overlapped. Children must never shrink. */
+#messages>*{flex:0 0 auto}
+.msg,.typing,.lang-chips{flex:none;position:relative}
+.msg-text{display:block;overflow-wrap:anywhere}
+.msg .time{display:flex;justify-content:flex-end;align-items:center;gap:.25rem}
+.msg .time .ic{margin:0}.msg .time .ic svg{width:13px;height:13px}
+.msg-actions{flex-wrap:wrap}
+.msg-reactions{display:flex}
+/* floating avatar: small, edge-docked, JS positions it (persisted);
+   bubble/tip are JS-positioned next to it and clamped to the viewport */
+#floatAvatar{width:46px;height:46px;z-index:34;opacity:.96}
+#floatBubble,#floatTip{position:fixed;z-index:86;max-width:min(300px,calc(100vw - 16px));
+  max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box}
+/* keyboard open: bottom tab bar + floating avatar hide, composer fixed */
+body.kb-open #bottomNav{display:none!important}
+body.kb-open #floatAvatar,body.kb-open #floatBubble,body.kb-open #floatTip{display:none!important}
+body.chat-open.kb-open #screen-chat{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+body.chat-open.kb-open #scrollBottomBtn{bottom:calc(82px + env(safe-area-inset-bottom))}
+/* toast always inside viewport, above nav/keyboard */
+#toast{bottom:calc(118px + env(safe-area-inset-bottom));max-width:min(92vw,520px);
+  max-height:40dvh;overflow:auto;box-sizing:border-box;overflow-wrap:anywhere}
+body.kb-open #toast{bottom:calc(16px + var(--kb-inset,0px) + env(safe-area-inset-bottom))}
+/* wake banner: fully in viewport, close button visible */
+#wakeBanner{max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box}
+#wakeCloseBtn{position:absolute;top:8px;right:8px;width:36px;height:36px;z-index:2}
+#wakeBanner{padding-top:1.2rem}
+/* bottom padding so nav never covers last content (Recent Chat, download) */
+#app{padding-bottom:calc(148px + env(safe-area-inset-bottom))}
+.screen{padding-bottom:1.6rem}
+#webDownloadCard{margin-bottom:1rem}
+/* games: 6 buttons wrap cleanly */
+.game-row{flex-wrap:wrap}
+.game-row .btn{flex:1 1 30%;white-space:normal}
+@media(max-width:560px){.game-row .btn{flex:1 1 45%}}

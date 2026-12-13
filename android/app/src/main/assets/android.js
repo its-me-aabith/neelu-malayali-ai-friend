@@ -348,7 +348,7 @@
         var title = "ZELLA Android feedback" + (rating ? " - " + rating + "/5 stars" : "");
         var body = "Rating: " + (rating ? rating + "/5" : "not given") +
           "\n\nFeedback:\n" + (text || "(no text)") +
-          "\n\nSent from ZELLA Android app v" + ((window.AndroidBridge && AndroidBridge.appVersion && AndroidBridge.appVersion()) || "1.3.3") + " (offline APK). Created by Aabith.";
+          "\n\nSent from ZELLA Android app v" + ((window.AndroidBridge && AndroidBridge.appVersion && AndroidBridge.appVersion()) || "1.3.4") + " (offline APK). Created by Aabith.";
         var url = "https://github.com/its-me-aabith/zella-malayali-ai-friend/issues/new?title=" +
           encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
         window.open(url, "_blank");

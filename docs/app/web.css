@@ -1,8 +1,8 @@
-/* ZELLA web mode (v1.3.3) — Created by Aabith.
+/* ZELLA web mode (v1.3.4) — Created by Aabith.
    Loaded after style.css in docs/app/ only. Same dark pink-purple
    glass theme; this file only adds web adjustments + web-only UI.
    Chat layout (fixed composer, #messages scrolls alone, down-arrow
-   only when scrolled up) is the shared v1.3.3 implementation in
+   only when scrolled up) is the shared v1.3.4 implementation in
    style.css/app.js (body.chat-open). */
 
 /* typing box pinned at the bottom of the chat column, above the
@@ -37,3 +37,9 @@ body.chat-open #webLimitPopup{bottom:calc(176px + env(safe-area-inset-bottom) + 
 
 /* ---------- settings Android download card ---------- */
 #webDownloadCard .btn{text-align:center;text-decoration:none;display:inline-block}
+
+/* v1.3.4: download popup fully in viewport, close visible */
+#webLimitPopup{max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box}
+#webLimitPopup .row{flex-wrap:wrap}
+#webLimitPopup .btn{flex:1 1 140px}
+body.kb-open #webLimitPopup{bottom:calc(16px + var(--kb-inset,0px))}

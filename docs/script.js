@@ -4,8 +4,8 @@
    localStorage "zella-site-lang". First Version only: 28 live V1
    features in 7 category tabs + 1 Coming Soon tab. */
 /* === UPDATE AFTER APK BUILD: version + size strings live HERE === */
-const APK_VERSION = "v1.3.3";
-const APK_SIZE = "1.8 MB";
+const APK_VERSION = "v1.3.4";
+const APK_SIZE = "1.9 MB";
 /* Existing download mechanism kept: direct GitHub Release asset. */
 const APK_URL = "https://github.com/its-me-aabith/zella-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
 const I18N = {
@@ -52,7 +52,7 @@ const I18N = {
   "creator_p": "Visual creator and video editor behind cinema edits, typography and posters. He built Zella so a Malayali could have an AI friend who speaks his language, remembers him, and grows with him — offline as a care game, online as a smart assistant.",
   "github_repo": "GitHub Repo",
   "whats_new_title": "What's new in {version}",
-  "whats_new_text": "Use Zella in your browser now: the full web app (chat, care, levels, Brain memory, voice) opens from the Use Zella button, with your own Gemini key carried over from this site. First Version Core Friend: category tabs, care and 4 levels, chat with copy/retry/swipe/reactions, live-feeling check-ins, and Graphics Low/Medium/High for low-RAM phones.",
+  "whats_new_text": "Chat overlap fixed, floating avatar bubble follows her, keyboard hides the tab bar, Gemini key errors are now specific, Word Chain / Movie Guess / Number Puzzle are playable, password-encrypted backup, and the web app can be added to your home screen. First Version Core Friend — Created by Aabith.",
   "tutorial_title": "Install Zella from GitHub (Web Version)",
   "voice_cmd_title": "Commands to try — voice or text",
   "voice_cmd_note": "Say it or type it — app controls work both ways. Tap the mic, speak in Manglish or Malayalam, check the text, then send.",
@@ -87,6 +87,12 @@ const I18N = {
   "key_bad": "Key did not work (invalid or blocked). Offline reply given.",
   "key_quota": "Gemini quota/rate limit reached. Offline reply given.",
   "key_net": "No internet for Gemini. Offline reply given.",
+  "key_invalid": "ആ API കീ അസാധുവാണ്. aistudio.google.com/apikey-ൽ നിന്ന് മുഴുവൻ കീ വീണ്ടും പകർത്തൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
+  "key_not_enabled": "ആ കീ/പ്രോജക്റ്റിന് Gemini API പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ല, അല്ലെങ്കിൽ കീ നിയന്ത്രിതമാണ്. Generative Language API പ്രവർത്തനക്ഷമമാക്കി വീണ്ടും ശ്രമിക്കൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
+  "key_model": "ആ കീക്ക് Gemini മോഡൽ കണ്ടെത്തിയില്ല. Test Connection ശ്രമിക്കൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
+  "key_invalid": "That API key is invalid. Copy the full key again from aistudio.google.com/apikey. Offline reply given.",
+  "key_not_enabled": "Gemini API is not enabled for that key/project, or the key is restricted. Enable the Generative Language API, then try again. Offline reply given.",
+  "key_model": "Gemini model not found for that key. Try Test Connection. Offline reply given.",
   "footer_quote": "\"Zella is not just an app,<br><em>she is a friend.</em>\"",
   "footer_line": "ZELLA {version} — Malayali AI Friend · Created by Aabith",
   "license_line": "License: personal, non-commercial use only. No renaming, republishing, or selling. Created by Aabith — credit must remain.",
@@ -236,6 +242,18 @@ const I18N = {
    [
     "Reaction Test",
     "Wait for green, then tap as fast as you can. Too early and you restart."
+   ],
+   [
+    "Word Chain",
+    "Zella says a word — you reply with a word starting with its last letter."
+   ],
+   [
+    "Movie Guess",
+    "Guess the Malayalam movie from Zella's clues."
+   ],
+   [
+    "Number Puzzle",
+    "Find the pattern and say what number comes next."
    ]
   ],
   "demo_chips": [
@@ -438,10 +456,6 @@ const I18N = {
       "Safe, family-friendly roleplay — clean stories and scenes only. 18+ content stays restricted."
      ],
      [
-      "Hindi & Tamil",
-      "More languages beyond Manglish, Malayalam and English."
-     ],
-     [
       "More Levels & Extra Games",
       "New levels, new unlocks and extra games in monthly feature updates."
      ]
@@ -511,7 +525,7 @@ const I18N = {
   "creator_p": "Cinema edits, typography, posters ennivayude pinnile visual creator-um video editor-um aanu Aabith. Oru Malayalikku avante bhaashayil samsaarikkunna, avane orkkunna, avanodu koode valarunna oru AI friend venam ennu karuthi aanu avan Zella-ye undaakkiyathu — offline-il care game aayi, online-il smart assistant aayi.",
   "github_repo": "GitHub Repo",
   "whats_new_title": "{version}-il puthiyathu enthellam",
-  "whats_new_text": "Ippo browser-il thanne Zella use cheyyam: Use Zella button-il ninnu full web app (chat, care, levels, Brain memory, voice) thurakkum, ee site-il save cheytha Gemini key avideyum work aakum. First Version Core Friend: category tabs, care-um 4 levels-um, copy/retry/swipe/reactions ulla chat, live-feeling check-ins, low-RAM phone-inu Graphics Low/Medium/High.",
+  "whats_new_text": "Chat overlap fix aayi, floating avatar bubble avalude koode neengum, keyboard varumbol tab bar marayum, Gemini key errors ippo clear aayi parayum, Word Chain / Movie Guess / Number Puzzle kalikkam, password-encrypted backup, web app home screen-ilekku add cheyyam. First Version Core Friend — Created by Aabith.",
   "tutorial_title": "GitHub-il Ninnu Zella Install Cheyyu (Web Version)",
   "voice_cmd_title": "Try cheyyenda commands — voice allenkil text",
   "voice_cmd_note": "Parayaam allenkil type cheyyaam — app controls randu vazhiyum work cheyyum. Mic tap cheyyu, Manglish-ilo Malayalam-ilo samsaarikkuka, text check cheythu send cheyyu.",
@@ -546,6 +560,9 @@ const I18N = {
   "key_bad": "Key work aayilla (invalid/blocked). Offline reply thannu.",
   "key_quota": "Gemini quota/rate limit aayi. Offline reply thannu.",
   "key_net": "Gemini-kku internet illa. Offline reply thannu.",
+  "key_invalid": "Aa API key invalid aanu. aistudio.google.com/apikey-il ninnu full key veendum copy cheyyu. Offline reply thannu.",
+  "key_not_enabled": "Aa key/project-inu Gemini API enable cheythittilla, allenkil key restricted aanu. Generative Language API enable cheythu veendum try cheyyu. Offline reply thannu.",
+  "key_model": "Aa key-kku Gemini model kandilla. Test Connection try cheyyu. Offline reply thannu.",
   "footer_quote": "\"Zella oru app mathram alla,<br><em>aval oru friend aanu.</em>\"",
   "footer_line": "ZELLA {version} — Malayali AI Friend · Undaakkiyathu Aabith",
   "license_line": "License: personal, non-commercial use mathram. Rename, republish, sell cheyyan paadilla. Created by Aabith — credit nilanirthanam.",
@@ -695,6 +712,18 @@ const I18N = {
    [
     "Reaction Test",
     "Green varaan wait cheyyu, pinne ethra vegam pattumo tap cheyyu. Nerathe aayaal restart."
+   ],
+   [
+    "Word Chain",
+    "Zella oru vakku parayum — avasana aksharathil thudangunna vakku nee parayanam."
+   ],
+   [
+    "Movie Guess",
+    "Zella-yude clues vechu Malayalam movie guess cheyyu."
+   ],
+   [
+    "Number Puzzle",
+    "Pattern kandu pidichu ini varunna number parayu."
    ]
   ],
   "demo_chips": [
@@ -897,10 +926,6 @@ const I18N = {
       "Safe, family-friendly roleplay — clean kathakalum scenes-um mathram. 18+ content restricted thanne."
      ],
      [
-      "Hindi & Tamil",
-      "Manglish, Malayalam, English ennivaykku appuram kooduthal bhaashakal."
-     ],
-     [
       "Kooduthal Levels & Extra Games",
       "Monthly feature updates-il puthiya levels, puthiya unlocks, extra games."
      ]
@@ -970,7 +995,7 @@ const I18N = {
   "creator_p": "സിനിമ എഡിറ്റുകൾ, ടൈപ്പോഗ്രഫി, പോസ്റ്ററുകൾ എന്നിവയുടെ പിന്നിലെ വിഷ്വൽ ക്രിയേറ്ററും വീഡിയോ എഡിറ്ററുമാണ് Aabith. ഒരു മലയാളിക്ക് അവന്റെ ഭാഷയിൽ സംസാരിക്കുന്ന, അവനെ ഓർക്കുന്ന, അവനോട് കൂടെ വളരുന്ന ഒരു AI ഫ്രണ്ട് വേണമെന്ന് കരുതിയാണ് അവൻ Zella-യെ ഉണ്ടാക്കിയത് — ഓഫ്‌ലൈനിൽ കെയർ ഗെയിമായി, ഓൺലൈനിൽ സ്മാർട്ട് അസിസ്റ്റന്റായി.",
   "github_repo": "GitHub റെപ്പോ",
   "whats_new_title": "{version}-ൽ പുതിയത് എന്തെല്ലാം",
-  "whats_new_text": "ഇപ്പോൾ ബ്രൗസറിൽ തന്നെ Zella ഉപയോഗിക്കാം: Use Zella ബട്ടണിൽ നിന്ന് മുഴുവൻ വെബ് ആപ്പ് (ചാറ്റ്, പരിചരണം, ലെവലുകൾ, Brain ഓർമ്മ, ശബ്ദം) തുറക്കും, ഈ സൈറ്റിൽ സേവ് ചെയ്ത Gemini കീ അവിടെയും പ്രവർത്തിക്കും. ഫസ്റ്റ് വേർഷൻ കോർ ഫ്രണ്ട്: വിഭാഗ ടാബുകൾ, പരിചരണവും 4 ലെവലുകളും, copy/retry/swipe/reactions ഉള്ള ചാറ്റ്, ലൈവ്-ഫീലിംഗ് ചെക്ക്-ഇന്നുകൾ, ലോ-RAM ഫോണിന് Graphics Low/Medium/High.",
+  "whats_new_text": "ചാറ്റ് ഓവർലാപ്പ് പരിഹരിച്ചു, ഫ്ലോട്ടിംഗ് അവതാർ ബബിൾ അവളോടൊപ്പം നീങ്ങും, കീബോർഡ് വരുമ്പോൾ ടാബ് ബാർ മറയും, Gemini കീ പിശകുകൾ ഇപ്പോൾ വ്യക്തമായി പറയും, Word Chain / Movie Guess / Number Puzzle കളിക്കാം, പാസ്‌വേഡ് എൻക്രിപ്റ്റ് ചെയ്ത ബാക്കപ്പ്, വെബ് ആപ്പ് ഹോം സ്ക്രീനിലേക്ക് ചേർക്കാം. ഫസ്റ്റ് വേർഷൻ കോർ ഫ്രണ്ട് — ആബിത് സൃഷ്ടിച്ചത്.",
   "tutorial_title": "GitHub-ൽ നിന്ന് Zella ഇൻസ്റ്റാൾ ചെയ്യൂ (വെബ് പതിപ്പ്)",
   "voice_cmd_title": "ശ്രമിക്കേണ്ട കമാൻഡുകൾ — വോയ്സ് അല്ലെങ്കിൽ ടെക്സ്റ്റ്",
   "voice_cmd_note": "പറയാം അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യാം — ആപ്പ് കൺട്രോളുകൾ രണ്ട് വഴിയും പ്രവർത്തിക്കും. മൈക്ക് ടാപ്പ് ചെയ്യൂ, മംഗ്ലീഷിലോ മലയാളത്തിലോ സംസാരിക്കൂ, ടെക്സ്റ്റ് ചെക്ക് ചെയ്ത് അയക്കൂ.",
@@ -1005,6 +1030,9 @@ const I18N = {
   "key_bad": "കീ പ്രവർത്തിച്ചില്ല (അസാധു/തടഞ്ഞു). ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
   "key_quota": "Gemini ക്വാട്ട/റേറ്റ് ലിമിറ്റ് എത്തി. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
   "key_net": "Gemini-ക്ക് ഇന്റർനെറ്റ് ഇല്ല. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
+  "key_invalid": "ആ API കീ അസാധുവാണ്. aistudio.google.com/apikey-ൽ നിന്ന് മുഴുവൻ കീ വീണ്ടും പകർത്തൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
+  "key_not_enabled": "ആ കീ/പ്രോജക്റ്റിന് Gemini API പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ല, അല്ലെങ്കിൽ കീ നിയന്ത്രിതമാണ്. Generative Language API പ്രവർത്തനക്ഷമമാക്കി വീണ്ടും ശ്രമിക്കൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
+  "key_model": "ആ കീക്ക് Gemini മോഡൽ കണ്ടെത്തിയില്ല. Test Connection ശ്രമിക്കൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
   "footer_quote": "\"Zella ഒരു ആപ്പ് മാത്രമല്ല,<br><em>അവൾ ഒരു ഫ്രണ്ട് ആണ്.</em>\"",
   "footer_line": "ZELLA {version} — മലയാളി AI ഫ്രണ്ട് · ഉണ്ടാക്കിയത് Aabith",
   "license_line": "ലൈസൻസ്: വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം മാത്രം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. Created by Aabith — ക്രെഡിറ്റ് നിലനിർത്തണം.",
@@ -1154,6 +1182,18 @@ const I18N = {
    [
     "Reaction Test",
     "പച്ച വരാൻ കാത്തിരിക്കൂ, പിന്നെ എത്ര വേഗം പറ്റുമോ ടാപ്പ് ചെയ്യൂ. നേരത്തെ ആയാൽ റീസ്റ്റാർട്ട്."
+   ],
+   [
+    "Word Chain",
+    "സെല്ല ഒരു വാക്ക് പറയും — അതിന്റെ അവസാന അക്ഷരത്തിൽ തുടങ്ങുന്ന വാക്ക് നിങ്ങൾ പറയണം."
+   ],
+   [
+    "Movie Guess",
+    "സെല്ലയുടെ സൂചനകൾ വെച്ച് മലയാളം സിനിമ ഊഹിക്കൂ."
+   ],
+   [
+    "Number Puzzle",
+    "പാറ്റേൺ കണ്ടെത്തി അടുത്ത നമ്പർ പറയൂ."
    ]
   ],
   "demo_chips": [
@@ -1356,10 +1396,6 @@ const I18N = {
       "സുരക്ഷിതവും കുടുംബസൗഹൃദവുമായ റോൾപ്ലേ — വൃത്തിയുള്ള കഥകളും രംഗങ്ങളും മാത്രം. 18+ ഉള്ളടക്കം നിയന്ത്രിച്ചിരിക്കുന്നു."
      ],
      [
-      "ഹിന്ദിയും തമിഴും",
-      "മംഗ്ലീഷ്, മലയാളം, ഇംഗ്ലീഷ് എന്നിവയ്ക്ക് അപ്പുറം കൂടുതൽ ഭാഷകൾ."
-     ],
-     [
       "കൂടുതൽ ലെവലുകളും അധിക ഗെയിമുകളും",
       "മാസിക ഫീച്ചർ അപ്‌ഡേറ്റുകളിൽ പുതിയ ലെവലുകൾ, പുതിയ അൺലോക്കുകൾ, അധിക ഗെയിമുകൾ."
      ]
@@ -1485,7 +1521,7 @@ document.querySelectorAll("#navLinks a").forEach((a) => a.onclick = () => $("#na
 
 const TAB_ICONS = { overview:"user", care:"heart", chat:"chat", voice:"mic", live:"zap",
   controls:"phone", settings:"shield", soon:"book" };
-const GAME_ICONS = ["grid","hash","zap"];
+const GAME_ICONS = ["grid","hash","zap","chat","star","hash"];
 const LEVELS = [["Lv.1","0 XP"],["Lv.2","150 XP"],["Lv.3","350 XP"],["Lv.4","600 XP"]];
 
 /* tabs: one category visible at a time */
@@ -1525,10 +1561,12 @@ function resetDemo() {
   });
 }
 
-/* ---------- user's own Gemini API key (website demo, v1.3.3) ----------
+/* ---------- user's own Gemini API key (website demo, v1.3.4) ----------
    Key only in this browser's localStorage, sent only to Google. */
 const SITE_KEY_LS = "zella_gemini_key";
-const siteKey = () => { try { return (localStorage.getItem(SITE_KEY_LS) || "").trim(); } catch { return ""; } };
+const cleanSiteKey134 = (v) => String(v || "").trim().replace(/^["']+|["']+$/g, "")
+  .replace(/^key\s*=\s*/i, "").replace(/\s+/g, "").replace(/^["']+|["']+$/g, "");
+const siteKey = () => { try { return cleanSiteKey134(localStorage.getItem(SITE_KEY_LS) || ""); } catch { return ""; } };
 function renderSiteKey() {
   const t = I18N[lang];
   const inp = $("#siteApiKey"); if (!inp) return;
@@ -1542,25 +1580,34 @@ async function siteGemini(text) {
   const langName = lang === "ml" ? "Malayalam script" : lang === "mg" ? "Manglish (Malayalam in Roman script)" : "English";
   const sys = "You are Zella, a friendly Malayali AI friend created by Aabith. Reply in " + langName +
     ", short and natural. Never explain emojis. Safe and family friendly.";
-  for (const model of ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]) {
+  for (const model of ["gemini-2.5-flash", "gemini-2.0-flash"]) {
     try {
       const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent", {
         method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": key },
         body: JSON.stringify({ system_instruction: { parts: [{ text: sys }] },
           contents: [{ role: "user", parts: [{ text }] }],
-          generationConfig: { temperature: 0.8, maxOutputTokens: 400 } }) });
-      if (r.status === 429) return { error: "key_quota" };
-      if ([400,401,403].includes(r.status)) return { error: "key_bad" };
-      if (!r.ok) continue;
+          generationConfig: { temperature: 0.8, maxOutputTokens: 1024, thinkingConfig: { thinkingBudget: 0 } } }) });
+      if (!r.ok) {
+        let detail = "";
+        try { const e = await r.json();
+          detail = ((e.error && (e.error.status + " " + e.error.message)) || ""); } catch {}
+        if (r.status === 429 || /RESOURCE_EXHAUSTED|quota/i.test(detail)) return { error: "key_quota" };
+        if (/API_KEY_INVALID|API key not valid|invalid api key/i.test(detail)) return { error: "key_invalid" };
+        if (/SERVICE_DISABLED|PERMISSION_DENIED|not enabled|has not been used|API key.*restrict/i.test(detail))
+          return { error: "key_not_enabled" };
+        if (r.status === 404 || /NOT_FOUND|not found|not supported/i.test(detail)) continue;
+        if ([400,401,403].includes(r.status)) return { error: "key_invalid" };
+        continue;
+      }
       const d = await r.json();
       const out = ((d.candidates || [])[0]?.content?.parts || []).map((x) => x.text || "").join("").trim();
       if (out) return { reply: out };
     } catch { return { error: "key_net" }; }
   }
-  return { error: "key_bad" };
+  return { error: "key_model" };
 }
 $("#siteKeySave").onclick = () => {
-  const v = $("#siteApiKey").value.trim(), t = I18N[lang];
+  const v = cleanSiteKey134($("#siteApiKey").value), t = I18N[lang];
   if (!v) { $("#siteKeyOut").textContent = t.key_empty; return; }
   try { localStorage.setItem(SITE_KEY_LS, v); } catch {}
   $("#siteApiKey").value = ""; $("#siteApiKey").type = "password";

@@ -1,5 +1,5 @@
 "use strict";
-/* ZELLA web mode (v1.3.3) — Created by Aabith.
+/* ZELLA web mode (v1.3.4) — Created by Aabith.
    Loaded before app.js in docs/app/ only (never in the Android APK).
    - window.ZELLA_WEB routes Android-only features to an honest popup
      with the Android download instead of dead/fake behaviour.
@@ -8,7 +8,7 @@
      ("zella_gemini_key"), so it carries over on the same domain, and
      is sent only to Google Gemini (app.js geminiDirect132).
    - Keyboard-inset tracking for the fixed chat composer
-     (shared v1.3.3 chat layout in app.js/style.css + web.css). */
+     (shared v1.3.4 chat layout in app.js/style.css + web.css). */
 window.ZELLA_WEB = true;
 /* Same APK URL as the main site (docs/script.js APK_URL). */
 window.ZELLA_APK_URL =
@@ -288,8 +288,8 @@ window.ZELLA_APK_URL =
           out.textContent = appT("apiKeyOk") + " Reply: " + g.reply;
         } else {
           geminiErrorToast132(g.error);
-          out.textContent = appT(g.error === "quota" ? "apiKeyQuota"
-            : g.error === "net" ? "apiKeyNet" : "apiKeyBad");
+          out.textContent = appT(typeof geminiErrKey134 === "function"
+            ? geminiErrKey134(g.error) : "apiKeyInvalid");
         }
       } catch (e) { out.textContent = appT("apiKeyNet"); }
       renderKeyState();
@@ -370,7 +370,7 @@ window.ZELLA_APK_URL =
   /* ---------- chat keyboard safety ----------
      Fixed composer, independent #messages scroll and the down-arrow
      (#scrollBottomBtn, shown only when scrolled up) are the shared
-     v1.3.3 implementation in app.js/style.css. Web adds the
+     v1.3.4 implementation in app.js/style.css. Web adds the
      visual-viewport keyboard inset for browsers where 100dvh does
      not shrink with the on-screen keyboard (web.css uses --web-kb). */
   function initKeyboardInset() {

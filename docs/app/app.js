@@ -33,12 +33,12 @@ function applyGraphics(level) {
 })();
 
 /* ZELLA rebuild — Created by Aabith. All personal state in localStorage.
-   Web copy (docs/app/, v1.3.3): same UI as the Android app; window.ZELLA_WEB
+   Web copy (docs/app/, v1.3.4): same UI as the Android app; window.ZELLA_WEB
    (set by web.js) routes Android-only features to the download popup. */
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const KEY = "zella2_state";
-const APP_VERSION = "1.3.3";
+const APP_VERSION = "1.3.4";
 const avatarSrc = () => window.ZELLA_AVATAR || "zella-avatar.jpg";
 const LEVELS = [
   { lv: 1, name: "New", xp: 0 }, { lv: 2, name: "Friend", xp: 150 },
@@ -278,6 +278,9 @@ apiKeyOk:["Gemini connected with your key.","Ninte key vechu Gemini connect aayi
 apiKeyBad:["Key did not work (invalid or blocked). Offline reply given.","Key work aayilla (invalid/blocked). Offline reply thannu.","കീ പ്രവർത്തിച്ചില്ല (അസാധു/തടഞ്ഞു). ഓഫ്‌ലൈൻ മറുപടി നൽകി.","कुंजी काम नहीं की। ऑफ़लाइन जवाब दिया।","விசை வேலை செய்யவில்லை. ஆஃப்லைன் பதில் தந்தது."],
 apiKeyQuota:["Gemini quota/rate limit reached. Offline reply given.","Gemini quota/rate limit aayi. Offline reply thannu.","Gemini ക്വാട്ട/റേറ്റ് ലിമിറ്റ് എത്തി. ഓഫ്‌ലൈൻ മറുപടി നൽകി.","Gemini सीमा पूरी हुई। ऑफ़लाइन जवाब दिया।","Gemini வரம்பு எட்டியது. ஆஃப்லைன் பதில் தந்தது."],
 apiKeyNet:["No internet for Gemini. Offline reply given.","Gemini-kku internet illa. Offline reply thannu.","Gemini-ക്ക് ഇന്റർനെറ്റ് ഇല്ല. ഓഫ്‌ലൈൻ മറുപടി നൽകി.","Gemini के लिए इंटरनेट नहीं। ऑफ़लाइन जवाब दिया।","Gemini-க்கு இணையம் இல்லை. ஆஃப்லைன் பதில் தந்தது."],
+apiKeyInvalid:["That API key is invalid. Copy the full key again from aistudio.google.com/apikey and paste it here. Offline reply given.","Aa API key invalid aanu. aistudio.google.com/apikey-il ninnu full key veendum copy cheythu ivide paste cheyyu. Offline reply thannu.","ആ API കീ അസാധുവാണ്. aistudio.google.com/apikey-ൽ നിന്ന് മുഴുവൻ കീ വീണ്ടും പകർത്തി ഇവിടെ ഒട്ടിക്കൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.","वह API कुंजी अमान्य है। ऑफ़लाइन जवाब दिया।","அந்த API விசை தவறானது. ஆஃப்லைன் பதில் தந்தது."],
+apiKeyNotEnabled:["Gemini API is not enabled for that key/project, or the key is restricted. Enable the Generative Language API for the key, then try again. Offline reply given.","Aa key/project-inu Gemini API enable cheythittilla, allenkil key restricted aanu. Key-kku Generative Language API enable cheythu veendum try cheyyu. Offline reply thannu.","ആ കീ/പ്രോജക്റ്റിന് Gemini API പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ല, അല്ലെങ്കിൽ കീ നിയന്ത്രിതമാണ്. Generative Language API പ്രവർത്തനക്ഷമമാക്കി വീണ്ടും ശ്രമിക്കൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.","उस कुंजी के लिए Gemini API सक्षम नहीं है। ऑफ़लाइन जवाब दिया।","அந்த விசைக்கு Gemini API இயக்கப்படவில்லை. ஆஃப்லைன் பதில் தந்தது."],
+apiKeyModel:["Gemini model not found for that key. Try Test Connection in Settings. Offline reply given.","Aa key-kku Gemini model kandilla. Settings-il Test Connection try cheyyu. Offline reply thannu.","ആ കീക്ക് Gemini മോഡൽ കണ്ടെത്തിയില്ല. ക്രമീകരണങ്ങളിൽ Test Connection ശ്രമിക്കൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.","उस कुंजी के लिए Gemini मॉडल नहीं मिला। ऑफ़लाइन जवाब दिया।","அந்த விசைக்கு Gemini மாதிரி கிடைக்கவில்லை. ஆஃப்லைன் பதில் தந்தது."],
 appearance:["Appearance","Appearance","രൂപം","रूप","தோற்றம்"],
 darkMode:["Dark Mode","Dark Mode","ഡാർക്ക് മോഡ്","डार्क मोड","இருண்ட பயன்முறை"],
 chatColour:["Chat Colour","Chat Colour","ചാറ്റ് നിറം","चैट रंग","சாட் நிறம்"],
@@ -297,7 +300,7 @@ clearChat:["Clear Chat","Clear Chat","ചാറ്റ് മായ്ക്ക�
 clearAllData:["Clear All Data","Clear All Data","എല്ലാ ഡാറ്റയും മായ്ക്കൂ","सारा डेटा साफ़ करें","எல்லா தரவையும் அழி"],
 dataNote:["Profile, chat and memory stay only on this device.","Profile, chat, memory ellaam ee device-il mathram.","പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ എല്ലാം ഈ ഉപകരണത്തിൽ മാത്രം.","प्रोफ़ाइल, चैट और यादें केवल इस डिवाइस पर रहती हैं।","சுயவிவரம், சாட், நினைவு எல்லாம் இந்த சாதனத்தில் மட்டுமே."],
 aboutTitle:["Info / Credits / About","Info / Credits / About","വിവരങ്ങൾ / ക്രെഡിറ്റ്സ് / കുറിച്ച്","जानकारी / क्रेडिट / बारे में","தகவல் / கிரெடிட்ஸ் / பற்றி"],
-aboutText:["ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.3 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.3 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.3 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","ZELLA — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.3 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","ZELLA — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.3 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
+aboutText:["ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.4 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.4 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.4 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","ZELLA — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.4 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","ZELLA — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.4 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
 followCreator:["Follow Creator","Follow Creator","സ്രഷ്ടാവിനെ ഫോളോ ചെയ്യൂ","निर्माता को फॉलो करें","உருவாக்கியவரைப் பின்தொடர்"],
 viewLicense:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
 creatorLine:["Creator @its.me_aabith_","Creator @its.me_aabith_","സ്രഷ്ടാവ് @its.me_aabith_","निर्माता @its.me_aabith_","உருவாக்கியவர் @its.me_aabith_"],
@@ -449,7 +452,7 @@ updateOffline:["Could not check for updates. Check your internet and try again."
 backupTitle:["Backup & Restore","Backup & Restore","ബാക്കപ്പും പുനഃസ്ഥാപനവും","बैकअप और रिस्टोर","காப்புப்பிரதி & மீட்பு"],
 backupExport:["Export Backup","Backup export cheyyu","ബാക്കപ്പ് എക്സ്പോർട്ട് ചെയ്യൂ","बैकअप निर्यात करें","காப்புப்பிரதி ஏற்றுமதி"],
 backupImport:["Import Backup","Backup import cheyyu","ബാക്കപ്പ് ഇമ്പോർട്ട് ചെയ്യൂ","बैकअप आयात करें","காப்புப்பிரதி இறக்குமதி"],
-backupNote:["Backup is a JSON file with your profile, chat and memory.","Backup oru JSON file aanu - profile, chat, memory athil undaakum.","ബാക്കപ്പ് ഒരു JSON ഫയലാണ് — പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ അതിലുണ്ടാകും.","बैकअप एक JSON फ़ाइल है — प्रोफ़ाइल, चैट और यादें उसमें होती हैं।","காப்புப்பிரதி ஒரு JSON கோப்பு — சுயவிவரம், சாட், நினைவு அதில் இருக்கும்."],
+backupNote:["Backup is a password-encrypted file with your profile, chat and memory. Your Gemini API key is never included. If you forget the password, the backup cannot be restored.","Backup password vechu encrypt cheytha file aanu — profile, chat, memory athil undaakum. Gemini API key orikkalum varilla. Password marannal backup restore cheyyan pattilla.","ബാക്കപ്പ് പാസ്‌വേഡ് എൻക്രിപ്റ്റ് ചെയ്ത ഫയലാണ് — പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ അതിലുണ്ടാകും. Gemini API കീ ഒരിക്കലും വരില്ല. പാസ്‌വേഡ് മറന്നാൽ ബാക്കപ്പ് പുനഃസ്ഥാപിക്കാൻ കഴിയില്ല.","बैकअप पासवर्ड-एन्क्रिप्टेड फ़ाइल है।","காப்புப்பிரதி கடவுச்சொல் மறைகுறியாக்கப்பட்ட கோப்பு."],
 backupDone:["Backup file downloaded.","Backup file download aayi.","ബാക്കപ്പ് ഫയൽ ഡൗൺലോഡ് ആയി.","बैकअप फ़ाइल डाउनलोड हुई।","காப்புப்பிரதி கோப்பு பதிவிறங்கியது."],
 restoreDone:["Backup restored. Zella will restart now.","Backup restore aayi. Zella restart aakum.","ബാക്കപ്പ് പുനഃസ്ഥാപിച്ചു. സെല്ല ഇപ്പോൾ പുനരാരംഭിക്കും.","बैकअप रिस्टोर हुआ। ज़ेला अब फिर शुरू होगी।","காப்புப்பிரதி மீட்கப்பட்டது. ஜெல்லா மீண்டும் தொடங்கும்."],
 restoreBad:["That file is not a valid ZELLA backup.","Aa file sheriyaya ZELLA backup alla.","ആ ഫയൽ ശരിയായ ZELLA ബാക്കപ്പ് അല്ല.","वह फ़ाइल सही ZELLA बैकअप नहीं है।","அந்தக் கோப்பு சரியான ZELLA காப்புப்பிரதி அல்ல."],
@@ -469,7 +472,7 @@ doneWord:["Done","Done","കഴിഞ്ഞു","हो गया","முடி
 attachHonest:["Photo received, {name}. I can preview it here, but I cannot analyse photos offline. You can set it as wallpaper from the Image tab.","Photo kitti, {name}. Ivide preview kaanam, pakshe offline-il photo analyse cheyyan pattilla. Image tab-il wallpaper aakkam.","ഫോട്ടോ കിട്ടി, {name}. ഇവിടെ പ്രിവ്യൂ കാണാം, പക്ഷേ ഓഫ്‌ലൈനിൽ ഫോട്ടോ വിശകലനം ചെയ്യാൻ കഴിയില്ല. Image ടാബിൽ വാൾപേപ്പർ ആക്കാം.","फ़ोटो मिला, {name}। यहाँ प्रीव्यू देख सकते हैं, लेकिन ऑफ़लाइन फ़ोटो का विश्लेषण नहीं कर सकती। Image टैब से वॉलपेपर बना सकते हैं।","புகைப்படம் கிடைத்தது, {name}. இங்கே முன்னோட்டம் பார்க்கலாம், ஆனால் ஆஃப்லைனில் புகைப்படத்தைப் பகுப்பாய்வு செய்ய முடியாது. Image டேபில் வால்பேப்பர் ஆக்கலாம்."],
 fileHonest:["File received: {name}. I cannot open this file type inside ZELLA yet.","File kitti: {name}. Ee file type ZELLA-kkullil thurakkan ippo pattilla.","ഫയൽ കിട്ടി: {name}. ഈ ഫയൽ തരം ZELLA-യ്ക്കുള്ളിൽ ഇപ്പോൾ തുറക്കാൻ കഴിയില്ല.","फ़ाइल मिली: {name}। इस फ़ाइल प्रकार को ZELLA में अभी नहीं खोल सकती।","கோப்பு கிடைத்தது: {name}. இந்தக் கோப்பு வகையை ZELLA-வில் இப்போது திறக்க முடியாது."],
 emailMock:["Demo inbox: these are sample emails, not your real mailbox. Drafts are saved only on this device; sending here does not deliver a real email.","Demo inbox: ithu sample emails aanu, ninte real mailbox alla. Drafts ee device-il mathram; ivide send cheythal real email pokilla.","ഡെമോ ഇൻബോക്സ്: ഇവ സാമ്പിൾ ഇമെയിലുകളാണ്, നിങ്ങളുടെ യഥാർത്ഥ മെയിൽബോക്സ് അല്ല. ഡ്രാഫ്റ്റുകൾ ഈ ഉപകരണത്തിൽ മാത്രം; ഇവിടെ അയച്ചാൽ യഥാർത്ഥ ഇമെയിൽ പോകില്ല.","डेमो इनबॉक्स: ये नमूना ईमेल हैं, आपका असली मेलबॉक्स नहीं। ड्राफ़्ट सिर्फ़ इस डिवाइस पर रहते हैं; यहाँ भेजने से असली ईमेल नहीं जाता।","டெமோ இன்பாக்ஸ்: இவை மாதிரி மின்னஞ்சல்கள், உங்கள் உண்மையான மெயில்பாக்ஸ் அல்ல. டிராஃப்ட்கள் இந்தச் சாதனத்தில் மட்டும்; இங்கே அனுப்பினால் உண்மையான மின்னஞ்சல் போகாது."],
-unknownLang:["Sorry {name}, I do not know that language yet. I can chat in English, Manglish, Malayalam, Hindi and Tamil. Tap Commands to see what I can do.","Sorry {name}, aa bhasha enikku ariyilla. English, Manglish, Malayalam, Hindi, Tamil ennivayil samsaarikkam. Enikku enthu cheyyan pattum ennu kaanan Commands amarthu.","ക്ഷമിക്കണം {name}, ആ ഭാഷ എനിക്ക് അറിയില്ല. ഇംഗ്ലീഷ്, മാംഗ്ലീഷ്, മലയാളം, ഹിന്ദി, തമിഴ് എന്നിവയിൽ സംസാരിക്കാം. എനിക്ക് എന്ത് ചെയ്യാൻ കഴിയുമെന്ന് കാണാൻ Commands അമർത്തൂ.","माफ़ करें {name}, वह भाषा मुझे नहीं आती। मैं English, Manglish, Malayalam, Hindi और Tamil में बात कर सकती हूँ। मैं क्या कर सकती हूँ, यह देखने के लिए Commands दबाएँ।","மன்னிக்கவும் {name}, அந்த மொழி எனக்குத் தெரியாது. English, Manglish, Malayalam, Hindi, Tamil ஆகியவற்றில் பேசலாம். நான் என்ன செய்ய முடியும் என்று பார்க்க Commands அழுத்துங்கள்."],
+unknownLang:["Sorry {name}, I do not know that language yet. I can chat in English, Manglish and Malayalam. Tap Commands to see what I can do.","Sorry {name}, aa bhasha enikku ariyilla. English, Manglish, Malayalam ennivayil samsaarikkam. Enikku enthu cheyyan pattum ennu kaanan Commands amarthu.","ക്ഷമിക്കണം {name}, ആ ഭാഷ എനിക്ക് അറിയില്ല. ഇംഗ്ലീഷ്, മാംഗ്ലീഷ്, മലയാളം എന്നിവയിൽ സംസാരിക്കാം. എനിക്ക് എന്ത് ചെയ്യാൻ കഴിയുമെന്ന് കാണാൻ Commands അമർത്തൂ.","माफ़ करें {name}, वह भाषा मुझे नहीं आती। मैं English, Manglish, Malayalam में बात कर सकती हूँ।","மன்னிக்கவும் {name}, அந்த மொழி எனக்குத் தெரியாது. English, Manglish, Malayalam ஆகியவற்றில் பேசலாம்."],
 brainItem:["Brain of Zella","Brain of Zella","സെല്ലയുടെ ബ്രെയിൻ","ज़ेला का ब्रेन","ஜெல்லாவின் பிரெய்ன்"],
 roleplayItem:["Roleplay","Roleplay","റോൾപ്ലേ","रोलप्ले","ரோல்பிளே"],
 moreTools:["More Tools","More Tools","കൂടുതൽ ടൂളുകൾ","और टूल्स","மேலும் கருவிகள்"],
@@ -518,7 +521,7 @@ function t(key, vars) {
   return fillName(s);
 }
 
-/* ---------- v1.3.3 chat scroll: messages scroll alone, composer fixed ----------
+/* ---------- v1.3.4 chat scroll: messages scroll alone, composer fixed ----------
    The composer is a flex:none row in the 100dvh chat column (style.css
    body.chat-open), so it never moves when messages scroll. It rides above
    the keyboard because Android adjustResize / dvh shrink the column.
@@ -529,13 +532,13 @@ let chatStickToBottom133 = true;
 function chatAtBottom133() {
   const m = $("#messages");
   if (!m || !m.clientHeight) return true;
-  return m.scrollHeight - m.scrollTop - m.clientHeight <= 80;
+  return m.scrollHeight - m.scrollTop - m.clientHeight <= 24;
 }
 function updateScrollBottomBtn133() {
   const b = $("#scrollBottomBtn"), m = $("#messages"), scr = $("#screen-chat");
   if (!b || !m || !scr) return;
   const chatVisible = !scr.classList.contains("hidden");
-  b.classList.toggle("hidden", !chatVisible || chatAtBottom133());
+  b.classList.toggle("hidden", !chatVisible || chatAtBottom133() || m.scrollHeight <= m.clientHeight + 24);
   try { b.setAttribute("aria-label", t("scrollToLatest")); } catch {}
 }
 function scrollChatToBottom133(smooth) {
@@ -1093,14 +1096,13 @@ function showBase110(name) {
   if (name === "offline") { decayCare(); renderMeters(); renderMissions(); renderSkins(); fillProfile(); }
   if (name === "chat") { renderMessages(); renderChatList(); }
   if (name === "profile") { fillMenuProfile(); renderSkins(); }
-  const fa = $("#floatAvatar");
-  fa.style.left = ""; fa.style.top = ""; fa.style.right = ""; fa.style.bottom = "";
+  try { applyFloatPos134(); } catch {} /* module consts may not be ready on first init */
   window.scrollTo(0, 0);
 }
 $$("#bottomNav button").forEach((b) => b.onclick = () => show(b.dataset.nav));
 $$(".tabs .tab").forEach((b) => b.onclick = () => show(b.dataset.tab));
 $("#goOffline").onclick = () => show("offline");
-$("#goOnline").onclick = () => show("chat");
+$("#goOnline").onclick = () => openOnlineMode134();
 $("#recentOpen").onclick = () => show("chat");
 { const hm = $("#homeMusic"); if (hm) hm.onclick = () => playMusic(0); }
 $("#chatMenuBtn").onclick = () => show("profile");
@@ -1339,11 +1341,18 @@ function gameWinsToday(name) {
   const g = S.gameWins[name];
   return g && g.date === effToday() ? g.count : 0;
 }
+function gameLabel134(name) {
+  return { memory: t("memory"), guess: t("guessNumber"), reaction: t("reaction"),
+    wordchain: t("wordChain"), movieguess: t("movieGuess"), numpuzzle: t("numberPuzzle") }[name] || name;
+}
+function gameLevelWord134(level) {
+  return t(level === "easy" ? "easyWord" : level === "hard" ? "hardWord" : "mediumWord");
+}
 function renderGameChancesBase110() {
   const el = $("#gameChances"); if (!el) return;
   el.textContent = ["memory", "guess", "reaction"].map((n) => {
     const left = Math.max(0, 3 - gameWinsToday(n));
-    return t("gameChances", { name: n, left });
+    return t("gameChances", { name: gameLabel134(n), left });
   }).join(" · ");
 }
 function gameWinBase110(name) {
@@ -1354,8 +1363,12 @@ function gameWinBase110(name) {
   if (wins < 3) {
     S.gameWins[name] = { date: effToday(), count: wins + 1 };
     addXP(xpTable[wins], "game");
-    toast("Game XP: +" + xpTable[wins] + " (" + (2 - wins) + " chances left innu)");
-  } else toast("Innu ee game-inu XP chances kazhinju. Naale veendum kalikkam.");
+    toast(say134("Game XP: +" + xpTable[wins] + ". " + (2 - wins) + " XP chances left today.",
+      "Game XP: +" + xpTable[wins] + ". Innu " + (2 - wins) + " XP chances baaki undu.",
+      "ഗെയിം XP: +" + xpTable[wins] + ". ഇന്ന് " + (2 - wins) + " XP അവസരങ്ങൾ ബാക്കിയുണ്ട്."));
+  } else toast(say134("Today's XP chances for this game are over. Play again tomorrow.",
+      "Innu ee game-inu XP chances kazhinju. Naale veendum kalikkam.",
+      "ഇന്ന് ഈ ഗെയിമിന് XP അവസരങ്ങൾ കഴിഞ്ഞു. നാളെ വീണ്ടും കളിക്കാം."));
   save(); renderXP(); renderMissions(); renderGameChances(); speak(t("gameWonSay"));
 }
 $$(".game-open").forEach((b) => b.onclick = () => startGame(b.dataset.game));
@@ -1736,16 +1749,21 @@ async function wikiText(topic) {
   } catch { return t("wikiNet"); }
 }
 
-/* ---------- Gemini status + user's own API key (v1.3.3) ----------
+/* ---------- Gemini status + user's own API key (v1.3.4) ----------
    Key lives ONLY in this device/browser localStorage under its own
    entry (not in state S, so backup export never contains it) and is
    sent only to Google Gemini. Never log or display the full key. */
 const GEMINI_KEY_LS = "zella_gemini_key";
-const geminiKey = () => { try { return (localStorage.getItem(GEMINI_KEY_LS) || "").trim(); } catch { return ""; } };
+function cleanGeminiKey134(v) {
+  return String(v || "").trim().replace(/^["']+|["']+$/g, "")
+    .replace(/^key\s*=\s*/i, "").replace(/\s+/g, "").replace(/^["']+|["']+$/g, "");
+}
+const geminiKey = () => { try { return cleanGeminiKey134(localStorage.getItem(GEMINI_KEY_LS) || ""); } catch { return ""; } };
 function renderApiKeyUI() {
   const inp = $("#apiKeyInput"), st = $("#apiKeyState");
   if (inp && document.activeElement !== inp) inp.value = "";
   if (st) st.textContent = geminiKey() ? t("apiKeySaved") : t("apiKeyNotSaved");
+  try { renderOnlineModeState134(); } catch {}
 }
 function setGeminiStatus(state, detail) {
   geminiLabel = state === "connected" ? "Gemini Connected" :
@@ -1765,7 +1783,7 @@ async function refreshGeminiStatus() {
     return d;
   } catch { setGeminiStatus("offline"); return null; }
 }
-const GEMINI_MODELS_132 = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"];
+const GEMINI_MODELS_132 = ["gemini-2.5-flash", "gemini-2.0-flash"];
 async function geminiDirect132(text, history) {
   const key = geminiKey();
   if (!key) return { error: "nokey" };
@@ -1783,10 +1801,21 @@ async function geminiDirect132(text, history) {
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": key },
         body: JSON.stringify({ system_instruction: { parts: [{ text: sys }] }, contents,
-          generationConfig: { temperature: 0.8, maxOutputTokens: 400 } }) });
-      if (r.status === 429) return { error: "quota" };
-      if (r.status === 400 || r.status === 401 || r.status === 403) return { error: "badkey" };
-      if (!r.ok) { lastErr = "http" + r.status; continue; }
+          generationConfig: { temperature: 0.8, maxOutputTokens: 1024,
+            thinkingConfig: { thinkingBudget: 0 } } }) });
+      if (!r.ok) {
+        let detail = "";
+        try { const e = await r.json();
+          detail = ((e.error && (e.error.status + " " + e.error.message)) || ""); } catch {}
+        if (r.status === 429 || /RESOURCE_EXHAUSTED|quota/i.test(detail)) return { error: "quota" };
+        if (/API_KEY_INVALID|API key not valid|invalid api key/i.test(detail)) return { error: "badkey" };
+        if (/SERVICE_DISABLED|PERMISSION_DENIED|not enabled|has not been used|API key.*restrict/i.test(detail))
+          return { error: "notenabled" };
+        if (r.status === 404 || /NOT_FOUND|not found|not supported/i.test(detail)) {
+          lastErr = "model"; continue; }
+        if (r.status === 400 || r.status === 401 || r.status === 403) return { error: "badkey" };
+        lastErr = "http" + r.status; continue;
+      }
       const d = await r.json();
       const out = ((d.candidates || [])[0]?.content?.parts || []).map((p) => p.text || "").join("").trim();
       if (out) return { reply: out, model };
@@ -1795,8 +1824,12 @@ async function geminiDirect132(text, history) {
   }
   return { error: lastErr };
 }
+function geminiErrKey134(err) {
+  return err === "quota" ? "apiKeyQuota" : err === "net" ? "apiKeyNet" :
+    err === "notenabled" ? "apiKeyNotEnabled" : err === "model" ? "apiKeyModel" : "apiKeyInvalid";
+}
 function geminiErrorToast132(err) {
-  const k = err === "quota" ? "apiKeyQuota" : err === "net" ? "apiKeyNet" : "apiKeyBad";
+  const k = geminiErrKey134(err);
   setGeminiStatus("error", t(k)); toast(t(k));
 }
 
@@ -1984,6 +2017,7 @@ function syncVoiceControls() {
   $("#voiceSelect").value = S.settings.voice; $("#setVoiceSelect").value = S.settings.voice;
   $("#speedSelect").value = String(S.settings.speed); $("#setSpeedSelect").value = String(S.settings.speed);
   $("#voiceOnToggle").checked = S.settings.voiceOn;
+  const vt134 = $("#voiceReplyToggleVoice"); if (vt134) vt134.checked = S.settings.voiceOn;
 }
 ["#voiceSelect", "#setVoiceSelect"].forEach((id) => $(id).onchange = (e) => {
   S.settings.voice = e.target.value; save(); syncVoiceControls(); speak(brain().hi);
@@ -1991,13 +2025,16 @@ function syncVoiceControls() {
 ["#speedSelect", "#setSpeedSelect"].forEach((id) => $(id).onchange = (e) => {
   S.settings.speed = +e.target.value; save(); syncVoiceControls(); speak(t("speedChanged"));
 });
-$("#voiceOnToggle").onchange = (e) => {
-  S.settings.voiceOn = e.target.checked; save();
-  if (!e.target.checked) speechSynthesis.cancel();
-  toast(t(e.target.checked ? "voiceOn" : "voiceOff"));
-};
+["#voiceOnToggle", "#voiceReplyToggleVoice"].forEach((id) => {
+  const el = $(id); if (!el) return;
+  el.onchange = (e) => {
+    S.settings.voiceOn = e.target.checked; save(); syncVoiceControls();
+    if (!e.target.checked) speechSynthesis.cancel();
+    toast(t(e.target.checked ? "voiceOn" : "voiceOff"));
+  };
+});
 $("#apiKeySaveBtn").onclick = () => {
-  const v = $("#apiKeyInput").value.trim();
+  const v = cleanGeminiKey134($("#apiKeyInput").value);
   if (!v) { toast(t("apiKeyEmpty")); return; }
   try { localStorage.setItem(GEMINI_KEY_LS, v); } catch {}
   $("#apiKeyInput").value = ""; $("#apiKeyInput").type = "password";
@@ -2022,7 +2059,7 @@ $("#geminiTestBtn").onclick = async () => {
     if (g.reply) { setGeminiStatus("connected", g.model || "");
       $("#geminiTestOut").textContent = t("apiKeyOk") + " Reply: " + g.reply; }
     else { geminiErrorToast132(g.error); $("#geminiTestOut").textContent =
-      t(g.error === "quota" ? "apiKeyQuota" : g.error === "net" ? "apiKeyNet" : "apiKeyBad"); }
+      t(geminiErrKey134(g.error)); }
     return;
   }
   try {
@@ -2338,6 +2375,7 @@ function clearWake() {
 let wakeFiring = false;
 function fireWake(missed) {
   if (wakeFiring || !S.wake) return;
+  if (typeof wakeDismissedFor134 !== "undefined" && wakeDismissedFor134 === S.wake.time) return;
   wakeFiring = true;
   const msg = missed ? t("wakeMissed", { time: fmtWakeTime(S.wake.time) }) : t("wakeGreeting");
   $("#wakeTitle").textContent = wishNow().label + "!";
@@ -2347,19 +2385,21 @@ function fireWake(missed) {
     try { new Notification("ZELLA — " + t("wakeTitle"), { body: msg }); } catch {}
   }
   speak(msg, null, true);
+  try { clearTimeout(wakeAutoTimer134);
+    wakeAutoTimer134 = setTimeout(() => hideWakeBanner134(true), 5500); } catch {}
 }
 function checkWake(fromLoad) {
   if (!S.wake || !S.wake.time || wakeFiring) return;
   if (Date.now() >= S.wake.time) fireWake(!!fromLoad);
 }
 $("#wakeSnoozeBtn").onclick = () => {
-  wakeFiring = false;
+  wakeFiring = false; try { clearTimeout(wakeAutoTimer134); wakeDismissedFor134 = 0; } catch {}
   if (S.wake) { S.wake.time = Date.now() + 5 * 60 * 1000; S.wake.snoozes = (S.wake.snoozes || 0) + 1; save(); }
   $("#wakeBanner").classList.add("hidden"); renderWakeStatus();
   toast(t("wakeSnoozed")); speak(t("wakeSnoozed"), null, true);
 };
 $("#wakeCancelBtn").onclick = () => {
-  wakeFiring = false; clearWake();
+  wakeFiring = false; try { clearTimeout(wakeAutoTimer134); } catch {} clearWake();
   toast(t("wakeGreeting")); speak(t("wakeGreeting"), null, true);
 };
 $("#wakeSetBtn").onclick = () => {
@@ -3002,41 +3042,13 @@ async function checkUpdate110(outEl) {
 }
 
 /* ---------- backup / restore ---------- */
-function exportBackup110() {
-  const data = JSON.parse(JSON.stringify(S));
-  delete data.faceDesc; delete data.voiceReg; /* v1.3.1: legacy identity data never leaves the device */
-  const blob = new Blob([JSON.stringify({ app: "ZELLA", version: APP_VERSION, exportedAt: new Date().toISOString(), state: data }, null, 2)],
-    { type: "application/json" });
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = "zella-backup-" + effToday() + ".json";
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-  toast(t("backupDone"));
-}
-function importBackup110(file) {
-  if (!file) return;
-  file.text().then((txt) => {
-    try {
-      const d = JSON.parse(txt);
-      const state = d && d.app === "ZELLA" && d.state ? d.state : null;
-      if (!state || typeof state !== "object" || !state.profile || !state.settings)
-        throw new Error("bad backup");
-      delete state.faceDesc; delete state.voiceReg; if (state.settings) delete state.settings.security;
-      const merged = Object.assign(structuredClone(DEFAULT), state);
-      merged.profile = Object.assign({}, DEFAULT.profile, state.profile);
-      merged.settings = Object.assign({}, DEFAULT.settings, state.settings);
-      localStorage.setItem(KEY, JSON.stringify(merged));
-      toast(t("restoreDone"));
-      setTimeout(() => location.reload(), 900);
-    } catch { toast(t("restoreBad")); }
-  }).catch(() => toast(t("restoreBad")));
-}
+function exportBackup110() { openBackupExport134(); }
+function importBackup110(file) { openBackupImport134(file); }
 
 /* ---------- first-time tutorial ---------- */
 const TUTORIAL_110 = [
   { t: { en: "Welcome to ZELLA", manglish: "ZELLA-yilekku swagatham", ml: "സെല്ലയിലേക്ക് സ്വാഗതം", hi: "ज़ेला में स्वागत है", ta: "ஜெல்லாவிற்கு வரவேற்கிறோம்" },
-    x: { en: "I am Zella, your AI friend. I speak English, Manglish, Malayalam, Hindi and Tamil — change language in Settings.", manglish: "Njan Zella, ninte AI friend. English, Manglish, Malayalam, Hindi, Tamil samsaarikkam — Settings-il language maattam.", ml: "ഞാൻ സെല്ല, നിങ്ങളുടെ AI സുഹൃത്ത്. ഇംഗ്ലീഷ്, മാംഗ്ലീഷ്, മലയാളം, ഹിന്ദി, തമിഴ് സംസാരിക്കാം — ക്രമീകരണങ്ങളിൽ ഭാഷ മാറ്റാം.", hi: "मैं ज़ेला हूँ, तुम्हारी AI दोस्त। English, Manglish, Malayalam, Hindi, Tamil बोलती हूँ — सेटिंग्स में भाषा बदलो।", ta: "நான் ஜெல்லா, உங்கள் AI நண்பர். English, Manglish, Malayalam, Hindi, Tamil பேசுவேன் — அமைப்புகளில் மொழியை மாற்றுங்கள்." } },
+    x: { en: "I am Zella, your AI friend. I speak English, Manglish and Malayalam — change language in Settings.", manglish: "Njan Zella, ninte AI friend. English, Manglish, Malayalam samsaarikkam — Settings-il language maattam.", ml: "ഞാൻ സെല്ല, നിങ്ങളുടെ AI സുഹൃത്ത്. ഇംഗ്ലീഷ്, മാംഗ്ലീഷ്, മലയാളം സംസാരിക്കാം — ക്രമീകരണങ്ങളിൽ ഭാഷ മാറ്റാം.", hi: "मैं ज़ेला हूँ, तुम्हारी AI दोस्त। English, Manglish, Malayalam, Hindi, Tamil बोलती हूँ — सेटिंग्स में भाषा बदलो।", ta: "நான் ஜெல்லா, உங்கள் AI நண்பர். English, Manglish, Malayalam, Hindi, Tamil பேசுவேன் — அமைப்புகளில் மொழியை மாற்றுங்கள்." } },
   { t: { en: "Offline Mode", manglish: "Offline Mode", ml: "ഓഫ്‌ലൈൻ മോഡ്", hi: "ऑफ़लाइन मोड", ta: "ஆஃப்லைன் பயன்முறை" },
     x: { en: "Care for me with food, water, sleep, bath, play and talk. Missions and games give XP to level up.", manglish: "Food, water, sleep, bath, play, talk vechu enne care cheyyu. Missions-um games-um XP tharum, level up aakam.", ml: "ഭക്ഷണം, വെള്ളം, ഉറക്കം, കുളി, കളി, സംസാരം എന്നിവയാൽ എന്നെ പരിചരിക്കൂ. ദൗത്യങ്ങളും ഗെയിമുകളും XP തരും.", hi: "खाना, पानी, नींद, नहाना, खेल और बात से मेरी देखभाल करो। मिशन और खेल XP देते हैं।", ta: "உணவு, தண்ணீர், தூக்கம், குளியல், விளையாட்டு, பேச்சு மூலம் என்னைப் பராமரியுங்கள். பணிகளும் விளையாட்டுகளும் XP தரும்." } },
   { t: { en: "Chat & Commands", manglish: "Chat & Commands", ml: "ചാറ്റും കമാൻഡുകളും", hi: "चैट और कमांड", ta: "சாட் & கட்டளைகள்" },
@@ -3240,7 +3252,7 @@ const L120 = {
   noFacts:["No facts yet. Teach Zella in chat: \"ente hobby drawing aanu\".","Facts illa. Chat-il padippikku: \"ente hobby drawing aanu\".","വിവരങ്ങളില്ല. ചാറ്റിൽ പഠിപ്പിക്കൂ: \"ente hobby drawing aanu\".","कोई तथ्य नहीं। चैट में सिखाओ: \"ente hobby drawing aanu\"।","தகவல் இல்லை. சாட்டில் கற்பிக்கவும்: \"ente hobby drawing aanu\"."],
   roleplayNote:["Safe, family-friendly roleplay. Say \"stop roleplay\" anytime. Full natural roleplay needs Online Gemini with your API key; offline scenes are scripted.","Safe, family-friendly roleplay. Eppozhum \"stop roleplay\" parayam. Full natural roleplay-kku Online Gemini (ninte API key) venam; offline scenes scripted aanu.","സുരക്ഷിതമായ കുടുംബ-സൗഹൃദ റോൾപ്ലേ. എപ്പോഴും \"stop roleplay\" പറയാം. പൂർണ്ണ സ്വാഭാവിക റോൾപ്ലേയ്ക്ക് Online Gemini വേണം; ഓഫ്‌ലൈൻ രംഗങ്ങൾ സ്ക്രിപ്റ്റ് ചെയ്തതാണ്.","सुरक्षित, परिवार-अनुकूल रोलप्ले। कभी भी \"stop roleplay\" कहो। पूर्ण स्वाभाविक रोलप्ले के लिए Online Gemini चाहिए; ऑफ़लाइन दृश्य स्क्रिप्टेड हैं।","பாதுகாப்பான குடும்ப ரோல்பிளே. எப்போதும் \"stop roleplay\" சொல்லலாம். முழு இயல்பான ரோல்பிளேக்கு Online Gemini தேவை; ஆஃப்லைன் காட்சிகள் ஸ்கிரிப்ட் செய்யப்பட்டவை."],
   closeWord:["Close","Close","അടയ്ക്കൂ","बंद करो","மூடு"],
-  moreNote:["Each tool lives here only. Health and Music Library unlock at Lv.3.","Ella tools-um ivide mathram. Health-um Music Library-um Lv.3-il unlock aavum.","എല്ലാ ടൂളുകളും ഇവിടെ മാത്രം. Health-ഉം Music Library-യും Lv.3-ൽ അൺലോക്ക് ആകും.","सभी टूल्स यहीं हैं। Health और Music Library Lv.3 पर खुलेंगे।","எல்லா கருவிகளும் இங்கே மட்டும். Health மற்றும் Music Library Lv.3-இல் திறக்கும்."],
+  moreNote:["Each tool lives here only. Health and Music Library are coming in a future update.","Ella tools-um ivide mathram. Health-um Music Library-um future update-il varum.","എല്ലാ ടൂളുകളും ഇവിടെ മാത്രം. Health-ഉം Music Library-യും Lv.3-ൽ അൺലോക്ക് ആകും.","सभी टूल्स यहीं हैं। Health और Music Library Lv.3 पर खुलेंगे।","எல்லா கருவிகளும் இங்கே மட்டும். Health மற்றும் Music Library Lv.3-இல் திறக்கும்."],
 };
 const tx120 = (k) => (L120[k] || [k])[LANGS.indexOf(lang())] || (L120[k] || [k])[0];
 const say120 = (en, mg) => lang() === "en" ? en : mg;
@@ -3279,8 +3291,8 @@ const V120 = () => { if (!S.v120) migrate120(); return S.v120; };
 function requireLevel120(lv, label) {
   if (levelOf().lv >= lv) return true;
   openModal(tx120("lockTitle"), `<p>${icon("lock")} <b>${esc(label)}</b></p>
-    <p>${esc(t("lockedLv", { lv }))}. ${esc(say120("Care for Zella, play games and finish missions in Offline Mode to level up.",
-      "Offline Mode-il Zella-ye care cheythu, games kalichu, missions finish cheythu level up aakku."))}</p>
+    <p>${esc(t("lockedLv", { lv }))}. ${esc(say120("You are at Lv." + levelOf().lv + " now. Care for Zella, play games and finish missions in Offline Mode to level up.",
+      "Ippo nee Lv." + levelOf().lv + "-il aanu. Offline Mode-il Zella-ye care cheythu, games kalichu, missions finish cheythu level up aakku."))}</p>
     <p class="muted small">Lv.${lv}: ${esc(UNLOCKS_120[lv] || "")}</p>
     <div class="row"><button class="btn primary" id="lockGoOffline">Offline Mode</button>
     <button class="btn soft" onclick="closeModal()">${esc(tx120("closeWord"))}</button></div>`);
@@ -3364,8 +3376,8 @@ function openInfo110(kind) {
     return;
   }
   const features = say120(
-    "Offline care, missions and games to level Zella up; live voice chat; Brain memory that learns what you teach her; app controls (YouTube search, WhatsApp draft with your consent, Chrome, Contacts and more); email drafts; weather; reminders and wake-up; roleplay; health, music library and more tools.",
-    "Offline care, missions, games vechu Zella-ye level up cheyyam; live voice chat; nee padippikkunnathu orkunnna Brain memory; app controls (YouTube search, ninte consent-ode WhatsApp draft, Chrome, Contacts thudangiyava); email drafts; weather; reminders, wake-up; roleplay; health, music library, kooduthal tools.");
+    "Offline care, missions and games to level Zella up; live voice chat; Brain memory that learns what you teach her; app controls (YouTube search, WhatsApp draft with your consent, Chrome, Contacts and more); email drafts; weather; reminders and wake-up; roleplay. Health, music library, more levels and more games are coming in future updates.",
+    "Offline care, missions, games vechu Zella-ye level up cheyyam; live voice chat; nee padippikkunnathu orkunnna Brain memory; app controls (YouTube search, ninte consent-ode WhatsApp draft, Chrome, Contacts thudangiyava); email drafts; weather; reminders, wake-up; roleplay. Health, music library, kooduthal levels, kooduthal games future updates-il varum.");
   const unlocks = [1, 2, 3, 4].map((lv) =>
     `<div class="brain-item"><span>${icon(levelOf().lv >= lv ? "check" : "lock")}</span>
      <span class="grow"><b>Lv.${lv}</b> — ${esc(UNLOCKS_120[lv])}</span></div>`).join("");
@@ -4078,8 +4090,10 @@ function calculatorReply120(raw) {
     if (Math.abs(lv - rv) < 1e-9)
       return `${parts[0]} = ${fmtNum120(lv)} — ${say120("correct!", "sheri aanu!")}`;
     if (/^\d+(\.\d+)?$/.test(parts[0]))
-      return say120(`${parts[0]} = ${parts[1]} is not correct; it is ${fmtNum120(lv)}.`,
-        `${parts[0]} = ${parts[1]} alla, ${fmtNum120(lv)} aanu.`);
+      return lang() === "ml"
+        ? `${parts[0]} = ${parts[1]} ശരിയല്ല. ${fmtNum120(lv)} തന്നെയാണ്.`
+        : say120(`${parts[0]} = ${parts[1]} is not correct. It is ${fmtNum120(lv)} itself.`,
+          `${parts[0]} = ${parts[1]} sheriyalla. ${fmtNum120(lv)} thanne aanu.`);
     return say120(`${parts[0]} = ${fmtNum120(lv)}, not ${parts[1]}.`,
       `${parts[0]} = ${fmtNum120(lv)} aanu, ${parts[1]} alla.`);
   }
@@ -4105,8 +4119,8 @@ function detectLanguage110(text) {
 function languageGate110(raw) {
   const det = detectLanguage110(raw);
   if (det.lang === "hi" || det.lang === "ta")
-    return { text: say120("Hindi/Tamil is coming in a future update. First Version speaks English, Manglish and Malayalam.",
-      "Hindi/Tamil future update-il varum. First Version English, Manglish, Malayalam mathram aanu.") };
+    return { text: say120("That language is not in First Version yet. I speak English, Manglish and Malayalam.",
+      "Aa bhasha First Version-il ippo illa. Njan English, Manglish, Malayalam samsaarikkam.") };
   if (!det.lang) return null;
   if (det.lang === "unknown") return t("unknownLang");
   if (det.lang === lang()) return null;
@@ -4205,9 +4219,8 @@ function brain120(raw, m) {
   }
   /* --- explicit language naming / Roman Hindi identity --- */
   if (/\b(tum kon|tum kaun|aap kaun|tumhara naam)\b/.test(low)) {
-    if (lang() === "hi") return "मैं ज़ेला हूँ, तुम्हारी AI दोस्त। मुझे आबिथ ने बनाया है।";
-    return { text: "Main Zella hoon, tumhari AI dost. Mujhe Aabith ne banaya hai. " +
-      SWITCH_ASK_110.hi.q, langSwitch: "hi" };
+    return say120("I am Zella, your AI friend, created by Aabith. First Version speaks English, Manglish and Malayalam.",
+      "Njan Zella aanu, ninte AI friend, Aabith undakkiyathu. First Version English, Manglish, Malayalam mathram aanu.");
   }
   /* --- stop / lock / what --- */
   if (/^(stop|nirthu|mathi|stop cheyyu|nirthu cheyyu)[!. ]*$/.test(m)) {
@@ -4422,7 +4435,7 @@ function renderGameChances() {
   if (!window.__v120ready) { renderGameChancesBase110(); return; }
   const el = $("#gameChances"); if (!el) return;
   el.textContent = GAME_NAMES_120.map((n) =>
-    t("gameChances", { name: n, left: Math.max(0, 3 - gameWinsToday(n)) })).join(" · ");
+    t("gameChances", { name: gameLabel134(n), left: Math.max(0, 3 - gameWinsToday(n)) })).join(" · ");
 }
 function gameWin(name) { gameWinBase110(name); renderGameChances(); }
 const gameLevel120 = () => (V120().gameLevel || $("#gameLevelSelect")?.value || "medium");
@@ -4442,7 +4455,7 @@ function startGame(kind) {
     const icons = ["apple", "flower", "star", "heart", "moon", "coffee"].slice(0, pairs);
     const deck = [...icons, ...icons].sort(() => Math.random() - 0.5);
     let open = [], matched = 0, lock = false;
-    area.innerHTML = `<p class="muted">${t("matchCards")} (${level})</p><div class="memory-grid">` +
+    area.innerHTML = `<p class="muted">${t("matchCards")} (${gameLevelWord134(level)})</p><div class="memory-grid">` +
       deck.map((ic, i) => `<button class="mem-card" data-i="${i}">?</button>`).join("") + "</div>";
     $$(".mem-card").forEach((card) => card.onclick = () => {
       if (lock || card.classList.contains("open")) return;
@@ -4478,7 +4491,7 @@ function startGame(kind) {
   }
   if (kind === "reaction") {
     const need = { easy: 650, medium: 500, hard: 380 }[level];
-    area.innerHTML = `<div id="reactionBox">${t("reactionReady")} (${level}: &lt; ${need} ms)</div>`;
+    area.innerHTML = `<div id="reactionBox">${t("reactionReady")} (${gameLevelWord134(level)}: &lt; ${need} ms)</div>`;
     const box = $("#reactionBox"); let state = "idle", start = 0, timer;
     box.onclick = () => {
       if (state === "idle") {
@@ -4507,8 +4520,8 @@ function startGame(kind) {
     let score = 0; const used = new Set([current]);
     const draw = (msg) => {
       area.innerHTML = `<p class="muted">${esc(say120(
-        `Word Chain (${level}): say a word starting with the last letter. Score ${score}/${target}.`,
-        `Word Chain (${level}): avasana aksharathil thudangunna vakku parayu. Score ${score}/${target}.`))}</p>
+        `Word Chain (${gameLevelWord134(level)}): say a word starting with the last letter. Score ${score}/${target}.`,
+        `Word Chain (${gameLevelWord134(level)}): avasana aksharathil thudangunna vakku parayu. Score ${score}/${target}.`))}</p>
         <p><b>Zella: ${esc(current)}</b> → <b>${esc(current.slice(-1).toUpperCase())}</b></p>
         ${msg ? `<p>${esc(msg)}</p>` : ""}
         <div class="row"><input id="wcIn" placeholder="Word">
@@ -4540,8 +4553,8 @@ function startGame(kind) {
     const clueCount = { easy: 3, medium: 2, hard: 1 }[level];
     let shown = clueCount, tries = 0;
     const draw = (msg) => {
-      area.innerHTML = `<p class="muted">${esc(say120("Guess the Malayalam movie (" + level + ").",
-        "Malayalam movie guess cheyyu (" + level + ")."))}</p>
+      area.innerHTML = `<p class="muted">${esc(say120("Guess the Malayalam movie (" + gameLevelWord134(level) + ").",
+        "Malayalam movie guess cheyyu (" + gameLevelWord134(level) + ")."))}</p>
         ${movie.clues.slice(0, shown).map((c) => `<p>• ${esc(c)}</p>`).join("")}
         ${msg ? `<p>${esc(msg)}</p>` : ""}
         <div class="row"><input id="mgIn" placeholder="Movie name">
@@ -4567,8 +4580,8 @@ function startGame(kind) {
       hard: [[1, 8, 27, 64, 125], [2, 6, 12, 20, 30], [1, 2, 6, 24, 120]],
     }[level];
     const seq = pick(puzzles), answer = seq[4];
-    area.innerHTML = `<p class="muted">${esc(say120("Number Puzzle (" + level + "): what comes next?",
-      "Number Puzzle (" + level + "): ini entha varum?"))}</p>
+    area.innerHTML = `<p class="muted">${esc(say120("Number Puzzle (" + gameLevelWord134(level) + "): what comes next?",
+      "Number Puzzle (" + gameLevelWord134(level) + "): ini entha varum?"))}</p>
       <p><b>${seq.slice(0, 4).join(", ")}, ?</b></p>
       <div class="row"><input id="npIn" type="number" placeholder="Number">
       <button class="btn primary" id="npBtn">${t("check")}</button></div><p id="npMsg"></p>`;
@@ -4585,9 +4598,10 @@ function floatBubble120(msg, speakIt) {
     AndroidBridge.setFloatingState(String(msg || ""), mood120().key); } catch {}
   const bubble = $("#floatBubble"); if (!bubble) return;
   bubble.textContent = msg; bubble.classList.remove("hidden");
-  bubble.onclick = () => { bubble.classList.add("hidden"); show("chat"); };
+  bubble.onclick = () => { bubble.classList.add("hidden"); };
   clearTimeout(floatBubble120._t);
-  floatBubble120._t = setTimeout(() => bubble.classList.add("hidden"), 12000);
+  floatBubble120._t = setTimeout(() => bubble.classList.add("hidden"), 8000);
+  try { positionFloatBubble134(); } catch {}
   if (speakIt && levelOf().lv >= FEATURE_LEVEL_120.floatingSpeech && !V120().live.muted) speak(msg);
 }
 function inQuietHours120() {
@@ -4701,13 +4715,6 @@ function applyFloat120() {
   el.classList.toggle("float-mini", !!V120().floatCollapsed);
 }
 function explainScreen110() {
-  const v = V120();
-  if (floatMuted120) {
-    floatMuted120 = false;
-    floatBubble120(say120("I am back. Tap me again and I will speak; tap once more to mute.",
-      "Njan thirichu vannu. Veendum amarthiyaal njan samsaarikkum; pinne amarthiyaal mute aakum."), true);
-    return;
-  }
   decayCare();
   const low = METERS.map(([k]) => [k, S.care[k]]).sort((a, b) => a[1] - b[1])[0];
   let msg;
@@ -4724,8 +4731,6 @@ function explainScreen110() {
   if (levelOf().lv < FEATURE_LEVEL_120.floatingSpeech)
     msg += " " + say120("(Floating speech unlocks at Lv.3.)", "(Floating speech Lv.3-il unlock aavum.)");
   floatBubble120(msg, true);
-  floatMuted120 = true; /* next tap mutes/stops */
-  setTimeout(() => { floatMuted120 = false; }, 15000);
 }
 /* ---------- Commands panel (v1.2 additions) ---------- */
 function openCommands110() {
@@ -4882,4 +4887,531 @@ window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
   brainSet120, brainGet120, appControl120, handleCommand, openBrain120,
   openMore120, openRoleplay120, startGame, friendshipDays120, mood120,
   FEATURE_LEVEL_120, UNLOCKS_120, wordOfDay120, expenseSummary120,
+});
+/*BACKUP-CRYPTO-START*/
+/* Password backup crypto (v1.3.4): PBKDF2-HMAC-SHA256 + AES-256-GCM.
+   Uses WebCrypto subtle where available (https web/PWA). Android WebView
+   loads file:///android_asset/, where subtle may be missing, so a pure-JS
+   implementation of the same format is included as fallback — a backup
+   made on web opens in the app and vice versa. The API key is never part
+   of the backup payload (stripped before this is called). */
+const Z134_ITER = 120000;
+function z134Utf8(s) {
+  if (typeof TextEncoder !== "undefined") return new TextEncoder().encode(s);
+  const u = unescape(encodeURIComponent(s)), b = new Uint8Array(u.length);
+  for (let i = 0; i < u.length; i++) b[i] = u.charCodeAt(i);
+  return b;
+}
+function z134FromUtf8(b) {
+  if (typeof TextDecoder !== "undefined") return new TextDecoder().decode(b);
+  let u = ""; for (let i = 0; i < b.length; i += 8192)
+    u += String.fromCharCode.apply(null, b.subarray(i, i + 8192));
+  return decodeURIComponent(escape(u));
+}
+function z134B64(b) {
+  let u = ""; for (let i = 0; i < b.length; i += 8192)
+    u += String.fromCharCode.apply(null, b.subarray(i, i + 8192));
+  return btoa(u);
+}
+function z134UnB64(s) {
+  const u = atob(String(s || "")), b = new Uint8Array(u.length);
+  for (let i = 0; i < u.length; i++) b[i] = u.charCodeAt(i);
+  return b;
+}
+function z134Random(n) {
+  const b = new Uint8Array(n);
+  if (typeof crypto !== "undefined" && crypto.getRandomValues) crypto.getRandomValues(b);
+  else for (let i = 0; i < n; i++) b[i] = Math.floor(Math.random() * 256);
+  return b;
+}
+const z134Subtle = () => (typeof crypto !== "undefined" && crypto.subtle &&
+  crypto.subtle.deriveKey && crypto.subtle.encrypt) ? crypto.subtle : null;
+/* --- pure-JS SHA-256 (fallback KDF only) --- */
+const Z134_K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+function z134Sha256(msg) {
+  const H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  const ml = msg.length, total = (((ml + 9 + 63) >> 6) << 6);
+  const m = new Uint8Array(total); m.set(msg); m[ml] = 0x80;
+  const dv = new DataView(m.buffer);
+  dv.setUint32(total - 4, (ml << 3) >>> 0); dv.setUint32(total - 8, Math.floor(ml / 536870912));
+  const w = new Int32Array(64), rr = (x, n) => (x >>> n) | (x << (32 - n));
+  for (let off = 0; off < total; off += 64) {
+    for (let i = 0; i < 16; i++) w[i] = dv.getInt32(off + i * 4);
+    for (let i = 16; i < 64; i++) {
+      const s0 = rr(w[i-15],7) ^ rr(w[i-15],18) ^ (w[i-15] >>> 3);
+      const s1 = rr(w[i-2],17) ^ rr(w[i-2],19) ^ (w[i-2] >>> 10);
+      w[i] = (w[i-16] + s0 + w[i-7] + s1) | 0;
+    }
+    let [a,b,c,d,e,f,g,h] = H;
+    for (let i = 0; i < 64; i++) {
+      const S1 = rr(e,6) ^ rr(e,11) ^ rr(e,25), ch = (e & f) ^ (~e & g);
+      const t1 = (h + S1 + ch + Z134_K[i] + w[i]) | 0;
+      const S0 = rr(a,2) ^ rr(a,13) ^ rr(a,22), mj = (a & b) ^ (a & c) ^ (b & c);
+      const t2 = (S0 + mj) | 0;
+      h=g; g=f; f=e; e=(d+t1)|0; d=c; c=b; b=a; a=(t1+t2)|0;
+    }
+    H[0]=(H[0]+a)|0; H[1]=(H[1]+b)|0; H[2]=(H[2]+c)|0; H[3]=(H[3]+d)|0;
+    H[4]=(H[4]+e)|0; H[5]=(H[5]+f)|0; H[6]=(H[6]+g)|0; H[7]=(H[7]+h)|0;
+  }
+  const out = new Uint8Array(32), od = new DataView(out.buffer);
+  H.forEach((v, i) => od.setInt32(i * 4, v));
+  return out;
+}
+function z134Hmac(key, msg) {
+  let k = key.length > 64 ? z134Sha256(key) : key;
+  const ip = new Uint8Array(64 + msg.length), op = new Uint8Array(64 + 32);
+  for (let i = 0; i < 64; i++) { const kb = i < k.length ? k[i] : 0; ip[i] = kb ^ 0x36; op[i] = kb ^ 0x5c; }
+  ip.set(msg, 64); op.set(z134Sha256(ip), 64);
+  return z134Sha256(op);
+}
+function z134Pbkdf2(password, salt, iterations, dkLen) {
+  const pw = z134Utf8(password), out = new Uint8Array(dkLen);
+  for (let block = 1, done = 0; done < dkLen; block++) {
+    const first = new Uint8Array(salt.length + 4);
+    first.set(salt); new DataView(first.buffer).setUint32(salt.length, block);
+    let u = z134Hmac(pw, first); const t = new Uint8Array(u);
+    for (let i = 1; i < iterations; i++) { u = z134Hmac(pw, u); for (let j = 0; j < 32; j++) t[j] ^= u[j]; }
+    out.set(t.subarray(0, Math.min(32, dkLen - done)), done); done += 32;
+  }
+  return out;
+}
+/* --- pure-JS AES-256-GCM (fallback; same bytes as WebCrypto) --- */
+const Z134_SBOX = (() => {
+  const p = new Uint8Array(256), q = new Uint8Array(256); let x = 1, y = 1;
+  do { x = x ^ ((x << 1) & 0xff) ^ (x & 0x80 ? 0x1b : 0);
+       y ^= (y << 1) & 0xff; y ^= (y << 2) & 0xff; y ^= (y << 4) & 0xff;
+       y &= 0xff; if (y & 0x80) y ^= 0x09; p[x] = y; q[y] = x; } while (x !== 1);
+  const s = new Uint8Array(256); s[0] = 0x63;
+  for (let i = 1; i < 256; i++) { let v = q[i];
+    s[i] = (v ^ ((v << 1) | (v >> 7)) ^ ((v << 2) | (v >> 6)) ^
+            ((v << 3) | (v >> 5)) ^ ((v << 4) | (v >> 4)) ^ 0x63) & 0xff; }
+  return s;
+})();
+function z134AesKeyExpand(key) {
+  const w = new Uint8Array(240); w.set(key);
+  const rcon = [1,2,4,8,16,32,64];
+  for (let i = 8; i < 60; i++) {
+    let t = [w[(i-1)*4], w[(i-1)*4+1], w[(i-1)*4+2], w[(i-1)*4+3]];
+    if (i % 8 === 0) t = [Z134_SBOX[t[1]] ^ rcon[i/8 - 1], Z134_SBOX[t[2]], Z134_SBOX[t[3]], Z134_SBOX[t[0]]];
+    else if (i % 8 === 4) t = t.map((v) => Z134_SBOX[v]);
+    for (let j = 0; j < 4; j++) w[i*4+j] = w[(i-8)*4+j] ^ t[j];
+  }
+  return w;
+}
+function z134AesBlock(w, input) {
+  const s = new Uint8Array(16);
+  for (let i = 0; i < 16; i++) s[i] = input[i] ^ w[i];
+  const xt = (v) => ((v << 1) ^ (v & 0x80 ? 0x1b : 0)) & 0xff;
+  for (let round = 1; round <= 14; round++) {
+    for (let i = 0; i < 16; i++) s[i] = Z134_SBOX[s[i]];
+    const t = new Uint8Array(s);
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++)
+      s[c*4+r] = t[((c + r) % 4)*4 + r];
+    if (round < 14) for (let c = 0; c < 4; c++) {
+      const a = [s[c*4], s[c*4+1], s[c*4+2], s[c*4+3]];
+      s[c*4]   = xt(a[0]) ^ xt(a[1]) ^ a[1] ^ a[2] ^ a[3];
+      s[c*4+1] = a[0] ^ xt(a[1]) ^ xt(a[2]) ^ a[2] ^ a[3];
+      s[c*4+2] = a[0] ^ a[1] ^ xt(a[2]) ^ xt(a[3]) ^ a[3];
+      s[c*4+3] = xt(a[0]) ^ a[0] ^ a[1] ^ a[2] ^ xt(a[3]);
+    }
+    for (let i = 0; i < 16; i++) s[i] ^= w[round*16 + i];
+  }
+  return s;
+}
+function z134Ghash(h, aad, cipher) {
+  const mul = (x, y) => {
+    const z = new Uint8Array(16), v = new Uint8Array(y);
+    for (let i = 0; i < 128; i++) {
+      if (x[i >> 3] & (0x80 >> (i & 7))) for (let j = 0; j < 16; j++) z[j] ^= v[j];
+      const lsb = v[15] & 1;
+      for (let j = 15; j > 0; j--) v[j] = ((v[j] >> 1) | (v[j-1] << 7)) & 0xff;
+      v[0] >>= 1; if (lsb) v[0] ^= 0xe1;
+    }
+    return z;
+  };
+  let y = new Uint8Array(16);
+  const feed = (data) => {
+    for (let off = 0; off < data.length; off += 16) {
+      const block = new Uint8Array(16);
+      block.set(data.subarray(off, Math.min(off + 16, data.length)));
+      for (let j = 0; j < 16; j++) block[j] ^= y[j];
+      y = mul(block, h);
+    }
+  };
+  feed(aad); feed(cipher);
+  const lens = new Uint8Array(16), ld = new DataView(lens.buffer);
+  ld.setUint32(4, aad.length * 8); ld.setUint32(12, cipher.length * 8);
+  for (let j = 0; j < 16; j++) lens[j] ^= y[j];
+  return mul(lens, h);
+}
+function z134AesGcm(key, iv, data, aad, decrypt) {
+  const w = z134AesKeyExpand(key);
+  const h = z134AesBlock(w, new Uint8Array(16));
+  const j0 = new Uint8Array(16); j0.set(iv.subarray(0, 12)); j0[15] = 1;
+  const out = new Uint8Array(data.length);
+  const ctr = new Uint8Array(j0);
+  const inc32 = () => { const d = new DataView(ctr.buffer);
+    d.setUint32(12, (d.getUint32(12) + 1) >>> 0); };
+  let cipherForTag;
+  if (decrypt) {
+    const cipher = data.subarray(0, data.length - 16), tag = data.subarray(data.length - 16);
+    const s = z134Ghash(h, aad, cipher), ej0 = z134AesBlock(w, j0);
+    let diff = 0;
+    for (let j = 0; j < 16; j++) diff |= (s[j] ^ ej0[j]) ^ tag[j];
+    if (diff) throw new Error("wrong-password");
+    cipherForTag = cipher;
+    for (let off = 0; off < cipher.length; off += 16) {
+      inc32(); const ks = z134AesBlock(w, ctr);
+      for (let j = 0; j < 16 && off + j < cipher.length; j++) out[off+j] = cipher[off+j] ^ ks[j];
+    }
+    return out.subarray(0, cipher.length);
+  }
+  for (let off = 0; off < data.length; off += 16) {
+    inc32(); const ks = z134AesBlock(w, ctr);
+    for (let j = 0; j < 16 && off + j < data.length; j++) out[off+j] = data[off+j] ^ ks[j];
+  }
+  cipherForTag = out;
+  const s = z134Ghash(h, aad, cipherForTag), ej0 = z134AesBlock(w, j0);
+  const result = new Uint8Array(out.length + 16);
+  result.set(out);
+  for (let j = 0; j < 16; j++) result[out.length + j] = s[j] ^ ej0[j];
+  return result;
+}
+const z134Aad = (saltB64, ivB64) => z134Utf8("ZELLA-BACKUP-v1|" + saltB64 + "|" + ivB64);
+async function z134DeriveSubtle(subtle, password, salt, iterations) {
+  const base = await subtle.importKey("raw", z134Utf8(password), "PBKDF2", false, ["deriveKey"]);
+  return subtle.deriveKey({ name: "PBKDF2", salt, iterations, hash: "SHA-256" },
+    base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+}
+async function encryptBackup134(plainText, password, forceFallback) {
+  const salt = z134Random(16), iv = z134Random(12);
+  const saltB64 = z134B64(salt), ivB64 = z134B64(iv), aad = z134Aad(saltB64, ivB64);
+  const data = z134Utf8(plainText);
+  let cipher;
+  const subtle = forceFallback ? null : z134Subtle();
+  if (subtle) {
+    const key = await z134DeriveSubtle(subtle, password, salt, Z134_ITER);
+    cipher = new Uint8Array(await subtle.encrypt(
+      { name: "AES-GCM", iv, additionalData: aad }, key, data));
+  } else {
+    const key = z134Pbkdf2(password, salt, Z134_ITER, 32);
+    cipher = z134AesGcm(key, iv, data, aad, false);
+  }
+  return { app: "ZELLA", format: "zella-backup", version: "1.3.4",
+    encrypted: true, alg: "AES-256-GCM", kdf: "PBKDF2-HMAC-SHA256",
+    iterations: Z134_ITER, salt: saltB64, iv: ivB64,
+    exportedAt: new Date().toISOString(), data: z134B64(cipher) };
+}
+async function decryptBackup134(file, password, forceFallback) {
+  if (!file || file.app !== "ZELLA" || !file.encrypted || !file.data ||
+      !file.salt || !file.iv) throw new Error("bad-backup");
+  const salt = z134UnB64(file.salt), iv = z134UnB64(file.iv);
+  const cipher = z134UnB64(file.data), aad = z134Aad(file.salt, file.iv);
+  const iterations = Math.min(Math.max(+file.iterations || Z134_ITER, 1000), 2000000);
+  const subtle = forceFallback ? null : z134Subtle();
+  let plain;
+  if (subtle) {
+    const key = await z134DeriveSubtle(subtle, password, salt, iterations);
+    try { plain = new Uint8Array(await subtle.decrypt(
+      { name: "AES-GCM", iv, additionalData: aad }, key, cipher)); }
+    catch { throw new Error("wrong-password"); }
+  } else {
+    const key = z134Pbkdf2(password, salt, iterations, 32);
+    plain = z134AesGcm(key, iv, cipher, aad, true);
+  }
+  return z134FromUtf8(plain);
+}
+/*BACKUP-CRYPTO-END*/
+
+/* ================= v1.3.4 module =================
+   Chat overlap fix is in style.css (#messages children never shrink).
+   Here: floating avatar position/bubble, keyboard handling, Online Mode
+   API prompt, wake popup close/auto-hide, password backup, PWA register.
+   Created by Aabith. */
+const say134 = (en, mg, ml) => lang() === "en" ? en : lang() === "ml" && ml ? ml : mg;
+
+/* ---------- floating avatar: persists across tabs, bubble follows ---------- */
+const FLOAT_POS_LS134 = "zella_float_pos";
+function floatPos134() {
+  try { const p = JSON.parse(localStorage.getItem(FLOAT_POS_LS134) || "null");
+    if (p && isFinite(p.x) && isFinite(p.y)) return p; } catch {}
+  return null;
+}
+function applyFloatPos134() {
+  const el = $("#floatAvatar"); if (!el) return;
+  const w = el.offsetWidth || 46, h = el.offsetHeight || 46;
+  const p = floatPos134();
+  let x, y;
+  if (p) { x = p.x * innerWidth; y = p.y * innerHeight; }
+  else { x = innerWidth - w - 10; y = Math.round(innerHeight * 0.42); }
+  x = Math.max(6, Math.min(innerWidth - w - 6, x));
+  y = Math.max(64, Math.min(innerHeight - h - 96, y));
+  el.style.left = x + "px"; el.style.top = y + "px";
+  el.style.right = "auto"; el.style.bottom = "auto";
+  positionFloatBubble134();
+}
+function saveFloatPos134() {
+  const el = $("#floatAvatar"); if (!el) return;
+  try { localStorage.setItem(FLOAT_POS_LS134, JSON.stringify({
+    x: el.offsetLeft / Math.max(1, innerWidth),
+    y: el.offsetTop / Math.max(1, innerHeight) })); } catch {}
+}
+function positionFloatBubble134() {
+  const el = $("#floatAvatar"), bubble = $("#floatBubble"), tip = $("#floatTip");
+  const target = bubble && !bubble.classList.contains("hidden") ? bubble
+    : tip && !tip.classList.contains("hidden") ? tip : null;
+  if (!el || !target) return;
+  const bw = Math.min(300, innerWidth - 16);
+  target.style.maxWidth = bw + "px";
+  target.style.right = "auto"; target.style.bottom = "auto";
+  const ax = el.offsetLeft, ay = el.offsetTop, aw = el.offsetWidth || 46, ah = el.offsetHeight || 46;
+  let x = ax + aw / 2 <= innerWidth / 2 ? ax : ax + aw - bw;
+  x = Math.max(8, Math.min(innerWidth - bw - 8, x));
+  target.style.left = x + "px";
+  const bh = target.offsetHeight || 80;
+  let y = ay - bh - 10;
+  if (y < 64) y = ay + ah + 10;
+  y = Math.max(8, Math.min(innerHeight - bh - 8, y));
+  target.style.top = y + "px";
+}
+(function initFloat134() {
+  const el = $("#floatAvatar"); if (!el) return;
+  el.addEventListener("pointermove", () => positionFloatBubble134());
+  el.addEventListener("pointerup", () => { saveFloatPos134(); positionFloatBubble134(); });
+  window.addEventListener("resize", () => { applyFloatPos134(); });
+  /* bubble/tip shown later: keep them glued to the avatar */
+  for (const id of ["#floatBubble", "#floatTip"]) {
+    const node = $(id); if (!node || typeof MutationObserver === "undefined") continue;
+    new MutationObserver(() => positionFloatBubble134())
+      .observe(node, { attributes: true, attributeFilter: ["class"] });
+  }
+  applyFloatPos134();
+})();
+
+/* ---------- keyboard: bottom tab bar hides, typing box stays fixed ---------- */
+(function initKeyboard134() {
+  const editable = (el) => el && /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) &&
+    !/^(checkbox|radio|range|file|button|submit)$/.test(el.type || "");
+  const coarse = () => window.matchMedia &&
+    (matchMedia("(pointer:coarse)").matches || "ontouchstart" in window);
+  let baseH = innerHeight;
+  const update = () => {
+    let kb = false;
+    if (window.visualViewport) {
+      const inset = innerHeight - visualViewport.height - visualViewport.offsetTop;
+      document.documentElement.style.setProperty("--kb-inset", Math.max(0, Math.round(inset)) + "px");
+      if (inset > 80) kb = true;
+    }
+    if (innerHeight > baseH) baseH = innerHeight;
+    if (coarse() && editable(document.activeElement) &&
+        (kb || baseH - innerHeight > 80 || /Android|iPhone|iPad/i.test(navigator.userAgent)))
+      kb = true;
+    if (!editable(document.activeElement) && !(window.visualViewport &&
+        innerHeight - visualViewport.height - visualViewport.offsetTop > 80)) kb = false;
+    document.body.classList.toggle("kb-open", kb);
+    if (typeof updateScrollBottomBtn133 === "function") updateScrollBottomBtn133();
+  };
+  document.addEventListener("focusin", () => setTimeout(update, 60));
+  document.addEventListener("focusout", () => setTimeout(update, 260));
+  window.addEventListener("resize", update);
+  if (window.visualViewport) {
+    visualViewport.addEventListener("resize", update);
+    visualViewport.addEventListener("scroll", update);
+  }
+  update();
+})();
+
+/* ---------- Online Mode button: honest API connect prompt ---------- */
+function openOnlineMode134() {
+  if (geminiKey()) {
+    show("chat");
+    toast(say134("Gemini key saved — online chat is ready. Ask me anything.",
+      "Gemini key save aayittundu — online chat ready aanu. Enthenkilum chodikkuka.",
+      "Gemini കീ സേവ് ചെയ്തിട്ടുണ്ട് — ഓൺലൈൻ ചാറ്റ് തയ്യാറാണ്. എന്തെങ്കിലും ചോദിക്കൂ."));
+    refreshGeminiStatus();
+    return;
+  }
+  openModal(t("onlineMode"), `<p>${esc(say134(
+    "Online chat uses your own free Gemini API key. The key stays only on this phone/browser and is sent only to Google Gemini. Without a key I still chat offline.",
+    "Online chat-inu ninte swantham free Gemini API key venam. Key ee phone/browser-il mathram nilkkum, Google Gemini-kku mathram pokum. Key illenkilum njan offline chat cheyyam.",
+    "ഓൺലൈൻ ചാറ്റിന് നിങ്ങളുടെ സ്വന്തം സൗജന്യ Gemini API കീ വേണം. കീ ഈ ഫോണിൽ/ബ്രൗസറിൽ മാത്രം നിൽക്കും, Google Gemini-ക്ക് മാത്രം പോകും. കീ ഇല്ലെങ്കിലും ഞാൻ ഓഫ്‌ലൈൻ ചാറ്റ് ചെയ്യാം."))}</p>
+    <div class="row"><button class="btn primary" id="onlineAddKey134">${esc(say134(
+      "Connect API key", "API key connect cheyyu", "API കീ കണക്ട് ചെയ്യൂ"))}</button>
+    <button class="btn soft" id="onlineOffline134">${esc(say134(
+      "Chat offline", "Offline chat cheyyu", "ഓഫ്‌ലൈൻ ചാറ്റ്"))}</button></div>`);
+  $("#onlineAddKey134").onclick = () => {
+    closeModal(); show("profile");
+    if (typeof openSettingsCat120 === "function") openSettingsCat120("device");
+    setTimeout(() => { const i = $("#apiKeyInput"); if (i) i.focus(); }, 250);
+  };
+  $("#onlineOffline134").onclick = () => { closeModal(); show("chat"); };
+}
+function renderOnlineModeState134() {
+  const el = $("#onlineModeState"); if (!el) return;
+  el.textContent = geminiKey()
+    ? say134("Gemini key connected", "Gemini key connected", "Gemini കീ കണക്ട് ചെയ്തു")
+    : say134("Connect API key for online chat", "Online chat-inu API key connect cheyyu",
+        "ഓൺലൈൻ ചാറ്റിന് API കീ കണക്ട് ചെയ്യൂ");
+}
+
+/* ---------- wake popup: close button + auto-hide, no nag ---------- */
+let wakeAutoTimer134 = null, wakeDismissedFor134 = 0;
+function hideWakeBanner134(dismiss) {
+  clearTimeout(wakeAutoTimer134);
+  const b = $("#wakeBanner"); if (b) b.classList.add("hidden");
+  if (dismiss && S.wake) wakeDismissedFor134 = S.wake.time;
+  wakeFiring = false;
+}
+(function initWakeClose134() {
+  const btn = $("#wakeCloseBtn");
+  if (btn) btn.onclick = () => hideWakeBanner134(true);
+})();
+
+/* ---------- password backup (export / import) ---------- */
+function backupPayload134() {
+  const data = JSON.parse(JSON.stringify(S));
+  delete data.faceDesc; delete data.voiceReg;
+  delete data.geminiKey; delete data.apiKey; delete data.gemini_api_key;
+  if (data.settings) { delete data.settings.security;
+    delete data.settings.apiKey; delete data.settings.geminiKey; }
+  return JSON.stringify({ app: "ZELLA", version: APP_VERSION,
+    exportedAt: new Date().toISOString(), state: data });
+}
+function downloadBackup134(obj) {
+  const blob = new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "zella-backup-" + effToday() + ".json";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+function openBackupExport134() {
+  openModal(t("backupTitle"), `<p class="muted small">${esc(say134(
+    "Set a password for this backup file. Your profile, chat and memory are encrypted with it. Your Gemini API key is never included.",
+    "Ee backup file-inu oru password set cheyyu. Ninte profile, chat, memory athu vechu encrypt cheyyum. Gemini API key orikkalum backup-il varilla.",
+    "ഈ ബാക്കപ്പ് ഫയലിന് ഒരു പാസ്‌വേഡ് സെറ്റ് ചെയ്യൂ. നിങ്ങളുടെ പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ അതുവെച്ച് എൻക്രിപ്റ്റ് ചെയ്യും. Gemini API കീ ഒരിക്കലും ബാക്കപ്പിൽ വരില്ല."))}</p>
+    <p class="error small">${esc(say134(
+      "Warning: if you forget this password, the backup can never be restored. Zella cannot recover it.",
+      "Warning: password marannal backup orikkalum restore cheyyan pattilla. Zella-kku athu recover cheyyanum pattilla.",
+      "മുന്നറിയിപ്പ്: പാസ്‌വേഡ് മറന്നാൽ ബാക്കപ്പ് ഒരിക്കലും പുനഃസ്ഥാപിക്കാൻ കഴിയില്ല. സെല്ലയ്ക്ക് അത് വീണ്ടെടുക്കാനും കഴിയില്ല."))}</p>
+    <label>${esc(say134("Backup password", "Backup password", "ബാക്കപ്പ് പാസ്‌വേഡ്"))}
+      <input id="backupPw134" type="password" autocomplete="new-password"></label>
+    <label>${esc(say134("Type it again", "Veendum type cheyyu", "വീണ്ടും ടൈപ്പ് ചെയ്യൂ"))}
+      <input id="backupPw2_134" type="password" autocomplete="new-password"></label>
+    <p class="error small" id="backupPwErr134"></p>
+    <div class="row"><button class="btn primary" id="backupDoExport134">${esc(t("backupExport"))}</button>
+    <button class="btn soft" onclick="closeModal()">${esc(tx120("closeWord"))}</button></div>`);
+  $("#backupDoExport134").onclick = async () => {
+    const pw = $("#backupPw134").value, pw2 = $("#backupPw2_134").value;
+    const err = $("#backupPwErr134"), btn = $("#backupDoExport134");
+    if (!pw || pw.length < 4) { err.textContent = say134(
+      "Password must be at least 4 characters.", "Password kuranjathu 4 characters venam.",
+      "പാസ്‌വേഡിന് കുറഞ്ഞത് 4 അക്ഷരങ്ങൾ വേണം."); return; }
+    if (pw !== pw2) { err.textContent = say134(
+      "Passwords do not match.", "Passwords match aakunnilla.", "പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല."); return; }
+    btn.disabled = true; btn.textContent = say134("Encrypting...", "Encrypt cheyyunnu...", "എൻക്രിപ്റ്റ് ചെയ്യുന്നു...");
+    try {
+      const file = await encryptBackup134(backupPayload134(), pw);
+      downloadBackup134(file);
+      closeModal(); toast(t("backupDone"));
+    } catch {
+      btn.disabled = false; btn.textContent = t("backupExport");
+      err.textContent = say134("Backup failed on this device. Try again.",
+        "Ee device-il backup fail aayi. Veendum try cheyyu.",
+        "ഈ ഉപകരണത്തിൽ ബാക്കപ്പ് പരാജയപ്പെട്ടു. വീണ്ടും ശ്രമിക്കൂ.");
+    }
+  };
+  setTimeout(() => { const i = $("#backupPw134"); if (i) i.focus(); }, 80);
+}
+function restoreState134(state) {
+  if (!state || typeof state !== "object" || !state.profile || !state.settings)
+    throw new Error("bad-backup");
+  delete state.faceDesc; delete state.voiceReg;
+  delete state.geminiKey; delete state.apiKey; delete state.gemini_api_key;
+  if (state.settings) { delete state.settings.security;
+    delete state.settings.apiKey; delete state.settings.geminiKey; }
+  const merged = Object.assign(structuredClone(DEFAULT), state);
+  merged.profile = Object.assign({}, DEFAULT.profile, state.profile);
+  merged.settings = Object.assign({}, DEFAULT.settings, state.settings);
+  localStorage.setItem(KEY, JSON.stringify(merged));
+  toast(t("restoreDone"));
+  setTimeout(() => location.reload(), 900);
+}
+function openBackupImport134(file) {
+  if (!file) return;
+  file.text().then((txt) => {
+    let d;
+    try { d = JSON.parse(txt); } catch { toast(t("restoreBad")); return; }
+    if (!d || d.app !== "ZELLA") { toast(t("restoreBad")); return; }
+    if (d.encrypted) {
+      openModal(t("backupTitle"), `<p class="muted small">${esc(say134(
+        "This backup is password-protected. Enter its password to restore. Restoring replaces your current Zella data on this device.",
+        "Ee backup password vechu protect cheythathaanu. Restore cheyyan password adikku. Restore cheythaal ee device-ile ippozhathe Zella data maarum.",
+        "ഈ ബാക്കപ്പ് പാസ്‌വേഡ് സംരക്ഷിതമാണ്. പുനഃസ്ഥാപിക്കാൻ പാസ്‌വേഡ് നൽകൂ. പുനഃസ്ഥാപിച്ചാൽ ഈ ഉപകരണത്തിലെ നിലവിലെ Zella ഡാറ്റ മാറും."))}</p>
+        <label>${esc(say134("Backup password", "Backup password", "ബാക്കപ്പ് പാസ്‌വേഡ്"))}
+          <input id="restorePw134" type="password" autocomplete="current-password"></label>
+        <p class="error small" id="restorePwErr134"></p>
+        <div class="row"><button class="btn primary" id="restoreDo134">${esc(t("backupImport"))}</button>
+        <button class="btn soft" onclick="closeModal()">${esc(tx120("closeWord"))}</button></div>`);
+      $("#restoreDo134").onclick = async () => {
+        const pw = $("#restorePw134").value, err = $("#restorePwErr134");
+        const btn = $("#restoreDo134");
+        if (!pw) { err.textContent = say134("Enter the backup password.",
+          "Backup password adikku.", "ബാക്കപ്പ് പാസ്‌വേഡ് നൽകൂ."); return; }
+        btn.disabled = true; btn.textContent = say134("Checking...", "Check cheyyunnu...", "പരിശോധിക്കുന്നു...");
+        try {
+          const plain = await decryptBackup134(d, pw);
+          const inner = JSON.parse(plain);
+          closeModal();
+          restoreState134(inner && inner.state);
+        } catch (e) {
+          btn.disabled = false; btn.textContent = t("backupImport");
+          err.textContent = e && e.message === "wrong-password" ? say134(
+            "Wrong password. This backup cannot be opened with it.",
+            "Password thettaanu. Ee password vechu backup thurakkan pattilla.",
+            "പാസ്‌വേഡ് തെറ്റാണ്. ഈ പാസ്‌വേഡ് കൊണ്ട് ബാക്കപ്പ് തുറക്കാൻ കഴിയില്ല.")
+            : t("restoreBad");
+        }
+      };
+      setTimeout(() => { const i = $("#restorePw134"); if (i) i.focus(); }, 80);
+      return;
+    }
+    if (d.state) {
+      /* old unencrypted backup: warn + explicit confirm before switching data */
+      openModal(t("backupTitle"), `<p class="error small">${esc(say134(
+        "Warning: this is an old backup without a password — anyone with the file can read it. Restoring replaces your current Zella data on this device. Continue?",
+        "Warning: ithu password illatha pazhaya backup aanu — file ullavarkku aarkkum vaayikkam. Restore cheythaal ee device-ile ippozhathe Zella data maarum. Continue cheyyatte?",
+        "മുന്നറിയിപ്പ്: ഇത് പാസ്‌വേഡില്ലാത്ത പഴയ ബാക്കപ്പാണ് — ഫയൽ ഉള്ള ആർക്കും വായിക്കാം. പുനഃസ്ഥാപിച്ചാൽ ഈ ഉപകരണത്തിലെ നിലവിലെ Zella ഡാറ്റ മാറും. തുടരട്ടെ?"))}</p>
+        <div class="row"><button class="btn primary" id="restoreOldYes134">${esc(say134(
+          "Yes, restore", "Athe, restore cheyyu", "അതെ, പുനഃസ്ഥാപിക്കൂ"))}</button>
+        <button class="btn soft" onclick="closeModal()">${esc(tx120("closeWord"))}</button></div>`);
+      $("#restoreOldYes134").onclick = () => {
+        closeModal();
+        try { restoreState134(d.state); } catch { toast(t("restoreBad")); }
+      };
+      return;
+    }
+    toast(t("restoreBad"));
+  }).catch(() => toast(t("restoreBad")));
+}
+
+/* ---------- PWA: register service worker (web copy only) ---------- */
+(function registerPwa134() {
+  try {
+    if (!/^https?:$/.test(location.protocol)) return;
+    if (!document.querySelector('link[rel="manifest"]')) return;
+    if ("serviceWorker" in navigator)
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+  } catch {}
+})();
+renderOnlineModeState134();
+window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
+  encryptBackup134, decryptBackup134, openOnlineMode134, applyFloatPos134,
 });
