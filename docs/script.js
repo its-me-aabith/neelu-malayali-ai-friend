@@ -1,10 +1,10 @@
 "use strict";
-/* ZELLA website — dark pink-purple glow, category tabs, 3 languages
+/* NEELU website — dark pink-purple glow, category tabs, 3 languages
    (en English, mg Manglish, ml Malayalam). Choice saved in
    localStorage "zella-site-lang". First Version only: 28 live V1
    features in 7 category tabs + 1 Coming Soon tab. */
 /* === UPDATE AFTER APK BUILD: version + size strings live HERE === */
-const APK_VERSION = "v1.3.4";
+const APK_VERSION = "v1.3.5";
 const APK_SIZE = "1.9 MB";
 /* Existing download mechanism kept: direct GitHub Release asset. */
 const APK_URL = "https://github.com/its-me-aabith/zella-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
@@ -12,21 +12,21 @@ const I18N = {
  "en": {
   "nav_features": "Features",
   "nav_demo": "Demo",
-  "use_zella": "Use Zella",
-  "use_zella_note": "Full Zella in your browser — chat, care, levels, Brain memory and voice. No install needed; more features are in the Android app.",
+  "use_zella": "Use Neelu",
+  "use_zella_note": "Full Neelu in your browser — chat, care, levels, Brain memory and voice. No install needed; more features are in the Android app.",
   "nav_creator": "Creator",
   "nav_suggestions": "Suggestions",
   "nav_install": "Install",
   "hero_eyebrow": "● Online · Malayali AI Friend",
-  "hero_title": "Hi, I'm <span class=\"grad\">Zella</span>",
+  "hero_title": "Hi, I'm <span class=\"grad\">Neelu</span>",
   "hero_tagline": "Your live Malayali friend, with memory.<br><span>She remembers you, talks in Malayalam, checks on you gently, and levels up when you care for her.</span>",
   "hero_created": "Created by <strong>Aabith</strong>",
-  "hero_chat_btn": "Chat with Zella",
+  "hero_chat_btn": "Chat with Neelu",
   "hero_install_btn": "Install from GitHub",
   "android_badge": "Android App — Now Available (Offline APK)",
   "apk_btn": "Download Android App (APK) {version}",
   "apk_note": "Offline APK {version} ({size}) — First Version, Core Friend. No internet or key needed for offline mode. For online Gemini chat, add your own free key.",
-  "apk_steps": "Install steps: uninstall old ZELLA first, then download ZELLA.apk, open it, allow install from your browser ('Install unknown apps') if Android asks, then tap Install. Updates are manual — download the new APK here.",
+  "apk_steps": "Install steps: uninstall the old app first, then download ZELLA.apk, open it, allow install from your browser ('Install unknown apps') if Android asks, then tap Install. Updates are manual — download the new APK here.",
   "apk_done": "Download started. Check your downloads, then open ZELLA.apk to install.",
   "stay_connected": "Stay connected for more updates",
   "follow_creator": "Follow Creator @its.me_aabith_",
@@ -38,22 +38,22 @@ const I18N = {
   "features_eyebrow": "// 28 V1 Features · 8 Categories",
   "features_title": "What's Inside",
   "features_intro": "Every category has its own tab — tap a tab to see only that category. First Version shows only what is live now.",
-  "about_eyebrow": "// About Zella",
+  "about_eyebrow": "// About Neelu",
   "about_title": "Not a chatbot.<br>A friend.",
-  "about_p1": "Zella is a Malayali AI <strong>live friend</strong> with <strong>memory</strong>. You log in with your name, she remembers what you teach her, and she knows her creator is always <strong>Aabith</strong>.",
+  "about_p1": "Neelu is a Malayali AI <strong>live friend</strong> with <strong>memory</strong>. You log in with your name, she remembers what you teach her, and she knows her creator is always <strong>Aabith</strong>.",
   "about_p2": "She talks first when you go quiet, tells you when she needs care, and gently checks on you late at night — never over-disturbing.",
-  "about_li1": "Login with your name — Zella uses it everywhere",
+  "about_li1": "Login with your name — Neelu uses it everywhere",
   "about_li2": "Creator is always Aabith",
   "about_li3": "28 live V1 features across 7 categories, plus a Coming Soon tab",
   "about_li4": "Your chat and memory stay on your device",
   "modes_title": "Two Modes",
   "creator_eyebrow": "// Who Created",
   "creator_title": "Created by Aabith",
-  "creator_p": "Visual creator and video editor behind cinema edits, typography and posters. He built Zella so a Malayali could have an AI friend who speaks his language, remembers him, and grows with him — offline as a care game, online as a smart assistant.",
+  "creator_p": "Visual creator and video editor behind cinema edits, typography and posters. He built Neelu so a Malayali could have an AI friend who speaks his language, remembers him, and grows with him — offline as a care game, online as a smart assistant.",
   "github_repo": "GitHub Repo",
   "whats_new_title": "What's new in {version}",
   "whats_new_text": "Chat overlap fixed, floating avatar bubble follows her, keyboard hides the tab bar, Gemini key errors are now specific, Word Chain / Movie Guess / Number Puzzle are playable, password-encrypted backup, and the web app can be added to your home screen. First Version Core Friend — Created by Aabith.",
-  "tutorial_title": "Install Zella from GitHub (Web Version)",
+  "tutorial_title": "Install Neelu from GitHub (Web Version)",
   "voice_cmd_title": "Commands to try — voice or text",
   "voice_cmd_note": "Say it or type it — app controls work both ways. Tap the mic, speak in Manglish or Malayalam, check the text, then send.",
   "xp_title": "How to gain XP",
@@ -63,7 +63,7 @@ const I18N = {
   "routine_li2": "Win each mini game 3 times — up to 45 XP",
   "routine_li3": "Daily missions — 12 XP",
   "routine_li4": "Chat 10 unique messages — 10 XP",
-  "routine_note": "At that pace: Lv.2 in about 2 days, Lv.4 Max Zella in about a week of real care.",
+  "routine_note": "At that pace: Lv.2 in about 2 days, Lv.4 Max Neelu in about a week of real care.",
   "farming_title": "No farming, only friendship",
   "farming_li1": "Care actions have cooldowns — spam earns nothing",
   "farming_li2": "Daily caps per category, reset at midnight IST",
@@ -71,10 +71,10 @@ const I18N = {
   "farming_li4": "Hints are vague mood clues, never direct answers",
   "demo_eyebrow": "// Try It",
   "demo_title": "Chat Demo",
-  "demo_intro": "Chat with Zella in your selected language. Offline demo replies by default — add your own free Gemini API key below for real online replies, here and in the app.",
+  "demo_intro": "Chat with Neelu in your selected language. Offline demo replies by default — add your own free Gemini API key below for real online replies, here and in the app.",
   "demo_sub": "demo · offline replies",
   "demo_send": "Send",
-  "demo_placeholder": "Message Zella...",
+  "demo_placeholder": "Message Neelu...",
   "key_label": "Gemini API Key (online chat)",
   "key_ph": "Paste your key here",
   "key_save": "Save Key", "key_clear": "Remove Key", "key_show": "Show", "key_hide": "Hide",
@@ -93,16 +93,16 @@ const I18N = {
   "key_invalid": "That API key is invalid. Copy the full key again from aistudio.google.com/apikey. Offline reply given.",
   "key_not_enabled": "Gemini API is not enabled for that key/project, or the key is restricted. Enable the Generative Language API, then try again. Offline reply given.",
   "key_model": "Gemini model not found for that key. Try Test Connection. Offline reply given.",
-  "footer_quote": "\"Zella is not just an app,<br><em>she is a friend.</em>\"",
-  "footer_line": "ZELLA {version} — Malayali AI Friend · Created by Aabith",
+  "footer_quote": "\"Neelu is not just an app,<br><em>she is a friend.</em>\"",
+  "footer_line": "NEELU {version} — Malayali AI Friend · Created by Aabith",
   "license_line": "License: personal, non-commercial use only. No renaming, republishing, or selling. Created by Aabith — credit must remain.",
   "sugg_eyebrow": "// Suggestions & Comments",
-  "sugg_title": "Suggest Something for Zella",
-  "sugg_intro": "Got an idea, a comment, or something to fix? Write it here — submitting opens GitHub with your suggestion pre-filled as an <strong>issue</strong> on Zella's repo. You need a <strong>free GitHub account</strong> to post it, and once posted, <strong>everyone can read it</strong> and join the discussion. This website itself stores nothing.",
+  "sugg_title": "Suggest Something for Neelu",
+  "sugg_intro": "Got an idea, a comment, or something to fix? Write it here — submitting opens GitHub with your suggestion pre-filled as an <strong>issue</strong> on Neelu's repo. You need a <strong>free GitHub account</strong> to post it, and once posted, <strong>everyone can read it</strong> and join the discussion. This website itself stores nothing.",
   "sugg_name_label": "Your name (optional)",
   "sugg_name_placeholder": "Your name...",
   "sugg_text_label": "Your suggestion",
-  "sugg_text_placeholder": "What should Zella get next? What did you like, or what went wrong?...",
+  "sugg_text_placeholder": "What should Neelu get next? What did you like, or what went wrong?...",
   "sugg_submit": "Post Suggestion on GitHub",
   "sugg_see_all": "See All Suggestions",
   "sugg_error": "Please write your suggestion first — the box can't be empty.",
@@ -112,7 +112,7 @@ const I18N = {
   "game_xp": "<strong>XP:</strong> 15 / 10 / 5 for your first 3 wins each day.",
   "marquee": [
    "LIVE FRIEND",
-   "BRAIN OF ZELLA",
+   "BRAIN OF NEELU",
    "CARE & LEVEL",
    "MALAYALAM VOICE",
    "FLOATING AVATAR",
@@ -127,7 +127,7 @@ const I18N = {
    ],
    [
     "Offline Mode",
-    "Care for Zella, earn XP, level her up. No internet."
+    "Care for Neelu, earn XP, level her up. No internet."
    ]
   ],
   "steps": [
@@ -136,7 +136,7 @@ const I18N = {
     "github.com/its-me-aabith/zella-malayali-ai-friend"
    ],
    [
-    "Download Zella",
+    "Download Neelu",
     "Code → Download ZIP and extract, or git clone the repo."
    ],
    [
@@ -182,14 +182,14 @@ const I18N = {
    ],
    [
     "Friend",
-    "Pink Bow skin + Brain of Zella, reactions"
+    "Pink Bow skin + Brain of Neelu, reactions"
    ],
    [
     "Smart",
     "Star skin + live speech & care alerts"
    ],
    [
-    "Max Zella",
+    "Max Neelu",
     "Golden Crown skin + full live friend"
    ]
   ],
@@ -237,7 +237,7 @@ const I18N = {
    ],
    [
     "Guess the Number",
-    "Zella picks a number. Guess, and she tells you higher or lower."
+    "Neelu picks a number. Guess, and she tells you higher or lower."
    ],
    [
     "Reaction Test",
@@ -245,11 +245,11 @@ const I18N = {
    ],
    [
     "Word Chain",
-    "Zella says a word — you reply with a word starting with its last letter."
+    "Neelu says a word — you reply with a word starting with its last letter."
    ],
    [
     "Movie Guess",
-    "Guess the Malayalam movie from Zella's clues."
+    "Guess the Malayalam movie from Neelu's clues."
    ],
    [
     "Number Puzzle",
@@ -257,11 +257,11 @@ const I18N = {
    ]
   ],
   "demo_chips": [
-   "Hi Zella",
+   "Hi Neelu",
    "Tell me a joke",
    "Who created you?",
    "How do I level up?",
-   "Brain of Zella entha?",
+   "Brain of Neelu entha?",
    "Live friend aano?",
    "How do I install?"
   ],
@@ -269,13 +269,13 @@ const I18N = {
    {
     "id": "overview",
     "label": "Overview",
-    "intro": "What Zella is, who created her, the two modes, and how to install.",
+    "intro": "What Neelu is, who created her, the two modes, and how to install.",
     "cards": []
    },
    {
     "id": "care",
     "label": "Care & Level",
-    "intro": "Care for Zella every day, earn XP slowly, and unlock more as she levels up.",
+    "intro": "Care for Neelu every day, earn XP slowly, and unlock more as she levels up.",
     "cards": [
      [
       "Care Actions",
@@ -283,11 +283,11 @@ const I18N = {
      ],
      [
       "XP & 4 Levels",
-      "Hard, slow levelling: Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Zella 600. Real care, not spam."
+      "Hard, slow levelling: Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. Real care, not spam."
      ],
      [
       "Skins & Level Unlocks",
-      "Features and skins unlock step by step as Zella levels up — not everything at once, so every level feels earned."
+      "Features and skins unlock step by step as Neelu levels up — not everything at once, so every level feels earned."
      ],
      [
       "Basic Mini Games",
@@ -302,14 +302,14 @@ const I18N = {
    {
     "id": "chat",
     "label": "Chat & Brain Memory",
-    "intro": "Talk offline or online — and Zella remembers what you teach her.",
+    "intro": "Talk offline or online — and Neelu remembers what you teach her.",
     "cards": [
      [
       "Offline Manglish Brain",
       "No internet needed: jokes, stories, calculator and commands in Manglish, right on your phone."
      ],
      [
-      "Brain of Zella Memory",
+      "Brain of Neelu Memory",
       "Add, edit, delete and pin facts she should remember. She uses them in chat, and they stay on your device."
      ],
      [
@@ -318,7 +318,7 @@ const I18N = {
      ],
      [
       "Swipe-to-Reply & Reactions",
-      "WhatsApp-style swipe-to-reply and emoji reactions. Zella sometimes reacts back, by context."
+      "WhatsApp-style swipe-to-reply and emoji reactions. Neelu sometimes reacts back, by context."
      ],
      [
       "Gemini Chat — Your Own Key",
@@ -333,11 +333,11 @@ const I18N = {
     "cards": [
      [
       "Female Voice — 3 Languages",
-      "Zella speaks Manglish, Malayalam and English in a clean, standard female voice. Manglish is read aloud as proper Malayalam."
+      "Neelu speaks Manglish, Malayalam and English in a clean, standard female voice. Manglish is read aloud as proper Malayalam."
      ],
      [
       "Language Detection",
-      "Write or speak in Manglish, Malayalam or English — Zella detects your language and replies in it."
+      "Write or speak in Manglish, Malayalam or English — Neelu detects your language and replies in it."
      ],
      [
       "Emojis Are Never Read Aloud",
@@ -348,11 +348,11 @@ const I18N = {
    {
     "id": "live",
     "label": "Live Feeling",
-    "intro": "Zella feels alive — she checks on you, speaks up, and floats with you.",
+    "intro": "Neelu feels alive — she checks on you, speaks up, and floats with you.",
     "cards": [
      [
       "Animated Floating Avatar",
-      "Zella floats over other apps with animation and expression bubbles. Turn it on in Settings and allow 'Display over other apps'."
+      "Neelu floats over other apps with animation and expression bubbles. Turn it on in Settings and allow 'Display over other apps'."
      ],
      [
       "Tap to Speak / Tap to Mute",
@@ -375,19 +375,19 @@ const I18N = {
    {
     "id": "controls",
     "label": "Controls",
-    "intro": "Control apps by voice or text — Zella helps, you stay in charge.",
+    "intro": "Control apps by voice or text — Neelu helps, you stay in charge.",
     "cards": [
      [
       "App Controls — Voice + Text",
-      "Say or type 'YouTube thurakku' — Zella opens the app for you. Both voice and text control work."
+      "Say or type 'YouTube thurakku' — Neelu opens the app for you. Both voice and text control work."
      ],
      [
       "YouTube Search",
-      "Ask Zella to search YouTube and she opens the results for you."
+      "Ask Neelu to search YouTube and she opens the results for you."
      ],
      [
       "WhatsApp Draft",
-      "Zella prepares your WhatsApp message draft — you check it and tap Send yourself."
+      "Neelu prepares your WhatsApp message draft — you check it and tap Send yourself."
      ],
      [
       "Commands Button",
@@ -402,7 +402,7 @@ const I18N = {
     "cards": [
      [
       "Fingerprint / PIN Lock",
-      "Real security for your Zella: unlock with your fingerprint or PIN."
+      "Real security for your Neelu: unlock with your fingerprint or PIN."
      ],
      [
       "Settings Categories",
@@ -414,7 +414,7 @@ const I18N = {
      ],
      [
       "Backup & Restore",
-      "Back up your Zella data and restore it when you need it."
+      "Back up your Neelu data and restore it when you need it."
      ],
      [
       "Update Checker & Feedback",
@@ -437,11 +437,11 @@ const I18N = {
      ],
      [
       "Music Library",
-      "Play music inside Zella with background playback while you use other apps."
+      "Play music inside Neelu with background playback while you use other apps."
      ],
      [
       "Screen Share",
-      "With your permission, Zella sees your screen and helps by voice."
+      "With your permission, Neelu sees your screen and helps by voice."
      ],
      [
       "Email",
@@ -463,15 +463,15 @@ const I18N = {
    }
   ],
   "demo": {
-   "hello": "{wish}! I'm Zella. Talk to me — ask me a joke, about levels, or how to install.",
-   "greet": "{wish}! I'm Zella, your Malayali AI friend. What's up?",
+   "hello": "{wish}! I'm Neelu. Talk to me — ask me a joke, about levels, or how to install.",
+   "greet": "{wish}! I'm Neelu, your Malayali AI friend. What's up?",
    "wish_ok": "{wish}! How are you?",
    "wish_fix": "Hehe, it's {part} now. {wish}!",
    "creator": "I was created by Aabith, my creator — AEMP4 visual creator. Instagram: @its.me_aabith_",
-   "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Zella 600. Care for me — food, water, sleep, bath, play, talk — finish missions and win basic games. Cooldowns and daily caps keep it real.",
-   "install": "Download the Android APK {version} ({size}) from this page — uninstall old ZELLA first, allow install from your browser, then install. Or get the web version from GitHub: github.com/its-me-aabith/zella-malayali-ai-friend",
+   "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. Care for me — food, water, sleep, bath, play, talk — finish missions and win basic games. Cooldowns and daily caps keep it real.",
+   "install": "Download the Android APK {version} ({size}) from this page — uninstall the old app first, allow install from your browser, then install. Or get the web version from GitHub: github.com/its-me-aabith/zella-malayali-ai-friend",
    "voice": "In the real app I talk in a clean female voice — Manglish, Malayalam and English — and I never read emojis aloud. This is only a small demo.",
-   "brain": "My Brain of Zella remembers what you teach me — add, edit, pin or delete facts anytime. It stays on your phone only.",
+   "brain": "My Brain of Neelu remembers what you teach me — add, edit, pin or delete facts anytime. It stays on your phone only.",
    "livefriend": "I'm your live friend! If you go quiet I'll check on you, and if I need care I'll tell you myself. Late at night I'll gently ask — aren't you sleeping? Shall we talk or play?",
    "bye": "Good night! Let's talk again tomorrow. Sweet dreams.",
    "fallback": "Got it! This is a demo — in the real app I reply much better, with memory, voice and Gemini. Try asking for a joke!",
@@ -485,21 +485,21 @@ const I18N = {
  "mg": {
   "nav_features": "Features",
   "nav_demo": "Demo",
-  "use_zella": "Zella Use Cheyyu",
-  "use_zella_note": "Browser-il thanne full Zella — chat, care, levels, Brain memory, voice. Install venda; kooduthal features Android app-il undu.",
+  "use_zella": "Neelu Use Cheyyu",
+  "use_zella_note": "Browser-il thanne full Neelu — chat, care, levels, Brain memory, voice. Install venda; kooduthal features Android app-il undu.",
   "nav_creator": "Creator",
   "nav_suggestions": "Suggestions",
   "nav_install": "Install",
   "hero_eyebrow": "● Online · Malayali AI Friend",
-  "hero_title": "Hai, njan <span class=\"grad\">Zella</span>",
+  "hero_title": "Hai, njan <span class=\"grad\">Neelu</span>",
   "hero_tagline": "Memory ulla ninte live Malayali friend.<br><span>Aval ninne orkkum, Malayalam samsaarikkum, gently ninne check cheyyum, nee care cheythaal level up aakum.</span>",
   "hero_created": "Undaakkiyathu <strong>Aabith</strong>",
-  "hero_chat_btn": "Zella-yodu Chat Cheyyu",
+  "hero_chat_btn": "Neelu-vinodu Chat Cheyyu",
   "hero_install_btn": "GitHub-il Ninnu Install Cheyyu",
   "android_badge": "Android App — Ippo Kittum (Offline APK)",
   "apk_btn": "Android App Download Cheyyu (APK) {version}",
   "apk_note": "Offline APK {version} ({size}) — First Version, Core Friend. Offline mode-inu internet-um key-um venda. Online Gemini chat-inu swantham free key add cheyyu.",
-  "apk_steps": "Install steps: aadyam pazhaya ZELLA uninstall cheyyu, pinne ZELLA.apk download cheythu open cheyyu, Android chodichaal browser-il ninnu install allow cheyyu ('Install unknown apps'), pinne Install tap cheyyu. Update manual aanu — puthiya APK ivide ninnu download cheyyanam.",
+  "apk_steps": "Install steps: aadyam pazhaya app uninstall cheyyu, pinne ZELLA.apk download cheythu open cheyyu, Android chodichaal browser-il ninnu install allow cheyyu ('Install unknown apps'), pinne Install tap cheyyu. Update manual aanu — puthiya APK ivide ninnu download cheyyanam.",
   "apk_done": "Download thudangi. Downloads nokki ZELLA.apk open cheythu install cheyyu.",
   "stay_connected": "Kooduthal updates-inu connected aayi irikku",
   "follow_creator": "Creator-ne Follow Cheyyu @its.me_aabith_",
@@ -511,22 +511,22 @@ const I18N = {
   "features_eyebrow": "// 28 V1 Features · 8 Categories",
   "features_title": "Enthokke Undu Ullil",
   "features_intro": "Oro category-kkum swantham tab undu — aa category mathram kaanan tab tap cheyyu. First Version-il ippo live aayathu mathrame kaanikku.",
-  "about_eyebrow": "// Zella-ye Kurichu",
+  "about_eyebrow": "// Neelu-vine Kurichu",
   "about_title": "Chatbot alla.<br>Oru friend aanu.",
-  "about_p1": "Zella <strong>memory</strong> ulla oru Malayali AI <strong>live friend</strong> aanu. Nee ninte peru vechu login cheyyum, nee padippikkunnathu aval orkkum, avalude creator eppozhum <strong>Aabith</strong> aanennum avalkku ariyam.",
+  "about_p1": "Neelu <strong>memory</strong> ulla oru Malayali AI <strong>live friend</strong> aanu. Nee ninte peru vechu login cheyyum, nee padippikkunnathu aval orkkum, avalude creator eppozhum <strong>Aabith</strong> aanennum avalkku ariyam.",
   "about_p2": "Nee silent aayaal aval aadyam samsaarikkum, care venamenkil aval parayum, raathri vaiki gently ninne check cheyyum — orikkalum over-disturb cheyyilla.",
-  "about_li1": "Ninte peru vechu login — Zella ellaayidathum aa peru upayogikkum",
+  "about_li1": "Ninte peru vechu login — Neelu ellaayidathum aa peru upayogikkum",
   "about_li2": "Creator eppozhum Aabith thanne",
   "about_li3": "7 categories-il aayi 28 live V1 features, pinne oru Coming Soon tab-um",
   "about_li4": "Ninte chat-um memory-um ninte device-il thanne nilkkum",
   "modes_title": "Randu Modes",
   "creator_eyebrow": "// Aaraanu Undaakkiyathu",
   "creator_title": "Undaakkiyathu Aabith",
-  "creator_p": "Cinema edits, typography, posters ennivayude pinnile visual creator-um video editor-um aanu Aabith. Oru Malayalikku avante bhaashayil samsaarikkunna, avane orkkunna, avanodu koode valarunna oru AI friend venam ennu karuthi aanu avan Zella-ye undaakkiyathu — offline-il care game aayi, online-il smart assistant aayi.",
+  "creator_p": "Cinema edits, typography, posters ennivayude pinnile visual creator-um video editor-um aanu Aabith. Oru Malayalikku avante bhaashayil samsaarikkunna, avane orkkunna, avanodu koode valarunna oru AI friend venam ennu karuthi aanu avan Neelu-vine undaakkiyathu — offline-il care game aayi, online-il smart assistant aayi.",
   "github_repo": "GitHub Repo",
   "whats_new_title": "{version}-il puthiyathu enthellam",
   "whats_new_text": "Chat overlap fix aayi, floating avatar bubble avalude koode neengum, keyboard varumbol tab bar marayum, Gemini key errors ippo clear aayi parayum, Word Chain / Movie Guess / Number Puzzle kalikkam, password-encrypted backup, web app home screen-ilekku add cheyyam. First Version Core Friend — Created by Aabith.",
-  "tutorial_title": "GitHub-il Ninnu Zella Install Cheyyu (Web Version)",
+  "tutorial_title": "GitHub-il Ninnu Neelu Install Cheyyu (Web Version)",
   "voice_cmd_title": "Try cheyyenda commands — voice allenkil text",
   "voice_cmd_note": "Parayaam allenkil type cheyyaam — app controls randu vazhiyum work cheyyum. Mic tap cheyyu, Manglish-ilo Malayalam-ilo samsaarikkuka, text check cheythu send cheyyu.",
   "xp_title": "XP engane kittum",
@@ -536,7 +536,7 @@ const I18N = {
   "routine_li2": "Oro mini game-um 3 pravashyam jayikkuka — 45 XP vare",
   "routine_li3": "Daily missions — 12 XP",
   "routine_li4": "10 unique chat messages — 10 XP",
-  "routine_note": "Aa speed-il: Lv.2 randu divasam kondu, Lv.4 Max Zella oru aazhcha nalla care kondu.",
+  "routine_note": "Aa speed-il: Lv.2 randu divasam kondu, Lv.4 Max Neelu oru aazhcha nalla care kondu.",
   "farming_title": "Farming illa, friendship mathram",
   "farming_li1": "Care actions-inu cooldown undu — spam cheythaal onnum kittilla",
   "farming_li2": "Oro category-kkum daily cap, midnight IST reset aakum",
@@ -544,10 +544,10 @@ const I18N = {
   "farming_li4": "Hints vague mood clues mathram, direct answer orikkalum illa",
   "demo_eyebrow": "// Try Cheyyu",
   "demo_title": "Chat Demo",
-  "demo_intro": "Select cheytha bhaashayil Zella-yodu chat cheyyu. Default offline demo replies — real online replies-inu thazhe ninte swantham free Gemini API key add cheyyu, ivideyum app-ilum work aakum.",
+  "demo_intro": "Select cheytha bhaashayil Neelu-vinodu chat cheyyu. Default offline demo replies — real online replies-inu thazhe ninte swantham free Gemini API key add cheyyu, ivideyum app-ilum work aakum.",
   "demo_sub": "demo · offline replies",
   "demo_send": "Send",
-  "demo_placeholder": "Zella-kku message ayakkuka...",
+  "demo_placeholder": "Neelu-vinu message ayakkuka...",
   "key_label": "Gemini API Key (online chat)",
   "key_ph": "Ninte key ivide paste cheyyu",
   "key_save": "Key Save Cheyyu", "key_clear": "Key Remove Cheyyu", "key_show": "Kaanikku", "key_hide": "Maraykku",
@@ -563,16 +563,16 @@ const I18N = {
   "key_invalid": "Aa API key invalid aanu. aistudio.google.com/apikey-il ninnu full key veendum copy cheyyu. Offline reply thannu.",
   "key_not_enabled": "Aa key/project-inu Gemini API enable cheythittilla, allenkil key restricted aanu. Generative Language API enable cheythu veendum try cheyyu. Offline reply thannu.",
   "key_model": "Aa key-kku Gemini model kandilla. Test Connection try cheyyu. Offline reply thannu.",
-  "footer_quote": "\"Zella oru app mathram alla,<br><em>aval oru friend aanu.</em>\"",
-  "footer_line": "ZELLA {version} — Malayali AI Friend · Undaakkiyathu Aabith",
+  "footer_quote": "\"Neelu oru app mathram alla,<br><em>aval oru friend aanu.</em>\"",
+  "footer_line": "NEELU {version} — Malayali AI Friend · Undaakkiyathu Aabith",
   "license_line": "License: personal, non-commercial use mathram. Rename, republish, sell cheyyan paadilla. Created by Aabith — credit nilanirthanam.",
   "sugg_eyebrow": "// Suggestions & Comments",
-  "sugg_title": "Zella-kku Enthenkilum Suggest Cheyyu",
-  "sugg_intro": "Oru idea, comment, allenkil fix cheyyenda enthenkilum undo? Ivide ezhuthu — submit cheythaal GitHub thurakkum, ninte suggestion Zella-yude repo-yil oru <strong>issue</strong> aayi pre-fill cheythirikkum. Post cheyyan <strong>free GitHub account</strong> venam, post cheythaal <strong>ellaavarkkum vaayikkaam</strong>, discussion-il cherukayum cheyyaam. Ee website onnum store cheyyilla.",
+  "sugg_title": "Neelu-vinu Enthenkilum Suggest Cheyyu",
+  "sugg_intro": "Oru idea, comment, allenkil fix cheyyenda enthenkilum undo? Ivide ezhuthu — submit cheythaal GitHub thurakkum, ninte suggestion Neelu-vinte repo-yil oru <strong>issue</strong> aayi pre-fill cheythirikkum. Post cheyyan <strong>free GitHub account</strong> venam, post cheythaal <strong>ellaavarkkum vaayikkaam</strong>, discussion-il cherukayum cheyyaam. Ee website onnum store cheyyilla.",
   "sugg_name_label": "Ninte peru (optional)",
   "sugg_name_placeholder": "Ninte peru...",
   "sugg_text_label": "Ninte suggestion",
-  "sugg_text_placeholder": "Zella-kku aduthathu enthu kittanam? Enthu ishtappettu, allenkil enthu thetti?...",
+  "sugg_text_placeholder": "Neelu-vinu aduthathu enthu kittanam? Enthu ishtappettu, allenkil enthu thetti?...",
   "sugg_submit": "GitHub-il Suggestion Post Cheyyu",
   "sugg_see_all": "Ella Suggestions-um Kaanu",
   "sugg_error": "Aadyam ninte suggestion ezhuthu — box empty aakaan paadilla.",
@@ -582,7 +582,7 @@ const I18N = {
   "game_xp": "<strong>XP:</strong> divasathe aadyathe 3 jayangalukku 15 / 10 / 5.",
   "marquee": [
    "LIVE FRIEND",
-   "BRAIN OF ZELLA",
+   "BRAIN OF NEELU",
    "CARE & LEVEL",
    "MALAYALAM VOICE",
    "FLOATING AVATAR",
@@ -597,7 +597,7 @@ const I18N = {
    ],
    [
     "Offline Mode",
-    "Zella-ye care cheyyu, XP neduka, level up cheyyuka. Internet venda."
+    "Neelu-vine care cheyyu, XP neduka, level up cheyyuka. Internet venda."
    ]
   ],
   "steps": [
@@ -606,7 +606,7 @@ const I18N = {
     "github.com/its-me-aabith/zella-malayali-ai-friend"
    ],
    [
-    "Zella download cheyyu",
+    "Neelu download cheyyu",
     "Code → Download ZIP, extract cheyyu, allenkil repo git clone cheyyu."
    ],
    [
@@ -652,14 +652,14 @@ const I18N = {
    ],
    [
     "Friend",
-    "Pink Bow skin + Brain of Zella, reactions"
+    "Pink Bow skin + Brain of Neelu, reactions"
    ],
    [
     "Smart",
     "Star skin + live speech, care alerts"
    ],
    [
-    "Max Zella",
+    "Max Neelu",
     "Golden Crown skin + full live friend"
    ]
   ],
@@ -707,7 +707,7 @@ const I18N = {
    ],
    [
     "Guess the Number",
-    "Zella oru number choose cheyyum. Guess cheyyu, kooduthal aano kuravaano ennu aval parayum."
+    "Neelu oru number choose cheyyum. Guess cheyyu, kooduthal aano kuravaano ennu aval parayum."
    ],
    [
     "Reaction Test",
@@ -715,11 +715,11 @@ const I18N = {
    ],
    [
     "Word Chain",
-    "Zella oru vakku parayum — avasana aksharathil thudangunna vakku nee parayanam."
+    "Neelu oru vakku parayum — avasana aksharathil thudangunna vakku nee parayanam."
    ],
    [
     "Movie Guess",
-    "Zella-yude clues vechu Malayalam movie guess cheyyu."
+    "Neelu-vinte clues vechu Malayalam movie guess cheyyu."
    ],
    [
     "Number Puzzle",
@@ -727,11 +727,11 @@ const I18N = {
    ]
   ],
   "demo_chips": [
-   "Hai Zella",
+   "Hai Neelu",
    "Joke parayu",
    "Aaraanu ninne undaakkiyathu?",
    "Engane level up cheyyaam?",
-   "Brain of Zella entha?",
+   "Brain of Neelu entha?",
    "Live friend aano?",
    "Engane install cheyyaam?"
   ],
@@ -739,13 +739,13 @@ const I18N = {
    {
     "id": "overview",
     "label": "Aadyam Ariyaam",
-    "intro": "Zella enthaanu, aaraanu undaakkiyathu, randu modes, engane install cheyyaam.",
+    "intro": "Neelu enthaanu, aaraanu undaakkiyathu, randu modes, engane install cheyyaam.",
     "cards": []
    },
    {
     "id": "care",
     "label": "Care & Level",
-    "intro": "Daily Zella-ye care cheyyu, pathukke XP neduka, level up aakumbol kooduthal unlock cheyyuka.",
+    "intro": "Daily Neelu-vine care cheyyu, pathukke XP neduka, level up aakumbol kooduthal unlock cheyyuka.",
     "cards": [
      [
       "Care Actions",
@@ -753,11 +753,11 @@ const I18N = {
      ],
      [
       "XP & 4 Levels",
-      "Hard, slow levelling: Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Zella 600. Real care, spam alla."
+      "Hard, slow levelling: Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. Real care, spam alla."
      ],
      [
       "Skins & Level Unlocks",
-      "Zella level up aakumbol features-um skins-um step by step unlock aakum — ellaam orumichu alla, oro level-um nediyathu pole thonnum."
+      "Neelu level up aakumbol features-um skins-um step by step unlock aakum — ellaam orumichu alla, oro level-um nediyathu pole thonnum."
      ],
      [
       "Basic Mini Games",
@@ -772,14 +772,14 @@ const I18N = {
    {
     "id": "chat",
     "label": "Chat & Brain Memory",
-    "intro": "Offline aayum online aayum samsaarikkuka — nee padippikkunnathu Zella orkkum.",
+    "intro": "Offline aayum online aayum samsaarikkuka — nee padippikkunnathu Neelu orkkum.",
     "cards": [
      [
       "Offline Manglish Brain",
       "Internet venda: jokes, kathakal, calculator, commands — ellaam Manglish-il, ninte phone-il thanne."
      ],
      [
-      "Brain of Zella Memory",
+      "Brain of Neelu Memory",
       "Aval orkkenda facts add, edit, delete, pin cheyyam. Chat-il aval athu upayogikkum, ellaam ninte device-il thanne nilkkum."
      ],
      [
@@ -788,7 +788,7 @@ const I18N = {
      ],
      [
       "Swipe-to-Reply & Reactions",
-      "WhatsApp-style swipe-to-reply-um emoji reactions-um. Chilappol Zella context anusarichu react cheyyum."
+      "WhatsApp-style swipe-to-reply-um emoji reactions-um. Chilappol Neelu context anusarichu react cheyyum."
      ],
      [
       "Gemini Chat — Ninte Swantham Key",
@@ -803,11 +803,11 @@ const I18N = {
     "cards": [
      [
       "Female Voice — 3 Bhaashakal",
-      "Zella Manglish, Malayalam, English — clean, standard female voice-il samsaarikkum. Manglish nalla Malayalam aayi vaayichu kelppikkum."
+      "Neelu Manglish, Malayalam, English — clean, standard female voice-il samsaarikkum. Manglish nalla Malayalam aayi vaayichu kelppikkum."
      ],
      [
       "Language Detection",
-      "Manglish, Malayalam allenkil English-il ezhuthuka allenkil samsaarikkuka — Zella ninte bhaasha kandethi athil thanne reply tharum."
+      "Manglish, Malayalam allenkil English-il ezhuthuka allenkil samsaarikkuka — Neelu ninte bhaasha kandethi athil thanne reply tharum."
      ],
      [
       "Emojis Orikkalum Vaayichu Kelppikkilla",
@@ -818,11 +818,11 @@ const I18N = {
    {
     "id": "live",
     "label": "Live Feeling",
-    "intro": "Zella jeevan ullathu pole thonnum — aval ninne check cheyyum, samsaarikkum, ninte koode float cheyyum.",
+    "intro": "Neelu jeevan ullathu pole thonnum — aval ninne check cheyyum, samsaarikkum, ninte koode float cheyyum.",
     "cards": [
      [
       "Animated Floating Avatar",
-      "Zella animation-um expression bubbles-um aayi mattu apps-inu mukalil float cheyyum. Settings-il on cheythu 'Display over other apps' allow cheyyu."
+      "Neelu animation-um expression bubbles-um aayi mattu apps-inu mukalil float cheyyum. Settings-il on cheythu 'Display over other apps' allow cheyyu."
      ],
      [
       "Tap Cheythaal Samsaarikkum / Veendum Tap Cheythaal Mute",
@@ -845,19 +845,19 @@ const I18N = {
    {
     "id": "controls",
     "label": "Controls",
-    "intro": "Voice allenkil text vechu apps control cheyyu — Zella sahayikkum, control ninte kayyil thanne.",
+    "intro": "Voice allenkil text vechu apps control cheyyu — Neelu sahayikkum, control ninte kayyil thanne.",
     "cards": [
      [
       "App Controls — Voice + Text",
-      "'YouTube thurakku' ennu parayaam allenkil type cheyyaam — Zella app thurannu tharum. Voice-um text-um randum work cheyyum."
+      "'YouTube thurakku' ennu parayaam allenkil type cheyyaam — Neelu app thurannu tharum. Voice-um text-um randum work cheyyum."
      ],
      [
       "YouTube Search",
-      "YouTube-il search cheyyan Zella-yodu parayu, aval results thurannu tharum."
+      "YouTube-il search cheyyan Neelu-vinodu parayu, aval results thurannu tharum."
      ],
      [
       "WhatsApp Draft",
-      "Zella ninte WhatsApp message draft ready aakkum — nee check cheythu swantham Send amarthanam."
+      "Neelu ninte WhatsApp message draft ready aakkum — nee check cheythu swantham Send amarthanam."
      ],
      [
       "Commands Button",
@@ -872,7 +872,7 @@ const I18N = {
     "cards": [
      [
       "Fingerprint / PIN Lock",
-      "Ninte Zella-kku real security: fingerprint allenkil PIN vechu unlock cheyyu."
+      "Ninte Neelu-vinu real security: fingerprint allenkil PIN vechu unlock cheyyu."
      ],
      [
       "Settings Categories",
@@ -884,7 +884,7 @@ const I18N = {
      ],
      [
       "Backup & Restore",
-      "Ninte Zella data backup cheyyu, aavashyam varumbol restore cheyyu."
+      "Ninte Neelu data backup cheyyu, aavashyam varumbol restore cheyyu."
      ],
      [
       "Update Checker & Feedback",
@@ -907,11 +907,11 @@ const I18N = {
      ],
      [
       "Music Library",
-      "Zella-kku ullil music play cheyyam, mattu apps upayogikkumbolum background playback continue cheyyum."
+      "Neelu-vinu ullil music play cheyyam, mattu apps upayogikkumbolum background playback continue cheyyum."
      ],
      [
       "Screen Share",
-      "Ninte permission-odu koodi, Zella ninte screen kandu voice vechu sahayikkum."
+      "Ninte permission-odu koodi, Neelu ninte screen kandu voice vechu sahayikkum."
      ],
      [
       "Email",
@@ -933,15 +933,15 @@ const I18N = {
    }
   ],
   "demo": {
-   "hello": "{wish}! Njan Zella. Ennodu samsaarikkuka — joke, levels, allenkil engane install cheyyaam ennu chodikku.",
-   "greet": "{wish}! Njan Zella, ninte Malayali AI friend. Entha vishesham?",
+   "hello": "{wish}! Njan Neelu. Ennodu samsaarikkuka — joke, levels, allenkil engane install cheyyaam ennu chodikku.",
+   "greet": "{wish}! Njan Neelu, ninte Malayali AI friend. Entha vishesham?",
    "wish_ok": "{wish}! Sugam aano?",
    "wish_fix": "Hehe, ippo {part} aanu. {wish}!",
    "creator": "Enne undaakkiyathu Aabith aanu, ente creator — AEMP4 visual creator. Instagram: @its.me_aabith_",
-   "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Zella 600. Enne care cheyyu — food, water, sleep, bath, play, talk — missions kazhikku, basic games jayikku. Cooldowns-um daily caps-um athu real aakki nirthum.",
-   "install": "Ee page-il ninnu Android APK {version} ({size}) download cheyyu — aadyam pazhaya ZELLA uninstall cheyyu, browser-il ninnu install allow cheyyu, pinne install cheyyu. Allenkil web version GitHub-il ninnu edukkaam: github.com/its-me-aabith/zella-malayali-ai-friend",
+   "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. Enne care cheyyu — food, water, sleep, bath, play, talk — missions kazhikku, basic games jayikku. Cooldowns-um daily caps-um athu real aakki nirthum.",
+   "install": "Ee page-il ninnu Android APK {version} ({size}) download cheyyu — aadyam pazhaya app uninstall cheyyu, browser-il ninnu install allow cheyyu, pinne install cheyyu. Allenkil web version GitHub-il ninnu edukkaam: github.com/its-me-aabith/zella-malayali-ai-friend",
    "voice": "Real app-il njan clean female voice-il samsaarikkum — Manglish, Malayalam, English — emojis orikkalum vaayichu kelppikkilla. Ithu cheriya demo mathram aanu.",
-   "brain": "Ente Brain of Zella nee padippikkunnathu orkkum — facts eppozhum add, edit, pin, delete cheyyam. Athu ninte phone-il mathram nilkkum.",
+   "brain": "Ente Brain of Neelu nee padippikkunnathu orkkum — facts eppozhum add, edit, pin, delete cheyyam. Athu ninte phone-il mathram nilkkum.",
    "livefriend": "Njan ninte live friend aanu! Nee silent aayaal njan ninne check cheyyum, care venamenkil njan thanne parayum. Raathri vaiki njan gently chodikkum — nee urangunille? Samsaarikkam allenkil kalikkam?",
    "bye": "Good night! Naale veendum samsaarikkam. Sweet dreams.",
    "fallback": "Manassilaayi! Ithu demo aanu — real app-il njan ithilum nannaayi reply tharum, memory, voice, Gemini ellaamodu koodi. Joke chodikku!",
@@ -955,21 +955,21 @@ const I18N = {
  "ml": {
   "nav_features": "ഫീച്ചറുകൾ",
   "nav_demo": "ഡെമോ",
-  "use_zella": "Zella ഉപയോഗിക്കൂ",
-  "use_zella_note": "ബ്രൗസറിൽ തന്നെ മുഴുവൻ Zella — ചാറ്റ്, പരിചരണം, ലെവലുകൾ, Brain ഓർമ്മ, ശബ്ദം. ഇൻസ്റ്റാൾ വേണ്ട; കൂടുതൽ ഫീച്ചറുകൾ Android ആപ്പിലുണ്ട്.",
+  "use_zella": "Neelu ഉപയോഗിക്കൂ",
+  "use_zella_note": "ബ്രൗസറിൽ തന്നെ മുഴുവൻ Neelu — ചാറ്റ്, പരിചരണം, ലെവലുകൾ, Brain ഓർമ്മ, ശബ്ദം. ഇൻസ്റ്റാൾ വേണ്ട; കൂടുതൽ ഫീച്ചറുകൾ Android ആപ്പിലുണ്ട്.",
   "nav_creator": "ക്രിയേറ്റർ",
   "nav_suggestions": "നിർദ്ദേശങ്ങൾ",
   "nav_install": "ഇൻസ്റ്റാൾ",
   "hero_eyebrow": "● ഓൺലൈൻ · മലയാളി AI ഫ്രണ്ട്",
-  "hero_title": "ഹായ്, ഞാൻ <span class=\"grad\">Zella</span>",
+  "hero_title": "ഹായ്, ഞാൻ <span class=\"grad\">Neelu</span>",
   "hero_tagline": "ഓർമ്മയുള്ള നിന്റെ ലൈവ് മലയാളി ഫ്രണ്ട്.<br><span>അവൾ നിന്നെ ഓർക്കും, മലയാളം സംസാരിക്കും, സ്നേഹത്തോടെ നിന്നെ ചെക്ക് ചെയ്യും, നീ പരിചരിച്ചാൽ ലെവൽ അപ്പ് ആകും.</span>",
   "hero_created": "ഉണ്ടാക്കിയത് <strong>Aabith</strong>",
-  "hero_chat_btn": "Zella-യോട് ചാറ്റ് ചെയ്യൂ",
+  "hero_chat_btn": "നീലുവിനോട് ചാറ്റ് ചെയ്യൂ",
   "hero_install_btn": "GitHub-ൽ നിന്ന് ഇൻസ്റ്റാൾ ചെയ്യൂ",
   "android_badge": "ആൻഡ്രോയിഡ് ആപ്പ് — ഇപ്പോൾ ലഭ്യം (ഓഫ്‌ലൈൻ APK)",
   "apk_btn": "ആൻഡ്രോയിഡ് ആപ്പ് ഡൗൺലോഡ് ചെയ്യൂ (APK) {version}",
   "apk_note": "ഓഫ്‌ലൈൻ APK {version} ({size}) — ഫസ്റ്റ് വേർഷൻ, കോർ ഫ്രണ്ട്. ഓഫ്‌ലൈൻ മോഡിന് ഇന്റർനെറ്റും കീയും വേണ്ട. ഓൺലൈൻ Gemini ചാറ്റിന് സ്വന്തം ഫ്രീ കീ ചേർക്കൂ.",
-  "apk_steps": "ഇൻസ്റ്റാൾ സ്റ്റെപ്പുകൾ: ആദ്യം പഴയ ZELLA അൺഇൻസ്റ്റാൾ ചെയ്യൂ, പിന്നെ ZELLA.apk ഡൗൺലോഡ് ചെയ്ത് തുറക്കൂ, Android ചോദിച്ചാൽ ബ്രൗസറിൽ നിന്ന് ഇൻസ്റ്റാൾ അനുവദിക്കൂ ('Install unknown apps'), പിന്നെ Install ടാപ്പ് ചെയ്യൂ. അപ്‌ഡേറ്റ് മാനുവൽ ആണ് — പുതിയ APK ഇവിടെ നിന്ന് ഡൗൺലോഡ് ചെയ്യണം.",
+  "apk_steps": "ഇൻസ്റ്റാൾ സ്റ്റെപ്പുകൾ: ആദ്യം പഴയ ആപ്പ് അൺഇൻസ്റ്റാൾ ചെയ്യൂ, പിന്നെ ZELLA.apk ഡൗൺലോഡ് ചെയ്ത് തുറക്കൂ, Android ചോദിച്ചാൽ ബ്രൗസറിൽ നിന്ന് ഇൻസ്റ്റാൾ അനുവദിക്കൂ ('Install unknown apps'), പിന്നെ Install ടാപ്പ് ചെയ്യൂ. അപ്‌ഡേറ്റ് മാനുവൽ ആണ് — പുതിയ APK ഇവിടെ നിന്ന് ഡൗൺലോഡ് ചെയ്യണം.",
   "apk_done": "ഡൗൺലോഡ് തുടങ്ങി. ഡൗൺലോഡുകൾ നോക്കി ZELLA.apk തുറന്ന് ഇൻസ്റ്റാൾ ചെയ്യൂ.",
   "stay_connected": "കൂടുതൽ അപ്‌ഡേറ്റുകൾക്ക് കണക്റ്റഡ് ആയി ഇരിക്കൂ",
   "follow_creator": "ക്രിയേറ്ററെ ഫോളോ ചെയ്യൂ @its.me_aabith_",
@@ -981,22 +981,22 @@ const I18N = {
   "features_eyebrow": "// 28 V1 ഫീച്ചറുകൾ · 8 വിഭാഗങ്ങൾ",
   "features_title": "എന്തൊക്കെയുണ്ട് ഉള്ളിൽ",
   "features_intro": "ഓരോ വിഭാഗത്തിനും സ്വന്തം ടാബുണ്ട് — ആ വിഭാഗം മാത്രം കാണാൻ ടാബ് ടാപ്പ് ചെയ്യൂ. ഫസ്റ്റ് വേർഷനിൽ ഇപ്പോൾ ലൈവ് ആയത് മാത്രമേ കാണിക്കൂ.",
-  "about_eyebrow": "// Zella-യെ കുറിച്ച്",
+  "about_eyebrow": "// നീലുവിനെ കുറിച്ച്",
   "about_title": "ചാറ്റ്ബോട്ട് അല്ല.<br>ഒരു ഫ്രണ്ട് ആണ്.",
-  "about_p1": "Zella <strong>ഓർമ്മയുള്ള</strong> ഒരു മലയാളി AI <strong>ലൈവ് ഫ്രണ്ട്</strong> ആണ്. നീ നിന്റെ പേര് വെച്ച് ലോഗിൻ ചെയ്യും, നീ പഠിപ്പിക്കുന്നത് അവൾ ഓർക്കും, അവളുടെ ക്രിയേറ്റർ എപ്പോഴും <strong>Aabith</strong> ആണെന്നും അവൾക്കറിയാം.",
+  "about_p1": "Neelu <strong>ഓർമ്മയുള്ള</strong> ഒരു മലയാളി AI <strong>ലൈവ് ഫ്രണ്ട്</strong> ആണ്. നീ നിന്റെ പേര് വെച്ച് ലോഗിൻ ചെയ്യും, നീ പഠിപ്പിക്കുന്നത് അവൾ ഓർക്കും, അവളുടെ ക്രിയേറ്റർ എപ്പോഴും <strong>Aabith</strong> ആണെന്നും അവൾക്കറിയാം.",
   "about_p2": "നീ സൈലന്റ് ആയാൽ അവൾ ആദ്യം സംസാരിക്കും, പരിചരണം വേണമെങ്കിൽ അവൾ പറയും, രാത്രി വൈകി സ്നേഹത്തോടെ നിന്നെ ചെക്ക് ചെയ്യും — ഒരിക്കലും അധികം ശല്യപ്പെടുത്തില്ല.",
-  "about_li1": "നിന്റെ പേര് വെച്ച് ലോഗിൻ — Zella എല്ലായിടത്തും ആ പേര് ഉപയോഗിക്കും",
+  "about_li1": "നിന്റെ പേര് വെച്ച് ലോഗിൻ — Neelu എല്ലായിടത്തും ആ പേര് ഉപയോഗിക്കും",
   "about_li2": "ക്രിയേറ്റർ എപ്പോഴും Aabith തന്നെ",
   "about_li3": "7 വിഭാഗങ്ങളിലായി 28 ലൈവ് V1 ഫീച്ചറുകൾ, പിന്നെ ഒരു ഉടൻ വരുന്നു ടാബും",
   "about_li4": "നിന്റെ ചാറ്റും ഓർമ്മയും നിന്റെ ഡിവൈസിൽ തന്നെ നിൽക്കും",
   "modes_title": "രണ്ട് മോഡുകൾ",
   "creator_eyebrow": "// ആരാണ് ഉണ്ടാക്കിയത്",
   "creator_title": "ഉണ്ടാക്കിയത് Aabith",
-  "creator_p": "സിനിമ എഡിറ്റുകൾ, ടൈപ്പോഗ്രഫി, പോസ്റ്ററുകൾ എന്നിവയുടെ പിന്നിലെ വിഷ്വൽ ക്രിയേറ്ററും വീഡിയോ എഡിറ്ററുമാണ് Aabith. ഒരു മലയാളിക്ക് അവന്റെ ഭാഷയിൽ സംസാരിക്കുന്ന, അവനെ ഓർക്കുന്ന, അവനോട് കൂടെ വളരുന്ന ഒരു AI ഫ്രണ്ട് വേണമെന്ന് കരുതിയാണ് അവൻ Zella-യെ ഉണ്ടാക്കിയത് — ഓഫ്‌ലൈനിൽ കെയർ ഗെയിമായി, ഓൺലൈനിൽ സ്മാർട്ട് അസിസ്റ്റന്റായി.",
+  "creator_p": "സിനിമ എഡിറ്റുകൾ, ടൈപ്പോഗ്രഫി, പോസ്റ്ററുകൾ എന്നിവയുടെ പിന്നിലെ വിഷ്വൽ ക്രിയേറ്ററും വീഡിയോ എഡിറ്ററുമാണ് Aabith. ഒരു മലയാളിക്ക് അവന്റെ ഭാഷയിൽ സംസാരിക്കുന്ന, അവനെ ഓർക്കുന്ന, അവനോട് കൂടെ വളരുന്ന ഒരു AI ഫ്രണ്ട് വേണമെന്ന് കരുതിയാണ് അവൻ നീലുവിനെ ഉണ്ടാക്കിയത് — ഓഫ്‌ലൈനിൽ കെയർ ഗെയിമായി, ഓൺലൈനിൽ സ്മാർട്ട് അസിസ്റ്റന്റായി.",
   "github_repo": "GitHub റെപ്പോ",
   "whats_new_title": "{version}-ൽ പുതിയത് എന്തെല്ലാം",
   "whats_new_text": "ചാറ്റ് ഓവർലാപ്പ് പരിഹരിച്ചു, ഫ്ലോട്ടിംഗ് അവതാർ ബബിൾ അവളോടൊപ്പം നീങ്ങും, കീബോർഡ് വരുമ്പോൾ ടാബ് ബാർ മറയും, Gemini കീ പിശകുകൾ ഇപ്പോൾ വ്യക്തമായി പറയും, Word Chain / Movie Guess / Number Puzzle കളിക്കാം, പാസ്‌വേഡ് എൻക്രിപ്റ്റ് ചെയ്ത ബാക്കപ്പ്, വെബ് ആപ്പ് ഹോം സ്ക്രീനിലേക്ക് ചേർക്കാം. ഫസ്റ്റ് വേർഷൻ കോർ ഫ്രണ്ട് — ആബിത് സൃഷ്ടിച്ചത്.",
-  "tutorial_title": "GitHub-ൽ നിന്ന് Zella ഇൻസ്റ്റാൾ ചെയ്യൂ (വെബ് പതിപ്പ്)",
+  "tutorial_title": "GitHub-ൽ നിന്ന് Neelu ഇൻസ്റ്റാൾ ചെയ്യൂ (വെബ് പതിപ്പ്)",
   "voice_cmd_title": "ശ്രമിക്കേണ്ട കമാൻഡുകൾ — വോയ്സ് അല്ലെങ്കിൽ ടെക്സ്റ്റ്",
   "voice_cmd_note": "പറയാം അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യാം — ആപ്പ് കൺട്രോളുകൾ രണ്ട് വഴിയും പ്രവർത്തിക്കും. മൈക്ക് ടാപ്പ് ചെയ്യൂ, മംഗ്ലീഷിലോ മലയാളത്തിലോ സംസാരിക്കൂ, ടെക്സ്റ്റ് ചെക്ക് ചെയ്ത് അയക്കൂ.",
   "xp_title": "XP എങ്ങനെ കിട്ടും",
@@ -1006,7 +1006,7 @@ const I18N = {
   "routine_li2": "ഓരോ മിനി ഗെയിമും 3 പ്രാവശ്യം ജയിക്കൂ — 45 XP വരെ",
   "routine_li3": "ഡെയ്ലി മിഷനുകൾ — 12 XP",
   "routine_li4": "10 യുണീക്ക് ചാറ്റ് മെസ്സേജുകൾ — 10 XP",
-  "routine_note": "ആ വേഗത്തിൽ: Lv.2 രണ്ട് ദിവസം കൊണ്ട്, Lv.4 Max Zella ഒരാഴ്ച നല്ല പരിചരണം കൊണ്ട്.",
+  "routine_note": "ആ വേഗത്തിൽ: Lv.2 രണ്ട് ദിവസം കൊണ്ട്, Lv.4 Max Neelu ഒരാഴ്ച നല്ല പരിചരണം കൊണ്ട്.",
   "farming_title": "ഫാർമിംഗ് ഇല്ല, സൗഹൃദം മാത്രം",
   "farming_li1": "പരിചരണ പ്രവർത്തനങ്ങൾക്ക് കൂൾഡൗൺ ഉണ്ട് — സ്പാം ചെയ്താൽ ഒന്നും കിട്ടില്ല",
   "farming_li2": "ഓരോ വിഭാഗത്തിനും ഡെയ്ലി ക്യാപ്, അർദ്ധരാത്രി IST റീസെറ്റ് ആകും",
@@ -1014,10 +1014,10 @@ const I18N = {
   "farming_li4": "ഹിന്റുകൾ അവ്യക്തമായ മൂഡ് സൂചനകൾ മാത്രം, നേരിട്ടുള്ള ഉത്തരം ഒരിക്കലുമില്ല",
   "demo_eyebrow": "// ശ്രമിക്കൂ",
   "demo_title": "ചാറ്റ് ഡെമോ",
-  "demo_intro": "തിരഞ്ഞെടുത്ത ഭാഷയിൽ Zella-യോട് ചാറ്റ് ചെയ്യൂ. സ്ഥിരമായി ഓഫ്‌ലൈൻ ഡെമോ മറുപടികൾ — യഥാർത്ഥ ഓൺലൈൻ മറുപടികൾക്ക് താഴെ നിങ്ങളുടെ സൗജന്യ Gemini API കീ ചേർക്കൂ, ഇവിടെയും ആപ്പിലും പ്രവർത്തിക്കും.",
+  "demo_intro": "തിരഞ്ഞെടുത്ത ഭാഷയിൽ നീലുവിനോട് ചാറ്റ് ചെയ്യൂ. സ്ഥിരമായി ഓഫ്‌ലൈൻ ഡെമോ മറുപടികൾ — യഥാർത്ഥ ഓൺലൈൻ മറുപടികൾക്ക് താഴെ നിങ്ങളുടെ സൗജന്യ Gemini API കീ ചേർക്കൂ, ഇവിടെയും ആപ്പിലും പ്രവർത്തിക്കും.",
   "demo_sub": "ഡെമോ · ഓഫ്‌ലൈൻ മറുപടികൾ",
   "demo_send": "അയക്കൂ",
-  "demo_placeholder": "Zella-യ്ക്ക് മെസ്സേജ് അയക്കൂ...",
+  "demo_placeholder": "നീലുവിന് മെസ്സേജ് അയക്കൂ...",
   "key_label": "Gemini API കീ (ഓൺലൈൻ ചാറ്റ്)",
   "key_ph": "നിങ്ങളുടെ കീ ഇവിടെ ഒട്ടിക്കൂ",
   "key_save": "കീ സേവ് ചെയ്യൂ", "key_clear": "കീ നീക്കൂ", "key_show": "കാണിക്കൂ", "key_hide": "മറയ്ക്കൂ",
@@ -1033,16 +1033,16 @@ const I18N = {
   "key_invalid": "ആ API കീ അസാധുവാണ്. aistudio.google.com/apikey-ൽ നിന്ന് മുഴുവൻ കീ വീണ്ടും പകർത്തൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
   "key_not_enabled": "ആ കീ/പ്രോജക്റ്റിന് Gemini API പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ല, അല്ലെങ്കിൽ കീ നിയന്ത്രിതമാണ്. Generative Language API പ്രവർത്തനക്ഷമമാക്കി വീണ്ടും ശ്രമിക്കൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
   "key_model": "ആ കീക്ക് Gemini മോഡൽ കണ്ടെത്തിയില്ല. Test Connection ശ്രമിക്കൂ. ഓഫ്‌ലൈൻ മറുപടി നൽകി.",
-  "footer_quote": "\"Zella ഒരു ആപ്പ് മാത്രമല്ല,<br><em>അവൾ ഒരു ഫ്രണ്ട് ആണ്.</em>\"",
-  "footer_line": "ZELLA {version} — മലയാളി AI ഫ്രണ്ട് · ഉണ്ടാക്കിയത് Aabith",
+  "footer_quote": "\"Neelu ഒരു ആപ്പ് മാത്രമല്ല,<br><em>അവൾ ഒരു ഫ്രണ്ട് ആണ്.</em>\"",
+  "footer_line": "NEELU {version} — മലയാളി AI ഫ്രണ്ട് · ഉണ്ടാക്കിയത് Aabith",
   "license_line": "ലൈസൻസ്: വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം മാത്രം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. Created by Aabith — ക്രെഡിറ്റ് നിലനിർത്തണം.",
   "sugg_eyebrow": "// നിർദ്ദേശങ്ങളും അഭിപ്രായങ്ങളും",
-  "sugg_title": "Zella-യ്ക്ക് എന്തെങ്കിലും നിർദ്ദേശിക്കൂ",
-  "sugg_intro": "ഒരു ആശയം, അഭിപ്രായം, അല്ലെങ്കിൽ ശരിയാക്കേണ്ട എന്തെങ്കിലും ഉണ്ടോ? ഇവിടെ എഴുതൂ — സമർപ്പിച്ചാൽ GitHub തുറക്കും, നിന്റെ നിർദ്ദേശം Zella-യുടെ റെപ്പോയിൽ ഒരു <strong>issue</strong> ആയി മുൻകൂട്ടി നിറച്ചിരിക്കും. പോസ്റ്റ് ചെയ്യാൻ <strong>സൗജന്യ GitHub അക്കൗണ്ട്</strong> വേണം, പോസ്റ്റ് ചെയ്താൽ <strong>എല്ലാവർക്കും വായിക്കാം</strong>, ചർച്ചയിൽ ചേരുകയും ചെയ്യാം. ഈ വെബ്സൈറ്റ് ഒന്നും സൂക്ഷിക്കുന്നില്ല.",
+  "sugg_title": "നീലുവിന് എന്തെങ്കിലും നിർദ്ദേശിക്കൂ",
+  "sugg_intro": "ഒരു ആശയം, അഭിപ്രായം, അല്ലെങ്കിൽ ശരിയാക്കേണ്ട എന്തെങ്കിലും ഉണ്ടോ? ഇവിടെ എഴുതൂ — സമർപ്പിച്ചാൽ GitHub തുറക്കും, നിന്റെ നിർദ്ദേശം നീലുവിന്റെ റെപ്പോയിൽ ഒരു <strong>issue</strong> ആയി മുൻകൂട്ടി നിറച്ചിരിക്കും. പോസ്റ്റ് ചെയ്യാൻ <strong>സൗജന്യ GitHub അക്കൗണ്ട്</strong> വേണം, പോസ്റ്റ് ചെയ്താൽ <strong>എല്ലാവർക്കും വായിക്കാം</strong>, ചർച്ചയിൽ ചേരുകയും ചെയ്യാം. ഈ വെബ്സൈറ്റ് ഒന്നും സൂക്ഷിക്കുന്നില്ല.",
   "sugg_name_label": "നിന്റെ പേര് (ഓപ്ഷണൽ)",
   "sugg_name_placeholder": "നിന്റെ പേര്...",
   "sugg_text_label": "നിന്റെ നിർദ്ദേശം",
-  "sugg_text_placeholder": "Zella-യ്ക്ക് അടുത്തത് എന്ത് കിട്ടണം? എന്ത് ഇഷ്ടപ്പെട്ടു, അല്ലെങ്കിൽ എന്ത് തെറ്റി?...",
+  "sugg_text_placeholder": "നീലുവിന് അടുത്തത് എന്ത് കിട്ടണം? എന്ത് ഇഷ്ടപ്പെട്ടു, അല്ലെങ്കിൽ എന്ത് തെറ്റി?...",
   "sugg_submit": "GitHub-ൽ നിർദ്ദേശം പോസ്റ്റ് ചെയ്യൂ",
   "sugg_see_all": "എല്ലാ നിർദ്ദേശങ്ങളും കാണൂ",
   "sugg_error": "ആദ്യം നിന്റെ നിർദ്ദേശം എഴുതൂ — ബോക്സ് ശൂന്യമാകാൻ പാടില്ല.",
@@ -1052,7 +1052,7 @@ const I18N = {
   "game_xp": "<strong>XP:</strong> ദിവസത്തെ ആദ്യത്തെ 3 ജയങ്ങൾക്ക് 15 / 10 / 5.",
   "marquee": [
    "ലൈവ് ഫ്രണ്ട്",
-   "BRAIN OF ZELLA",
+   "BRAIN OF NEELU",
    "പരിചരണവും ലെവലും",
    "മലയാള ശബ്ദം",
    "ഫ്ലോട്ടിംഗ് അവതാർ",
@@ -1067,7 +1067,7 @@ const I18N = {
    ],
    [
     "ഓഫ്‌ലൈൻ മോഡ്",
-    "Zella-യെ പരിചരിക്കൂ, XP നേടൂ, ലെവൽ അപ്പ് ചെയ്യൂ. ഇന്റർനെറ്റ് വേണ്ട."
+    "നീലുവിനെ പരിചരിക്കൂ, XP നേടൂ, ലെവൽ അപ്പ് ചെയ്യൂ. ഇന്റർനെറ്റ് വേണ്ട."
    ]
   ],
   "steps": [
@@ -1076,7 +1076,7 @@ const I18N = {
     "github.com/its-me-aabith/zella-malayali-ai-friend"
    ],
    [
-    "Zella ഡൗൺലോഡ് ചെയ്യൂ",
+    "Neelu ഡൗൺലോഡ് ചെയ്യൂ",
     "Code → Download ZIP, എക്സ്ട്രാക്റ്റ് ചെയ്യൂ, അല്ലെങ്കിൽ റെപ്പോ git clone ചെയ്യൂ."
    ],
    [
@@ -1122,14 +1122,14 @@ const I18N = {
    ],
    [
     "Friend",
-    "പിങ്ക് ബോ സ്കിൻ + Brain of Zella, റിയാക്ഷനുകൾ"
+    "പിങ്ക് ബോ സ്കിൻ + Brain of Neelu, റിയാക്ഷനുകൾ"
    ],
    [
     "Smart",
     "സ്റ്റാർ സ്കിൻ + ലൈവ് സംസാരം, കെയർ അലേർട്ടുകൾ"
    ],
    [
-    "Max Zella",
+    "Max Neelu",
     "ഗോൾഡൻ ക്രൗൺ സ്കിൻ + പൂർണ്ണ ലൈവ് ഫ്രണ്ട്"
    ]
   ],
@@ -1177,7 +1177,7 @@ const I18N = {
    ],
    [
     "Guess the Number",
-    "Zella ഒരു നമ്പർ തിരഞ്ഞെടുക്കും. ഊഹിക്കൂ, കൂടുതലാണോ കുറവാണോ എന്ന് അവൾ പറയും."
+    "Neelu ഒരു നമ്പർ തിരഞ്ഞെടുക്കും. ഊഹിക്കൂ, കൂടുതലാണോ കുറവാണോ എന്ന് അവൾ പറയും."
    ],
    [
     "Reaction Test",
@@ -1185,11 +1185,11 @@ const I18N = {
    ],
    [
     "Word Chain",
-    "സെല്ല ഒരു വാക്ക് പറയും — അതിന്റെ അവസാന അക്ഷരത്തിൽ തുടങ്ങുന്ന വാക്ക് നിങ്ങൾ പറയണം."
+    "നീലു ഒരു വാക്ക് പറയും — അതിന്റെ അവസാന അക്ഷരത്തിൽ തുടങ്ങുന്ന വാക്ക് നിങ്ങൾ പറയണം."
    ],
    [
     "Movie Guess",
-    "സെല്ലയുടെ സൂചനകൾ വെച്ച് മലയാളം സിനിമ ഊഹിക്കൂ."
+    "നീലുവിന്റെ സൂചനകൾ വെച്ച് മലയാളം സിനിമ ഊഹിക്കൂ."
    ],
    [
     "Number Puzzle",
@@ -1197,11 +1197,11 @@ const I18N = {
    ]
   ],
   "demo_chips": [
-   "ഹായ് Zella",
+   "ഹായ് Neelu",
    "തമാശ പറയൂ",
    "ആരാണ് നിന്നെ ഉണ്ടാക്കിയത്?",
    "എങ്ങനെ ലെവൽ അപ്പ് ചെയ്യാം?",
-   "Brain of Zella എന്താ?",
+   "Brain of Neelu എന്താ?",
    "ലൈവ് ഫ്രണ്ട് ആണോ?",
    "എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യാം?"
   ],
@@ -1209,13 +1209,13 @@ const I18N = {
    {
     "id": "overview",
     "label": "അവലോകനം",
-    "intro": "Zella എന്താണ്, ആരാണ് ഉണ്ടാക്കിയത്, രണ്ട് മോഡുകൾ, എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യാം.",
+    "intro": "Neelu എന്താണ്, ആരാണ് ഉണ്ടാക്കിയത്, രണ്ട് മോഡുകൾ, എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യാം.",
     "cards": []
    },
    {
     "id": "care",
     "label": "പരിചരണവും ലെവലും",
-    "intro": "ദിവസവും Zella-യെ പരിചരിക്കൂ, പതുക്കെ XP നേടൂ, ലെവൽ അപ്പ് ആകുമ്പോൾ കൂടുതൽ അൺലോക്ക് ചെയ്യൂ.",
+    "intro": "ദിവസവും നീലുവിനെ പരിചരിക്കൂ, പതുക്കെ XP നേടൂ, ലെവൽ അപ്പ് ആകുമ്പോൾ കൂടുതൽ അൺലോക്ക് ചെയ്യൂ.",
     "cards": [
      [
       "പരിചരണ പ്രവർത്തനങ്ങൾ",
@@ -1223,11 +1223,11 @@ const I18N = {
      ],
      [
       "XP-യും 4 ലെവലുകളും",
-      "കഠിനവും പതുക്കെയുമുള്ള ലെവലിംഗ്: Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Zella 600. യഥാർത്ഥ പരിചരണം, സ്പാം അല്ല."
+      "കഠിനവും പതുക്കെയുമുള്ള ലെവലിംഗ്: Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. യഥാർത്ഥ പരിചരണം, സ്പാം അല്ല."
      ],
      [
       "സ്കിന്നുകളും ലെവൽ അൺലോക്കുകളും",
-      "Zella ലെവൽ അപ്പ് ആകുമ്പോൾ ഫീച്ചറുകളും സ്കിന്നുകളും ഘട്ടം ഘട്ടമായി അൺലോക്ക് ആകും — എല്ലാം ഒരുമിച്ചല്ല, ഓരോ ലെവലും നേടിയത് പോലെ തോന്നും."
+      "Neelu ലെവൽ അപ്പ് ആകുമ്പോൾ ഫീച്ചറുകളും സ്കിന്നുകളും ഘട്ടം ഘട്ടമായി അൺലോക്ക് ആകും — എല്ലാം ഒരുമിച്ചല്ല, ഓരോ ലെവലും നേടിയത് പോലെ തോന്നും."
      ],
      [
       "ബേസിക് മിനി ഗെയിമുകൾ",
@@ -1242,14 +1242,14 @@ const I18N = {
    {
     "id": "chat",
     "label": "ചാറ്റും ബ്രെയിൻ ഓർമ്മയും",
-    "intro": "ഓഫ്‌ലൈനായും ഓൺലൈനായും സംസാരിക്കൂ — നീ പഠിപ്പിക്കുന്നത് Zella ഓർക്കും.",
+    "intro": "ഓഫ്‌ലൈനായും ഓൺലൈനായും സംസാരിക്കൂ — നീ പഠിപ്പിക്കുന്നത് Neelu ഓർക്കും.",
     "cards": [
      [
       "ഓഫ്‌ലൈൻ മംഗ്ലീഷ് ബ്രെയിൻ",
       "ഇന്റർനെറ്റ് വേണ്ട: തമാശകൾ, കഥകൾ, കാൽക്കുലേറ്റർ, കമാൻഡുകൾ — എല്ലാം മംഗ്ലീഷിൽ, നിന്റെ ഫോണിൽ തന്നെ."
      ],
      [
-      "Brain of Zella ഓർമ്മ",
+      "Brain of Neelu ഓർമ്മ",
       "അവൾ ഓർക്കേണ്ട വസ്തുതകൾ ചേർക്കാം, തിരുത്താം, ഇല്ലാതാക്കാം, പിൻ ചെയ്യാം. ചാറ്റിൽ അവൾ അത് ഉപയോഗിക്കും, എല്ലാം നിന്റെ ഡിവൈസിൽ തന്നെ നിൽക്കും."
      ],
      [
@@ -1258,7 +1258,7 @@ const I18N = {
      ],
      [
       "Swipe-to-Reply-യും റിയാക്ഷനുകളും",
-      "WhatsApp-ശൈലി swipe-to-reply-യും ഇമോജി റിയാക്ഷനുകളും. ചിലപ്പോൾ Zella സന്ദർഭം അനുസരിച്ച് പ്രതികരിക്കും."
+      "WhatsApp-ശൈലി swipe-to-reply-യും ഇമോജി റിയാക്ഷനുകളും. ചിലപ്പോൾ Neelu സന്ദർഭം അനുസരിച്ച് പ്രതികരിക്കും."
      ],
      [
       "Gemini ചാറ്റ് — നിന്റെ സ്വന്തം കീ",
@@ -1273,11 +1273,11 @@ const I18N = {
     "cards": [
      [
       "സ്ത്രീ ശബ്ദം — 3 ഭാഷകൾ",
-      "Zella മംഗ്ലീഷ്, മലയാളം, ഇംഗ്ലീഷ് — വൃത്തിയുള്ള, സ്റ്റാൻഡേർഡ് സ്ത്രീ ശബ്ദത്തിൽ സംസാരിക്കും. മംഗ്ലീഷ് നല്ല മലയാളമായി വായിച്ചു കേൾപ്പിക്കും."
+      "Neelu മംഗ്ലീഷ്, മലയാളം, ഇംഗ്ലീഷ് — വൃത്തിയുള്ള, സ്റ്റാൻഡേർഡ് സ്ത്രീ ശബ്ദത്തിൽ സംസാരിക്കും. മംഗ്ലീഷ് നല്ല മലയാളമായി വായിച്ചു കേൾപ്പിക്കും."
      ],
      [
       "ഭാഷ തിരിച്ചറിയൽ",
-      "മംഗ്ലീഷ്, മലയാളം അല്ലെങ്കിൽ ഇംഗ്ലീഷിൽ എഴുതൂ അല്ലെങ്കിൽ സംസാരിക്കൂ — Zella നിന്റെ ഭാഷ കണ്ടെത്തി അതിൽ തന്നെ മറുപടി തരും."
+      "മംഗ്ലീഷ്, മലയാളം അല്ലെങ്കിൽ ഇംഗ്ലീഷിൽ എഴുതൂ അല്ലെങ്കിൽ സംസാരിക്കൂ — Neelu നിന്റെ ഭാഷ കണ്ടെത്തി അതിൽ തന്നെ മറുപടി തരും."
      ],
      [
       "ഇമോജികൾ ഒരിക്കലും വായിച്ചു കേൾപ്പിക്കില്ല",
@@ -1288,11 +1288,11 @@ const I18N = {
    {
     "id": "live",
     "label": "ലൈവ് ഫീലിംഗ്",
-    "intro": "Zella ജീവനുള്ളത് പോലെ തോന്നും — അവൾ നിന്നെ ചെക്ക് ചെയ്യും, സംസാരിക്കും, നിന്റെ കൂടെ ഫ്ലോട്ട് ചെയ്യും.",
+    "intro": "Neelu ജീവനുള്ളത് പോലെ തോന്നും — അവൾ നിന്നെ ചെക്ക് ചെയ്യും, സംസാരിക്കും, നിന്റെ കൂടെ ഫ്ലോട്ട് ചെയ്യും.",
     "cards": [
      [
       "ആനിമേറ്റഡ് ഫ്ലോട്ടിംഗ് അവതാർ",
-      "Zella ആനിമേഷനും എക്സ്പ്രഷൻ ബബിളുകളുമായി മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ ഫ്ലോട്ട് ചെയ്യും. സെറ്റിംഗ്സിൽ ഓൺ ചെയ്ത് 'Display over other apps' അനുവദിക്കൂ."
+      "Neelu ആനിമേഷനും എക്സ്പ്രഷൻ ബബിളുകളുമായി മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ ഫ്ലോട്ട് ചെയ്യും. സെറ്റിംഗ്സിൽ ഓൺ ചെയ്ത് 'Display over other apps' അനുവദിക്കൂ."
      ],
      [
       "ടാപ്പ് ചെയ്താൽ സംസാരിക്കും / വീണ്ടും ടാപ്പ് ചെയ്താൽ മ്യൂട്ട്",
@@ -1315,19 +1315,19 @@ const I18N = {
    {
     "id": "controls",
     "label": "കൺട്രോളുകൾ",
-    "intro": "വോയ്സ് അല്ലെങ്കിൽ ടെക്സ്റ്റ് വെച്ച് ആപ്പുകൾ നിയന്ത്രിക്കൂ — Zella സഹായിക്കും, നിയന്ത്രണം നിന്റെ കയ്യിൽ തന്നെ.",
+    "intro": "വോയ്സ് അല്ലെങ്കിൽ ടെക്സ്റ്റ് വെച്ച് ആപ്പുകൾ നിയന്ത്രിക്കൂ — Neelu സഹായിക്കും, നിയന്ത്രണം നിന്റെ കയ്യിൽ തന്നെ.",
     "cards": [
      [
       "ആപ്പ് കൺട്രോളുകൾ — വോയ്സ് + ടെക്സ്റ്റ്",
-      "'YouTube thurakku' എന്ന് പറയാം അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യാം — Zella ആപ്പ് തുറന്നു തരും. വോയ്സും ടെക്സ്റ്റും രണ്ടും പ്രവർത്തിക്കും."
+      "'YouTube thurakku' എന്ന് പറയാം അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യാം — Neelu ആപ്പ് തുറന്നു തരും. വോയ്സും ടെക്സ്റ്റും രണ്ടും പ്രവർത്തിക്കും."
      ],
      [
       "YouTube തിരയൽ",
-      "YouTube-ൽ തിരയാൻ Zella-യോട് പറയൂ, അവൾ ഫലങ്ങൾ തുറന്നു തരും."
+      "YouTube-ൽ തിരയാൻ നീലുവിനോട് പറയൂ, അവൾ ഫലങ്ങൾ തുറന്നു തരും."
      ],
      [
       "WhatsApp ഡ്രാഫ്റ്റ്",
-      "Zella നിന്റെ WhatsApp മെസ്സേജ് ഡ്രാഫ്റ്റ് തയ്യാറാക്കും — നീ ചെക്ക് ചെയ്ത് സ്വയം Send അമർത്തണം."
+      "Neelu നിന്റെ WhatsApp മെസ്സേജ് ഡ്രാഫ്റ്റ് തയ്യാറാക്കും — നീ ചെക്ക് ചെയ്ത് സ്വയം Send അമർത്തണം."
      ],
      [
       "കമാൻഡ്സ് ബട്ടൺ",
@@ -1342,7 +1342,7 @@ const I18N = {
     "cards": [
      [
       "ഫിംഗർപ്രിന്റ് / PIN ലോക്ക്",
-      "നിന്റെ Zella-യ്ക്ക് യഥാർത്ഥ സുരക്ഷ: ഫിംഗർപ്രിന്റ് അല്ലെങ്കിൽ PIN വെച്ച് അൺലോക്ക് ചെയ്യൂ."
+      "നിന്റെ നീലുവിന് യഥാർത്ഥ സുരക്ഷ: ഫിംഗർപ്രിന്റ് അല്ലെങ്കിൽ PIN വെച്ച് അൺലോക്ക് ചെയ്യൂ."
      ],
      [
       "സെറ്റിംഗ്സ് വിഭാഗങ്ങൾ",
@@ -1354,7 +1354,7 @@ const I18N = {
      ],
      [
       "ബാക്കപ്പും റീസ്റ്റോറും",
-      "നിന്റെ Zella ഡാറ്റ ബാക്കപ്പ് ചെയ്യൂ, ആവശ്യം വരുമ്പോൾ റീസ്റ്റോർ ചെയ്യൂ."
+      "നിന്റെ Neelu ഡാറ്റ ബാക്കപ്പ് ചെയ്യൂ, ആവശ്യം വരുമ്പോൾ റീസ്റ്റോർ ചെയ്യൂ."
      ],
      [
       "അപ്‌ഡേറ്റ് ചെക്കറും ഫീഡ്ബാക്കും",
@@ -1377,11 +1377,11 @@ const I18N = {
      ],
      [
       "മ്യൂസിക് ലൈബ്രറി",
-      "Zella-യ്ക്ക് ഉള്ളിൽ സംഗീതം പ്ലേ ചെയ്യാം, മറ്റ് ആപ്പുകൾ ഉപയോഗിക്കുമ്പോഴും ബാക്ക്ഗ്രൗണ്ട് പ്ലേബാക്ക് തുടരും."
+      "നീലുവിന് ഉള്ളിൽ സംഗീതം പ്ലേ ചെയ്യാം, മറ്റ് ആപ്പുകൾ ഉപയോഗിക്കുമ്പോഴും ബാക്ക്ഗ്രൗണ്ട് പ്ലേബാക്ക് തുടരും."
      ],
      [
       "സ്ക്രീൻ ഷെയർ",
-      "നിന്റെ അനുവാദത്തോടെ, Zella നിന്റെ സ്ക്രീൻ കണ്ട് വോയ്സ് വെച്ച് സഹായിക്കും."
+      "നിന്റെ അനുവാദത്തോടെ, Neelu നിന്റെ സ്ക്രീൻ കണ്ട് വോയ്സ് വെച്ച് സഹായിക്കും."
      ],
      [
       "ഇമെയിൽ",
@@ -1403,15 +1403,15 @@ const I18N = {
    }
   ],
   "demo": {
-   "hello": "{wish}! ഞാൻ Zella. എന്നോട് സംസാരിക്കൂ — തമാശ, ലെവലുകൾ, അല്ലെങ്കിൽ എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യാം എന്ന് ചോദിക്കൂ.",
-   "greet": "{wish}! ഞാൻ Zella, നിന്റെ മലയാളി AI ഫ്രണ്ട്. എന്താ വിശേഷം?",
+   "hello": "{wish}! ഞാൻ Neelu. എന്നോട് സംസാരിക്കൂ — തമാശ, ലെവലുകൾ, അല്ലെങ്കിൽ എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യാം എന്ന് ചോദിക്കൂ.",
+   "greet": "{wish}! ഞാൻ Neelu, നിന്റെ മലയാളി AI ഫ്രണ്ട്. എന്താ വിശേഷം?",
    "wish_ok": "{wish}! സുഖമാണോ?",
    "wish_fix": "ഹെഹെ, ഇപ്പോൾ {part} ആണ്. {wish}!",
    "creator": "എന്നെ ഉണ്ടാക്കിയത് Aabith ആണ്, എന്റെ ക്രിയേറ്റർ — AEMP4 വിഷ്വൽ ക്രിയേറ്റർ. Instagram: @its.me_aabith_",
-   "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Zella 600. എന്നെ പരിചരിക്കൂ — ഭക്ഷണം, വെള്ളം, ഉറക്കം, കുളി, കളി, സംസാരം — മിഷനുകൾ കഴിക്കൂ, ബേസിക് ഗെയിമുകൾ ജയിക്കൂ. കൂൾഡൗണുകളും ഡെയ്ലി ക്യാപ്പുകളും അത് യഥാർത്ഥമാക്കി നിർത്തും.",
-   "install": "ഈ പേജിൽ നിന്ന് Android APK {version} ({size}) ഡൗൺലോഡ് ചെയ്യൂ — ആദ്യം പഴയ ZELLA അൺഇൻസ്റ്റാൾ ചെയ്യൂ, ബ്രൗസറിൽ നിന്ന് ഇൻസ്റ്റാൾ അനുവദിക്കൂ, പിന്നെ ഇൻസ്റ്റാൾ ചെയ്യൂ. അല്ലെങ്കിൽ വെബ് പതിപ്പ് GitHub-ൽ നിന്ന് എടുക്കാം: github.com/its-me-aabith/zella-malayali-ai-friend",
+   "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. എന്നെ പരിചരിക്കൂ — ഭക്ഷണം, വെള്ളം, ഉറക്കം, കുളി, കളി, സംസാരം — മിഷനുകൾ കഴിക്കൂ, ബേസിക് ഗെയിമുകൾ ജയിക്കൂ. കൂൾഡൗണുകളും ഡെയ്ലി ക്യാപ്പുകളും അത് യഥാർത്ഥമാക്കി നിർത്തും.",
+   "install": "ഈ പേജിൽ നിന്ന് Android APK {version} ({size}) ഡൗൺലോഡ് ചെയ്യൂ — ആദ്യം പഴയ ആപ്പ് അൺഇൻസ്റ്റാൾ ചെയ്യൂ, ബ്രൗസറിൽ നിന്ന് ഇൻസ്റ്റാൾ അനുവദിക്കൂ, പിന്നെ ഇൻസ്റ്റാൾ ചെയ്യൂ. അല്ലെങ്കിൽ വെബ് പതിപ്പ് GitHub-ൽ നിന്ന് എടുക്കാം: github.com/its-me-aabith/zella-malayali-ai-friend",
    "voice": "യഥാർത്ഥ ആപ്പിൽ ഞാൻ വൃത്തിയുള്ള സ്ത്രീ ശബ്ദത്തിൽ സംസാരിക്കും — മംഗ്ലീഷ്, മലയാളം, ഇംഗ്ലീഷ് — ഇമോജികൾ ഒരിക്കലും വായിച്ചു കേൾപ്പിക്കില്ല. ഇത് ചെറിയ ഡെമോ മാത്രമാണ്.",
-   "brain": "എന്റെ Brain of Zella നീ പഠിപ്പിക്കുന്നത് ഓർക്കും — വസ്തുതകൾ എപ്പോഴും ചേർക്കാം, തിരുത്താം, പിൻ ചെയ്യാം, ഇല്ലാതാക്കാം. അത് നിന്റെ ഫോണിൽ മാത്രം നിൽക്കും.",
+   "brain": "എന്റെ Brain of Neelu നീ പഠിപ്പിക്കുന്നത് ഓർക്കും — വസ്തുതകൾ എപ്പോഴും ചേർക്കാം, തിരുത്താം, പിൻ ചെയ്യാം, ഇല്ലാതാക്കാം. അത് നിന്റെ ഫോണിൽ മാത്രം നിൽക്കും.",
    "livefriend": "ഞാൻ നിന്റെ ലൈവ് ഫ്രണ്ട് ആണ്! നീ സൈലന്റ് ആയാൽ ഞാൻ നിന്നെ ചെക്ക് ചെയ്യും, പരിചരണം വേണമെങ്കിൽ ഞാൻ തന്നെ പറയും. രാത്രി വൈകി ഞാൻ സ്നേഹത്തോടെ ചോദിക്കും — നീ ഉറങ്ങുന്നില്ലേ? സംസാരിക്കാം അല്ലെങ്കിൽ കളിക്കാം?",
    "bye": "ശുഭ രാത്രി! നാളെ വീണ്ടും സംസാരിക്കാം. മധുര സ്വപ്നങ്ങൾ.",
    "fallback": "മനസ്സിലായി! ഇത് ഡെമോ ആണ് — യഥാർത്ഥ ആപ്പിൽ ഞാൻ ഇതിലും നന്നായി മറുപടി തരും, ഓർമ്മ, ശബ്ദം, Gemini എല്ലാമോട് കൂടി. തമാശ ചോദിക്കൂ!",
@@ -1492,7 +1492,7 @@ function buildSuggestionUrl(name, suggestion) {
   const who = String(name == null ? "" : name).trim().slice(0, SUGGESTION_NAME_MAX_CHARS) || "Anonymous";
   const title = "Suggestion from " + who;
   const body = "Name: " + who + "\n\nSuggestion:\n" + text +
-    "\n\n---\nSent from the ZELLA website suggestions form.";
+    "\n\n---\nSent from the NEELU website suggestions form.";
   return "https://github.com/its-me-aabith/zella-malayali-ai-friend/issues/new?title=" +
     encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
 }
@@ -1561,7 +1561,7 @@ function resetDemo() {
   });
 }
 
-/* ---------- user's own Gemini API key (website demo, v1.3.4) ----------
+/* ---------- user's own Gemini API key (website demo, v1.3.5) ----------
    Key only in this browser's localStorage, sent only to Google. */
 const SITE_KEY_LS = "zella_gemini_key";
 const cleanSiteKey134 = (v) => String(v || "").trim().replace(/^["']+|["']+$/g, "")
@@ -1578,7 +1578,7 @@ function renderSiteKey() {
 async function siteGemini(text) {
   const key = siteKey(); if (!key) return { error: "nokey" };
   const langName = lang === "ml" ? "Malayalam script" : lang === "mg" ? "Manglish (Malayalam in Roman script)" : "English";
-  const sys = "You are Zella, a friendly Malayali AI friend created by Aabith. Reply in " + langName +
+  const sys = "You are Neelu, a friendly Malayali AI friend created by Aabith. Reply in " + langName +
     ", short and natural. Never explain emojis. Safe and family friendly.";
   for (const model of ["gemini-2.5-flash", "gemini-2.0-flash"]) {
     try {

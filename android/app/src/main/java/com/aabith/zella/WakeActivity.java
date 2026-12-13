@@ -38,15 +38,15 @@ public class WakeActivity extends Activity {
 
     private String greetingText() {
         switch (lang()) {
-            case "en": return "Good morning! Wake up, it's time to start your day. Zella is here with you.";
-            case "hi": return "सुप्रभात! उठ जाओ, तुम्हारा दिन शुरू करने का समय हो गया है। ज़ेला तुम्हारे साथ है।";
+            case "en": return "Good morning! Wake up, it's time to start your day. Neelu is here with you.";
+            case "hi": return "सुप्रभात! उठ जाओ, तुम्हारा दिन शुरू करने का समय हो गया है। नीलू तुम्हारे साथ है।";
             case "ta": return "காலை வணக்கம்! எழுந்திரு, உன் நாளைத் தொடங்க நேரம் வந்துவிட்டது. ஸெல்லா உன்னுடன் இருக்கிறாள்.";
             case "ml":
             case "manglish":
             default:
                 // Malayalam script so the ml-IN voice pronounces it correctly
                 // even when the UI language is Manglish.
-                return "സുപ്രഭാതം! എഴുന്നേൽക്ക്, നിന്റെ ദിവസം തുടങ്ങാൻ സമയമായി. സെല്ല നിന്റെ കൂടെയുണ്ട്.";
+                return "സുപ്രഭാതം! എഴുന്നേൽക്ക്, നിന്റെ ദിവസം തുടങ്ങാൻ സമയമായി. നീലു നിന്റെ കൂടെയുണ്ട്.";
         }
     }
 
@@ -76,7 +76,7 @@ public class WakeActivity extends Activity {
         root.setBackgroundColor(Color.parseColor("#140A12"));
 
         TextView title = new TextView(this);
-        title.setText("ZELLA");
+        title.setText("NEELU");
         title.setTextColor(Color.parseColor("#FF7A9E"));
         title.setTextSize(34);
         title.setGravity(Gravity.CENTER);

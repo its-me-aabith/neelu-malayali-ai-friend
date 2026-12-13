@@ -60,7 +60,7 @@ import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Locale;
 
-/** ZELLA offline Android shell. Created by Aabith.
+/** NEELU offline Android shell. Created by Aabith.
  *  Wraps the bundled web UI in a WebView; native bridges provide speech,
  *  floating avatar, fingerprint lock, screen assist and wake alarm.
  *
@@ -380,13 +380,13 @@ public class MainActivity extends FragmentActivity {
         box.setPadding(dp(28), dp(28), dp(28), dp(28));
         box.setBackgroundColor(Color.parseColor("#140A12"));
         TextView t = new TextView(this);
-        t.setText("ZELLA is locked");
+        t.setText("NEELU is locked");
         t.setTextColor(Color.parseColor("#FF7A9E"));
         t.setTextSize(26);
         t.setGravity(Gravity.CENTER);
         box.addView(t);
         TextView sub = new TextView(this);
-        sub.setText("Use your fingerprint or device PIN to open ZELLA.");
+        sub.setText("Use your fingerprint or device PIN to open NEELU.");
         sub.setTextColor(Color.WHITE);
         sub.setGravity(Gravity.CENTER);
         sub.setPadding(0, dp(12), 0, dp(24));
@@ -449,7 +449,7 @@ public class MainActivity extends FragmentActivity {
                     }
                 });
         BiometricPrompt.PromptInfo.Builder b = new BiometricPrompt.PromptInfo.Builder()
-                .setTitle("Unlock ZELLA")
+                .setTitle("Unlock NEELU")
                 .setSubtitle("Fingerprint or device PIN")
                 .setAllowedAuthenticators(authenticators());
         if (Build.VERSION.SDK_INT < 30) b.setNegativeButtonText("Use PIN");
@@ -470,7 +470,7 @@ public class MainActivity extends FragmentActivity {
             return;
         }
         Intent i = km.createConfirmDeviceCredentialIntent(
-                "Unlock ZELLA", "Enter your device PIN, pattern or password");
+                "Unlock NEELU", "Enter your device PIN, pattern or password");
         if (i != null) {
             try { startActivityForResult(i, REQ_DEVICE_CREDENTIAL); return; }
             catch (Exception ignored) { }
@@ -511,7 +511,7 @@ public class MainActivity extends FragmentActivity {
         try {
             o.put("hasImage", f.exists());
             o.put("time", t);
-            o.put("offlineNote", "Offline mode: Zella saved this one frame "
+            o.put("offlineNote", "Offline mode: Neelu saved this one frame "
                     + "for you to look at or share. She cannot truly see or "
                     + "read the screen without online AI.");
         } catch (Exception ignored) { }
@@ -565,7 +565,7 @@ public class MainActivity extends FragmentActivity {
                 try {
                     if (Build.VERSION.SDK_INT >= 26) startForegroundService(svc);
                     else startService(svc);
-                    // Step aside so the frame shows what was behind ZELLA.
+                    // Step aside so the frame shows what was behind NEELU.
                     moveTaskToBack(true);
                 } catch (Exception e) {
                     js("window.onScreenCaptureFail && window.onScreenCaptureFail("
@@ -736,7 +736,7 @@ public class MainActivity extends FragmentActivity {
         }
 
         /** Open a WhatsApp chat with the message pre-filled. The user
-         *  always taps Send themselves — ZELLA never auto-sends.
+         *  always taps Send themselves — NEELU never auto-sends.
          *  number may be "" to let the user pick the chat.
          *  Returns "app", "browser" or "error". */
         @JavascriptInterface public String openWhatsApp(String number,
@@ -1147,7 +1147,7 @@ public class MainActivity extends FragmentActivity {
                 o.put("sleepMinutes", JSONObject.NULL);
                 o.put("heartRateBpm", JSONObject.NULL);
                 o.put("reason", (installed || systemHc)
-                        ? "Health Connect is on this phone, but ZELLA v1.2.0 "
+                        ? "Health Connect is on this phone, but NEELU v1.2.0 "
                           + "cannot read its data yet (SDK not bundled). "
                           + "Open Health Connect to see steps/sleep/heart rate."
                         : "Health Connect is not installed on this phone, "
@@ -1441,7 +1441,7 @@ public class MainActivity extends FragmentActivity {
 
         /* ---- emergency call (dialer; user taps Call) ---- */
 
-        /** Open the dialer with the number filled in. ZELLA never places
+        /** Open the dialer with the number filled in. NEELU never places
          *  the call herself — the user always taps Call.
          *  Returns "dialer_opened" or "error". */
         @JavascriptInterface public String emergencyCall(String number) {

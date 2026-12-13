@@ -1,5 +1,5 @@
-# ZELLA — Malayali AI Friend
-Created by Aabith · Version 1.3.4
+# NEELU — Malayali AI Friend
+Created by Aabith · Version 1.3.5
 
 ## Run cheyyan (simple steps)
 
@@ -24,16 +24,16 @@ Created by Aabith · Version 1.3.4
 4. Check cheyyan: http://127.0.0.1:5000/api/gemini/test (local computer-il
    ninnu mathram work cheyyum — quota protect cheyyan. Status: /api/status)
 
-Key illa enkilum Zella offline brain vechu reply tharum.
+Key illa enkilum Neelu offline brain vechu reply tharum.
 **`.env` file aarkkum ayakkanda, key chat-ilum idanda.**
 
 ## Features
 
-- **v1.2.0-il puthiyathu:** live friend (proactive, care needs, floating animation/mute), Brain of Zella memory, level-up feature unlocks, copy/retry/swipe/reactions, safe roleplay, more games with levels, health care, music library, settings categories, Info/Credits/About/Licence menu, Graphics Low/Medium/High. CV Maker removed.
+- **v1.2.0-il puthiyathu:** live friend (proactive, care needs, floating animation/mute), Brain of Neelu memory, level-up feature unlocks, copy/retry/swipe/reactions, safe roleplay, more games with levels, health care, music library, settings categories, Info/Credits/About/Licence menu, Graphics Low/Medium/High. CV Maker removed.
 
 - Login: name + 10-digit phone + Continue (no block); optional Android
   fingerprint / device PIN lock Settings-il, mock Google login
-- Home: greeting, Zella card, offline/online cards, stats, recent chat
+- Home: greeting, Neelu card, offline/online cards, stats, recent chat
 - Offline: Talking Tom-style care (food/water/sleep/bath/play/talk),
   hunger/happiness/energy/cleanliness meters, 7 care missions + daily missions,
   hard levels 0/150/350/600 XP (cooldowns, daily caps, no repeat farming),
@@ -43,7 +43,7 @@ Key illa enkilum Zella offline brain vechu reply tharum.
 - Live voice: Manglish/Malayalam mic, edit before send, female voice
   (emojis vaayikkilla), voice change, speed, live loop, call/video screens
 - App controls: "YouTube thurakku", search, close, close all, music
-  (browser limit: Zella thuranna tabs mathrame close cheyyan pattu)
+  (browser limit: Neelu thuranna tabs mathrame close cheyyan pattu)
 - Email: mock inbox, read aloud, drafting + preview + save/discard,
   send only after Yes consent
 - Tools: weather, reminders, calculator, Wikipedia

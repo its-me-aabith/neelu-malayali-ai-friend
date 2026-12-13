@@ -42,17 +42,17 @@ public class WakeAlarmReceiver extends BroadcastReceiver {
         if (nm != null) {
             if (Build.VERSION.SDK_INT >= 26) {
                 NotificationChannel ch = new NotificationChannel(
-                        CHANNEL, "ZELLA wake-up alarm",
+                        CHANNEL, "NEELU wake-up alarm",
                         NotificationManager.IMPORTANCE_HIGH);
-                ch.setDescription("Wake-up greeting from Zella");
+                ch.setDescription("Wake-up greeting from Neelu");
                 nm.createNotificationChannel(ch);
             }
             Notification.Builder b = Build.VERSION.SDK_INT >= 26
                     ? new Notification.Builder(c, CHANNEL)
                     : new Notification.Builder(c);
             Notification n = b
-                    .setContentTitle("ZELLA")
-                    .setContentText("Wake up! Zella is calling you.")
+                    .setContentTitle("NEELU")
+                    .setContentText("Wake up! Neelu is calling you.")
                     .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
                     .setCategory(Notification.CATEGORY_ALARM)
                     .setVisibility(Notification.VISIBILITY_PUBLIC)

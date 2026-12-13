@@ -17,7 +17,7 @@ import org.json.JSONObject;
 
 /** Background playback for the user's own phone music library (v1.2.0).
  *  Started only from the JS bridge / floating menu when the user picks a
- *  song; keeps playing when ZELLA is minimized, with notification +
+ *  song; keeps playing when NEELU is minimized, with notification +
  *  floating-avatar controls. No streaming, no upload. Created by Aabith. */
 public class MusicService extends Service {
     static final String ACTION_PLAY = "com.aabith.zella.MUSIC_PLAY";
@@ -176,7 +176,7 @@ public class MusicService extends Service {
                 (NotificationManager) getSystemService(NOTIFICATION_SERVICE);
         if (Build.VERSION.SDK_INT >= 26 && nm != null) {
             nm.createNotificationChannel(new NotificationChannel(
-                    ch, "ZELLA music", NotificationManager.IMPORTANCE_LOW));
+                    ch, "NEELU music", NotificationManager.IMPORTANCE_LOW));
         }
         Intent open = new Intent(this, MainActivity.class);
         open.addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
@@ -185,10 +185,10 @@ public class MusicService extends Service {
         Notification.Builder b = Build.VERSION.SDK_INT >= 26
                 ? new Notification.Builder(this, ch)
                 : new Notification.Builder(this);
-        String title = currentTitle.isEmpty() ? "ZELLA music" : currentTitle;
+        String title = currentTitle.isEmpty() ? "NEELU music" : currentTitle;
         return b.setContentTitle(title)
-                .setContentText(playing ? "Playing — tap to open ZELLA"
-                        : "Paused — tap to open ZELLA")
+                .setContentText(playing ? "Playing — tap to open NEELU"
+                        : "Paused — tap to open NEELU")
                 .setSmallIcon(android.R.drawable.ic_media_play)
                 .setContentIntent(openPi)
                 .setOngoing(playing)

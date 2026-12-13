@@ -119,8 +119,8 @@ public class ScreenCaptureService extends Service {
             }, handler);
 
             // Delay the virtual display ~800ms so MainActivity has finished
-            // minimizing and the first frame is the screen behind ZELLA,
-            // not ZELLA herself (v1.2.0 fix; discarding early frames would
+            // minimizing and the first frame is the screen behind NEELU,
+            // not NEELU herself (v1.2.0 fix; discarding early frames would
             // hang on a static screen that sends no later frame).
             handler.postDelayed(() -> {
                 if (captured || projection == null) return;
@@ -210,8 +210,8 @@ public class ScreenCaptureService extends Service {
         Notification.Builder b = Build.VERSION.SDK_INT >= 26
                 ? new Notification.Builder(this, channel(nm))
                 : new Notification.Builder(this);
-        Notification n = b.setContentTitle("ZELLA screen assist")
-                .setContentText("Screen captured. Tap to see it in ZELLA.")
+        Notification n = b.setContentTitle("NEELU screen assist")
+                .setContentText("Screen captured. Tap to see it in NEELU.")
                 .setSmallIcon(android.R.drawable.ic_menu_camera)
                 .setContentIntent(pi)
                 .setAutoCancel(true)
@@ -225,7 +225,7 @@ public class ScreenCaptureService extends Service {
         Notification.Builder b = Build.VERSION.SDK_INT >= 26 && nm != null
                 ? new Notification.Builder(this, channel(nm))
                 : new Notification.Builder(this);
-        return b.setContentTitle("ZELLA screen assist")
+        return b.setContentTitle("NEELU screen assist")
                 .setContentText(text)
                 .setSmallIcon(android.R.drawable.ic_menu_camera)
                 .setOngoing(true)
@@ -236,7 +236,7 @@ public class ScreenCaptureService extends Service {
         String ch = "zella_screen_assist";
         if (Build.VERSION.SDK_INT >= 26) {
             nm.createNotificationChannel(new NotificationChannel(
-                    ch, "ZELLA screen assist", NotificationManager.IMPORTANCE_LOW));
+                    ch, "NEELU screen assist", NotificationManager.IMPORTANCE_LOW));
         }
         return ch;
     }

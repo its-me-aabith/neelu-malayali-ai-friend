@@ -1,28 +1,28 @@
-ZELLA - Malayali AI Friend
+NEELU - Malayali AI Friend
 Copyright (c) 2026 Aabith. All rights reserved.
 
-ZELLA, including its source code, artwork, name, and branding, is the
+NEELU, including its source code, artwork, name, and branding, is the
 proprietary work of Aabith. No ownership rights are transferred by this
 license.
 
-Permission is granted to download, install, and use ZELLA for personal,
+Permission is granted to download, install, and use NEELU for personal,
 non-commercial purposes only.
 
 Without the prior written permission of Aabith, you may not:
-- rename, rebrand, or present ZELLA or any part of it as your own work;
-- copy, modify, publish, redistribute, sublicense, or sell ZELLA or any
+- rename, rebrand, or present NEELU or any part of it as your own work;
+- copy, modify, publish, redistribute, sublicense, or sell NEELU or any
   part of it, in original or modified form;
-- use ZELLA or any part of it for any commercial purpose; or
+- use NEELU or any part of it for any commercial purpose; or
 - remove, hide, or alter the "Created by Aabith" credit or any copyright
   or ownership notice.
 
 All rights not expressly granted above are reserved by Aabith.
 
-ZELLA is provided "as is", without warranty of any kind, express or
+NEELU is provided "as is", without warranty of any kind, express or
 implied, including but not limited to warranties of merchantability,
 fitness for a particular purpose, and non-infringement. In no event shall
 Aabith be liable for any claim, damages, or other liability arising from
-the use of, or inability to use, ZELLA.
+the use of, or inability to use, NEELU.
 
 Created by Aabith.
 

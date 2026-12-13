@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>ZELLA — Malayali AI Friend</title>
+<title>NEELU — Malayali AI Friend</title>
 <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
 <!-- WAKE-UP BANNER -->
 <div id="wakeBanner" class="hidden" role="alertdialog" aria-labelledby="wakeTitle">
   <button class="icon-btn" id="wakeCloseBtn" aria-label="Close"><span class="ic" data-icon="x"></span></button>
-  <img class="avatar-md skin-avatar" src="static/zella-avatar.jpg" alt="Zella">
+  <img class="avatar-md skin-avatar" src="static/zella-avatar.jpg" alt="Neelu">
   <h3 id="wakeTitle">Good Morning!</h3>
   <p class="muted" id="wakeText"></p>
   <div class="row">
@@ -25,7 +25,7 @@
 <!-- TOP BAR -->
 <header id="topbar" class="hidden">
   <button class="icon-btn" id="drawerBtn" aria-label="Menu"><span class="ic" data-icon="menu"></span></button>
-  <div class="logo">ZELLA <span id="levelBadge" class="badge">Lv.1</span></div>
+  <div class="logo">NEELU <span id="levelBadge" class="badge">Lv.1</span></div>
   <nav class="tabs">
     <button data-tab="chat" class="tab active" data-i18n="chat">Chat</button>
     <button data-tab="voice" class="tab" data-i18n="voice">Voice</button>
@@ -45,8 +45,8 @@
   <div class="drawer-label" data-i18n="tools">Tools</div>
     <button class="wide-btn tool-open" data-tool="weather"><span class="ic" data-icon="cloud"></span> <span data-i18n="weather">Weather</span></button>
   <button class="wide-btn tool-open" data-tool="reminders"><span class="ic" data-icon="clock"></span> <span data-i18n="reminders">Reminders</span></button>
-  <button class="wide-btn" data-tool120="brain"><span class="ic" data-icon="brain"></span> <span data-i18n="brainItem">Brain of Zella</span></button>
-  <div class="drawer-label">ZELLA</div>
+  <button class="wide-btn" data-tool120="brain"><span class="ic" data-icon="brain"></span> <span data-i18n="brainItem">Brain of Neelu</span></button>
+  <div class="drawer-label">NEELU</div>
   <button class="wide-btn" data-info="info" data-i18n="infoItem">Info</button>
   <button class="wide-btn" data-info="credits" data-i18n="creditsItem">Credits</button>
   <button class="wide-btn" data-info="about" data-i18n="aboutItem">About</button>
@@ -60,10 +60,10 @@
 <!-- LOGIN -->
 <section id="screen-login" class="screen">
   <div class="login-card card">
-    <span class="avatar-wrap"><img class="avatar-lg skin-avatar" src="static/zella-avatar.jpg" alt="Zella"></span>
+    <span class="avatar-wrap"><img class="avatar-lg skin-avatar" src="static/zella-avatar.jpg" alt="Neelu"></span>
     <h1 data-i18n="welcomeBack">Welcome Back!</h1>
     <p class="tagline tagline-text">Ninte Malayali Assistant</p>
-    <p class="muted" data-i18n="loginSub">Ninte Zella ready aanu.</p>
+    <p class="muted" data-i18n="loginSub">Ninte Neelu ready aanu.</p>
     <label><span data-i18n="name">Name</span><input id="loginName" type="text" placeholder="Ninte peru" data-i18n-ph="namePh" autocomplete="name"></label>
     <label><span data-i18n="phoneNumber">Phone Number</span><input id="loginPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit number" data-i18n-ph="phonePh"></label>
     <p id="loginError" class="error"></p>
@@ -88,9 +88,9 @@
     </div>
   </div>
   <div class="card zella-card">
-    <span class="avatar-wrap"><img class="avatar-md skin-avatar" src="static/zella-avatar.jpg" alt="Zella"></span>
+    <span class="avatar-wrap"><img class="avatar-md skin-avatar" src="static/zella-avatar.jpg" alt="Neelu"></span>
     <div>
-      <b>Zella</b> <span class="online-dot"></span> <span class="muted" data-i18n="online">Online</span><br>
+      <b>Neelu</b> <span class="online-dot"></span> <span class="muted" data-i18n="online">Online</span><br>
       <span class="tagline-text muted small">Ninte Malayali Assistant</span><br>
       <span id="homeLevel">Lv.1 New</span>
       <div class="bar"><div id="homeXpFill" class="bar-fill"></div></div>
@@ -100,7 +100,7 @@
   <div class="mode-grid">
     <button class="card mode-card" id="goOffline">
       <span class="mode-emoji"><span class="ic" data-icon="game"></span></span><b data-i18n="offlineMode">Offline Mode</b>
-      <span class="muted" data-i18n="levelUpYour">Level Up Your Zella</span><span id="offlineXp" class="small"></span>
+      <span class="muted" data-i18n="levelUpYour">Level Up Your Neelu</span><span id="offlineXp" class="small"></span>
     </button>
     <button class="card mode-card" id="goOnline">
       <span class="mode-emoji"><span class="ic" data-icon="chat"></span></span><b data-i18n="onlineMode">Online Mode</b>
@@ -122,7 +122,7 @@
 
 <!-- OFFLINE -->
 <section id="screen-offline" class="screen hidden">
-  <h2 data-i18n="levelUpYour">Level Up Your Zella</h2>
+  <h2 data-i18n="levelUpYour">Level Up Your Neelu</h2>
   <div class="card profile-card">
     <div class="ring-wrap">
       <svg viewBox="0 0 80 80" class="ring"><circle cx="40" cy="40" r="34" class="ring-bg"/>
@@ -141,8 +141,8 @@
 
   <div class="card">
     <div class="care-head">
-      <img class="avatar-md skin-avatar" src="static/zella-avatar.jpg" alt="Zella">
-      <div><b id="careMood">Zella happy aanu</b><br><span class="muted small" id="careLevel"></span></div>
+      <img class="avatar-md skin-avatar" src="static/zella-avatar.jpg" alt="Neelu">
+      <div><b id="careMood">Neelu happy aanu</b><br><span class="muted small" id="careLevel"></span></div>
     </div>
     <div id="meters"></div>
     <div class="care-grid">
@@ -187,8 +187,8 @@
 <!-- CHAT -->
 <section id="screen-chat" class="screen hidden chat-screen">
   <div class="chat-head card">
-    <span class="avatar-wrap"><img class="avatar-sm skin-avatar" src="static/zella-avatar.jpg" alt="Zella"></span>
-    <div class="grow"><b>Zella</b> <span class="online-dot"></span><br><span class="muted small" id="chatStatus">● Online</span></div>
+    <span class="avatar-wrap"><img class="avatar-sm skin-avatar" src="static/zella-avatar.jpg" alt="Neelu"></span>
+    <div class="grow"><b>Neelu</b> <span class="online-dot"></span><br><span class="muted small" id="chatStatus">● Online</span></div>
     <button class="btn soft small-btn" id="commandsBtn"><span data-i18n="commands">Commands</span></button>
     <button class="btn soft small-btn" id="liveVoiceBtn"><span class="ic" data-icon="repeat"></span><span data-i18n="liveVoice">Live Voice</span></button>
     <button class="icon-btn" id="callBtn" aria-label="Call"><span class="ic" data-icon="phone"></span></button>
@@ -211,7 +211,7 @@
   <div id="quoteBar" class="hidden"></div>
   <div class="composer">
     <button class="icon-btn" id="attachBtn" aria-label="Attach"><span class="ic" data-icon="plus"></span></button>
-    <input id="msgInput" type="text" placeholder="Message Zella..." data-i18n-ph="msgPh" autocomplete="off">
+    <input id="msgInput" type="text" placeholder="Message Neelu..." data-i18n-ph="msgPh" autocomplete="off">
     <button class="icon-btn" id="micBtn" aria-label="Voice message"><span class="ic" data-icon="mic"></span></button>
     <button class="icon-btn send" id="sendBtn" aria-label="Send"><span class="ic" data-icon="send"></span></button>
   </div>
@@ -222,8 +222,8 @@
 <!-- VOICE -->
 <section id="screen-voice" class="screen hidden">
   <div class="card voice-card">
-    <span class="avatar-wrap"><img class="avatar-lg skin-avatar" id="voiceAvatar" src="static/zella-avatar.jpg" alt="Zella"></span>
-    <h2 data-i18n="zellaVoice">Zella Voice</h2>
+    <span class="avatar-wrap"><img class="avatar-lg skin-avatar" id="voiceAvatar" src="static/zella-avatar.jpg" alt="Neelu"></span>
+    <h2 data-i18n="zellaVoice">Neelu Voice</h2>
     <p class="tagline tagline-text">Ninte Malayali Assistant</p>
     <p class="muted" id="voiceStatus">Mic amarthi samsaarikkuka</p>
     <div class="wave" id="wave"><span></span><span></span><span></span><span></span><span></span></div>
@@ -286,7 +286,7 @@
         <option value="manglish" selected>Manglish</option>
         <option value="ml">മലയാളം (Malayalam)</option>
       </select></label>
-    <p class="muted small" data-i18n="languageNote">UI, chat replies, Zella voice ellaam ee bhashayil aakum.</p>
+    <p class="muted small" data-i18n="languageNote">UI, chat replies, Neelu voice ellaam ee bhashayil aakum.</p>
     <p class="error small hidden" id="langVoiceWarning"></p>
   </div>
   <div class="card set-card" data-setcat="device">
@@ -301,10 +301,10 @@
     <p class="muted small" data-i18n="closedNote">Tab open aayirikkumbol mathram web version ezhunelppikkum. App closed aayalum ezhunelppikkan Android version venam.</p>
   </div>
   <div class="card set-card" data-setcat="floating">
-    <b data-i18n="avatarPhoto">Zella Avatar Photo</b>
+    <b data-i18n="avatarPhoto">Neelu Avatar Photo</b>
     <div class="care-head" style="margin:.6rem 0">
-      <img class="avatar-md skin-avatar" id="avatarPreview" src="static/zella-avatar.jpg" alt="Zella avatar preview">
-      <span class="muted small" data-i18n="avatarPhotoNote">Gallery / camera photo Zella avatar aakkam. Ella screen-ilum maarum.</span>
+      <img class="avatar-md skin-avatar" id="avatarPreview" src="static/zella-avatar.jpg" alt="Neelu avatar preview">
+      <span class="muted small" data-i18n="avatarPhotoNote">Gallery / camera photo Neelu avatar aakkam. Ella screen-ilum maarum.</span>
     </div>
     <div class="row">
       <button class="btn soft" id="avatarGalleryBtn"><span class="ic" data-icon="image"></span><span data-i18n="gallery">Gallery</span></button>
@@ -413,11 +413,11 @@
     <label class="switch-row"><span data-i18n="fingerprintUnlock">Fingerprint Unlock</span> <input type="checkbox" id="fingerprintToggle"></label>
     <label class="switch-row"><span data-i18n="nativeWake">Wake Alarm (app closed)</span> <input type="checkbox" id="nativeWakeToggle"></label>
     <label class="switch-row"><span data-i18n="overlayAvatar">Floating Avatar over other apps</span> <input type="checkbox" id="overlayToggle"></label>
-    <p class="muted small" data-i18n="deviceNote">These need the Android app. On web, Zella will tell you honestly if they are not available.</p>
+    <p class="muted small" data-i18n="deviceNote">These need the Android app. On web, Neelu will tell you honestly if they are not available.</p>
   </div>
   <div class="card set-card" data-setcat="feedback">
     <b data-i18n="updateTitle">App Update</b>
-    <p class="muted small"><span data-i18n="versionLabel">Version</span> <b id="versionText">1.3.4</b></p>
+    <p class="muted small"><span data-i18n="versionLabel">Version</span> <b id="versionText">1.3.5</b></p>
     <button class="btn soft" id="updateCheckBtn" data-i18n="checkUpdate">Check for Update</button>
     <p class="muted small" id="updateOut"></p>
   </div>
@@ -456,13 +456,13 @@
 </nav>
 
 <div id="floatBubble" class="hidden" role="status"></div>
-<img id="floatAvatar" class="skin-avatar hidden" src="static/zella-avatar.jpg" alt="Zella">
+<img id="floatAvatar" class="skin-avatar hidden" src="static/zella-avatar.jpg" alt="Neelu">
 <div id="toast" class="hidden"></div>
 
 <div id="floatTip" class="hidden" role="status"></div>
 <div id="tutorial" class="hidden" role="dialog" aria-modal="true">
   <div class="tutorial-card card">
-    <img class="avatar-md skin-avatar" src="static/zella-avatar.jpg" alt="Zella">
+    <img class="avatar-md skin-avatar" src="static/zella-avatar.jpg" alt="Neelu">
     <h3 id="tutorialTitle"></h3>
     <p class="muted" id="tutorialText"></p>
     <p class="muted small" id="tutorialStep"></p>

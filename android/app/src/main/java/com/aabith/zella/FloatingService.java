@@ -34,7 +34,7 @@ import java.io.InputStream;
 import java.util.Calendar;
 import java.util.Locale;
 
-/** Floating ZELLA avatar over home screen / other apps. Created by Aabith.
+/** Floating NEELU avatar over home screen / other apps. Created by Aabith.
  *
  *  v1.2.0 behaviour (user-specified):
  *  - Gentle bobbing + pulse animation while floating (skipped on Low
@@ -380,7 +380,7 @@ public class FloatingService extends Service {
         bubble.setBackground(ring);
         bubble.setClipToOutline(true);
         bubble.setContentDescription(
-                "ZELLA floating avatar. Tap to hear her, tap again to mute, long-press for controls.");
+                "NEELU floating avatar. Tap to hear her, tap again to mute, long-press for controls.");
         int size = dp(64);
         FrameLayout.LayoutParams blp = new FrameLayout.LayoutParams(size, size);
         blp.gravity = Gravity.CENTER;
@@ -511,12 +511,12 @@ public class FloatingService extends Service {
         menu.setBackground(bg);
 
         TextView title = new TextView(this);
-        title.setText("ZELLA");
+        title.setText("NEELU");
         title.setTextColor(Color.WHITE);
         title.setTextSize(16);
         menu.addView(title);
 
-        addBtn("Open ZELLA", v -> openApp(null, null));
+        addBtn("Open NEELU", v -> openApp(null, null));
         addBtn("Talk", v -> openApp("voice", null));
         addBtn(isMuted() ? "Unmute" : "Mute", v -> {
             boolean m = !isMuted();
@@ -567,7 +567,7 @@ public class FloatingService extends Service {
                 (NotificationManager) getSystemService(NOTIFICATION_SERVICE);
         if (Build.VERSION.SDK_INT >= 26 && nm != null) {
             nm.createNotificationChannel(new NotificationChannel(
-                    ch, "ZELLA floating avatar", NotificationManager.IMPORTANCE_LOW));
+                    ch, "NEELU floating avatar", NotificationManager.IMPORTANCE_LOW));
         }
         Intent open = new Intent(this, MainActivity.class);
         open.addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
@@ -578,7 +578,7 @@ public class FloatingService extends Service {
         Notification.Builder b = Build.VERSION.SDK_INT >= 26
                 ? new Notification.Builder(this, ch)
                 : new Notification.Builder(this);
-        return b.setContentTitle("ZELLA floating avatar")
+        return b.setContentTitle("NEELU floating avatar")
                 .setContentText("Tap her to hear what she needs, tap again to mute. Long-press for controls.")
                 .setSmallIcon(android.R.drawable.ic_dialog_info)
                 .setContentIntent(openPi)

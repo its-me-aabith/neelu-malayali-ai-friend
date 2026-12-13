@@ -87,7 +87,7 @@
             android:foregroundServiceType="specialUse">
             <property
                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-                android:value="Floating ZELLA avatar overlay the user explicitly enables in Settings; tap speaks/mutes, long-press shows controls." />
+                android:value="Floating NEELU avatar overlay the user explicitly enables in Settings; tap speaks/mutes, long-press shows controls." />
         </service>
         <receiver
             android:name=".WakeAlarmReceiver"

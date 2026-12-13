@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-/* ZELLA app UI = website look: dark pink-purple glow, glass cards, pill buttons.
+/* NEELU app UI = website look: dark pink-purple glow, glass cards, pill buttons.
    Bright mode kept working via html[data-theme="bright"]. */
 :root{--bg:#fdf6f9;--card:rgba(255,255,255,.72);--card-solid:#ffffff;--primary:#E75480;--primary2:#7a3cff;
 --text:#1A1A1A;--muted:#6b5a66;--border:rgba(231,84,128,.22);--bubble-z:rgba(255,255,255,.85);--chat:#E75480;
@@ -207,7 +207,7 @@ html[data-theme="bright"] #floatTip{background:#fff}
 html[data-theme="bright"] .home-menu{background:#fff}
 .small-btn{padding:.45rem .8rem;font-size:.85rem;white-space:nowrap}
 .chat-head{flex-wrap:wrap}
-/* video call: Zella main, user camera small PiP, caption below (never behind) */
+/* video call: Neelu main, user camera small PiP, caption below (never behind) */
 .call-stage{position:relative;border-radius:22px;overflow:hidden;background:#140a20;
   min-height:300px;display:grid;place-items:center;padding:1.2rem}
 .call-stage .avatar-lg{width:170px;height:170px}
@@ -383,7 +383,7 @@ body.chat-open #app{flex:1 1 auto;min-height:0;width:100%;padding:.5rem 1rem 0}
 #scrollBottomBtn .ic{margin:0}
 #scrollBottomBtn .ic svg{width:24px;height:24px}
 
-/* ================= v1.3.4 =================
+/* ================= v1.3.5 =================
    Chat overlap root cause: #messages is a flex column; its children
    (.msg/.typing) had the default flex-shrink:1, so once messages filled
    the column they were squeezed below their content height and bubbles,
@@ -421,3 +421,11 @@ body.kb-open #toast{bottom:calc(16px + var(--kb-inset,0px) + env(safe-area-inset
 .game-row{flex-wrap:wrap}
 .game-row .btn{flex:1 1 30%;white-space:normal}
 @media(max-width:560px){.game-row .btn{flex:1 1 45%}}
+
+/* ================= v1.3.5 — Neelu fixes ================= */
+/* toast (incl. +XP) at top: never over the typing box or bottom nav */
+#toast{top:calc(74px + env(safe-area-inset-top));bottom:auto}
+body.kb-open #toast{top:calc(14px + env(safe-area-inset-top));bottom:auto}
+/* floating avatar hides while drawer/modal open: no content overlap */
+body.overlay-open #floatAvatar,body.overlay-open #floatBubble,
+body.overlay-open #floatTip{display:none!important}

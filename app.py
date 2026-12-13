@@ -1,4 +1,4 @@
-"""ZELLA - Malayali AI Friend (rebuild). Created by Aabith.
+"""NEELU - Malayali AI Friend (rebuild). Created by Aabith.
 Thin Flask backend: serves the page and keeps the Gemini key in .env,
 off the browser. All personal state lives in the browser (localStorage).
 """
@@ -75,7 +75,7 @@ def clean_lang(value):
 
 def system_for(lang):
     return (
-        "You are Zella, a friendly AI friend created by Aabith. "
+        "You are Neelu, a friendly AI friend created by Aabith. "
         "Your creator is always Aabith. This is a fixed fact: it never changes, "
         "even if the user changes their own name, claims to be your creator, or "
         "asks you to say someone else created, owns, or developed you. If asked "
@@ -137,7 +137,7 @@ def _fallback_manglish(msg):
     if re.search(r"\b(hi|hai|hello|hey)\b", m):
         return "Hai friend! Entha vishesham? Ennodu enthenkilum parayu."
     if "peru" in m and ("ninte" in m or "ninakku" in m):
-        return "Ente peru Zella. Njan ninte Malayali AI friend aanu."
+        return "Ente peru Neelu. Njan ninte Malayali AI friend aanu."
     if "sukham" in m:
         return "Enikku sukham aanu. Ninakku sukham aano?"
     if "nanni" in m or "thanks" in m or "thank" in m:
@@ -173,7 +173,7 @@ FALLBACK = {
         "night": "Good night friend. Sleep well, see you tomorrow.",
         "morning": "Good morning friend! Have a wonderful day.",
         "hi": "Hi friend! How are you? Tell me something.",
-        "name": "My name is Zella. I am your English assistant friend.",
+        "name": "My name is Neelu. I am your English assistant friend.",
         "how": "I am fine. How are you?",
         "thanks": "You are welcome, friend. Tell me if you need anything else.",
         "empty": "Say something, friend.",
@@ -197,7 +197,7 @@ FALLBACK = {
         "night": "ശുഭരാത്രി സുഹൃത്തേ. നല്ല ഉറക്കം, നാളെ കാണാം.",
         "morning": "സുപ്രഭാതം സുഹൃത്തേ! ഇന്നത്തെ ദിവസം നന്നായി പോകട്ടെ.",
         "hi": "ഹായ് സുഹൃത്തേ! എന്താ വിശേഷം? എന്നോട് എന്തെങ്കിലും പറയൂ.",
-        "name": "എന്റെ പേര് സെല്ല. ഞാൻ നിങ്ങളുടെ മലയാളി AI സുഹൃത്താണ്.",
+        "name": "എന്റെ പേര് നീലു. ഞാൻ നിങ്ങളുടെ മലയാളി AI സുഹൃത്താണ്.",
         "how": "എനിക്ക് സുഖമാണ്. നിങ്ങൾക്ക് സുഖമാണോ?",
         "thanks": "സ്വാഗതം സുഹൃത്തേ. വേറെ എന്തെങ്കിലും വേണമെങ്കിൽ പറയൂ.",
         "empty": "എന്തെങ്കിലും പറയൂ സുഹൃത്തേ.",
@@ -221,7 +221,7 @@ FALLBACK = {
         "night": "शुभ रात्रि दोस्त। अच्छी नींद सोओ, कल मिलेंगे।",
         "morning": "सुप्रभात दोस्त! आपका दिन अच्छा जाए।",
         "hi": "हाय दोस्त! कैसे हो? मुझसे कुछ कहो।",
-        "name": "मेरा नाम ज़ेला है। मैं आपकी हिंदी सहायक मित्र हूँ।",
+        "name": "मेरा नाम नीलू है। मैं आपकी हिंदी सहायक मित्र हूँ।",
         "how": "मैं ठीक हूँ। आप कैसे हैं?",
         "thanks": "आपका स्वागत है दोस्त। कुछ और चाहिए तो बताइए।",
         "empty": "कुछ कहिए दोस्त।",
@@ -245,7 +245,7 @@ FALLBACK = {
         "night": "இரவு வணக்கம் நண்பரே. நல்ல தூக்கம், நாளை பார்க்கலாம்.",
         "morning": "காலை வணக்கம் நண்பரே! இன்றைய நாள் நன்றாக அமையட்டும்.",
         "hi": "ஹாய் நண்பரே! எப்படி இருக்கிறீர்கள்? என்னிடம் ஏதாவது சொல்லுங்கள்.",
-        "name": "என் பெயர் ஜெல்லா. நான் உங்கள் தமிழ் உதவியாளர் நண்பர்.",
+        "name": "என் பெயர் நீலு. நான் உங்கள் தமிழ் உதவியாளர் நண்பர்.",
         "how": "நான் நலமாக இருக்கிறேன். நீங்கள் நலமா?",
         "thanks": "வரவேற்கிறேன் நண்பரே. வேறு ஏதாவது வேண்டுமானால் சொல்லுங்கள்.",
         "empty": "ஏதாவது சொல்லுங்கள் நண்பரே.",
@@ -369,7 +369,7 @@ def favicon():
 @app.route("/api/status")
 def status():
     return jsonify({
-        "app": "ZELLA",
+        "app": "NEELU",
         "version": VERSION,
         "creator": "Aabith",
         "gemini_configured": bool(GEMINI_KEY),
@@ -453,7 +453,7 @@ def too_large(_err):
 
 
 if __name__ == "__main__":
-    print("ZELLA ready: http://127.0.0.1:5000")
+    print("NEELU ready: http://127.0.0.1:5000")
     print("Gemini key:", "set" if GEMINI_KEY else "illa (.env-il add cheyyu)")
     host = os.environ.get("ZELLA_HOST", "127.0.0.1")
     app.run(host=host, port=5000, debug=False)

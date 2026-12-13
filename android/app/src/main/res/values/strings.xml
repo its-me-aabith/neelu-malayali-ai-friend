@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ZELLA</string>
-    <string name="floating_channel">ZELLA floating avatar</string>
-    <string name="wake_channel">ZELLA wake-up alarm</string>
-    <string name="screen_assist_channel">ZELLA screen assist</string>
+    <string name="app_name">NEELU</string>
+    <string name="floating_channel">NEELU floating avatar</string>
+    <string name="wake_channel">NEELU wake-up alarm</string>
+    <string name="screen_assist_channel">NEELU screen assist</string>
 </resources>

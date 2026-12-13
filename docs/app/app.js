@@ -32,17 +32,17 @@ function applyGraphics(level) {
   });
 })();
 
-/* ZELLA rebuild — Created by Aabith. All personal state in localStorage.
-   Web copy (docs/app/, v1.3.4): same UI as the Android app; window.ZELLA_WEB
+/* NEELU rebuild — Created by Aabith. All personal state in localStorage.
+   Web copy (docs/app/, v1.3.5): same UI as the Android app; window.ZELLA_WEB
    (set by web.js) routes Android-only features to the download popup. */
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const KEY = "zella2_state";
-const APP_VERSION = "1.3.4";
+const APP_VERSION = "1.3.5";
 const avatarSrc = () => window.ZELLA_AVATAR || "zella-avatar.jpg";
 const LEVELS = [
   { lv: 1, name: "New", xp: 0 }, { lv: 2, name: "Friend", xp: 150 },
-  { lv: 3, name: "Smart", xp: 350 }, { lv: 4, name: "Max Zella", xp: 600 },
+  { lv: 3, name: "Smart", xp: 350 }, { lv: 4, name: "Max Neelu", xp: 600 },
 ];
 const SKINS = [
   { id: "classic", name: "Classic", xp: 0, icon: "flower" },
@@ -180,7 +180,7 @@ weather:["Weather","Weather","കാലാവസ്ഥ","मौसम","வா�
 reminders:["Reminders","Reminders","ഓർമ്മപ്പെടുത്തലുകൾ","रिमाइंडर","நினைவூட்டல்கள்"],
 logout:["Logout","Logout","ലോഗൗട്ട്","लॉगआउट","வெளியேறு"],
 welcomeBack:["Welcome Back!","Welcome Back!","വീണ്ടും സ്വാഗതം!","फिर से स्वागत है!","மீண்டும் வரவேற்கிறோம்!"],
-loginSub:["Your Zella is ready.","Ninte Zella ready aanu.","നിങ്ങളുടെ സെല്ല തയ്യാറാണ്.","आपकी ज़ेला तैयार है.","உங்கள் ஜெல்லா தயார்."],
+loginSub:["Your Neelu is ready.","Ninte Neelu ready aanu.","നിങ്ങളുടെ നീലു തയ്യാറാണ്.","आपकी नीलू तैयार है.","உங்கள் நீலு தயார்."],
 name:["Name","Name","പേര്","नाम","பெயர்"], phoneNumber:["Phone Number","Phone Number","ഫോൺ നമ്പർ","फ़ोन नंबर","தொலைபேசி எண்"],
 namePh:["Your name","Ninte peru","നിങ്ങളുടെ പേര്","आपका नाम","உங்கள் பெயர்"],
 phonePh:["10-digit number","10-digit number","10 അക്ക നമ്പർ","10 अंकों का नंबर","10 இலக்க எண்"],
@@ -190,7 +190,7 @@ createdBy:["Created by Aabith","Created by Aabith","ആബിത് സൃഷ്
 online:["Online","Online","ഓൺലൈൻ","ऑनलाइन","ஆன்லைன்"],
 offlineMode:["Offline Mode","Offline Mode","ഓഫ്‌ലൈൻ മോഡ്","ऑफ़लाइन मोड","ஆஃப்லைன் பயன்முறை"],
 onlineMode:["Online Mode","Online Mode","ഓൺലൈൻ മോഡ്","ऑनलाइन मोड","ஆன்லைன் பயன்முறை"],
-levelUpYour:["Level Up Your Zella","Level Up Your Zella","നിങ്ങളുടെ സെല്ലയെ ലെവൽ അപ്പ് ചെയ്യൂ","अपनी ज़ेला को लेवल अप करें","உங்கள் ஜெல்லாவை லெவல் அப் செய்"],
+levelUpYour:["Level Up Your Neelu","Level Up Your Neelu","നിങ്ങളുടെ നീലുവിനെ ലെവൽ അപ്പ് ചെയ്യൂ","अपनी नीलू को लेवल अप करें","உங்கள் நீலுவை லெவல் அப் செய்"],
 liveChat:["Live Chat","Live Chat","ലൈവ് ചാറ്റ്","लाइव चैट","நேரடி சாட்"],
 level:["Level","Level","ലെവൽ","लेवल","லெவல்"], tasksDone:["Tasks Done","Tasks Done","പൂർത്തിയായ ജോലികൾ","पूरे कार्य","முடிந்த பணிகள்"],
 gamesWon:["Games Won","Games Won","ജയിച്ച ഗെയിമുകൾ","जीते खेल","வென்ற விளையாட்டுகள்"],
@@ -213,9 +213,9 @@ memory:["Memory","Memory","ഓർമ്മ","याददाश्त","நி�
 reaction:["Reaction","Reaction","പ്രതികരണം","प्रतिक्रिया","எதிர்வினை"],
 camera:["Camera","Camera","ക്യാമറ","कैमरा","கேமரா"], gallery:["Gallery","Gallery","ഗാലറി","गैलरी","கேலரி"],
 file:["File","File","ഫയൽ","फ़ाइल","கோப்பு"],
-msgPh:["Message Zella...","Message Zella...","സെല്ലയ്ക്ക് സന്ദേശം...","ज़ेला को संदेश...","ஜெல்லாவுக்கு செய்தி..."],
+msgPh:["Message Neelu...","Message Neelu...","നീലുവിന് സന്ദേശം...","नीलू को संदेश...","நீலுவுக்கு செய்தி..."],
 scrollToLatest:["Scroll to latest message","Latest message-ilekku poku","ഏറ്റവും പുതിയ സന്ദേശത്തിലേക്ക് പോകൂ","नवीनतम संदेश पर जाएँ","சமீபத்திய செய்திக்குச் செல்"],
-zellaVoice:["Zella Voice","Zella Voice","സെല്ലയുടെ ശബ്ദം","ज़ेला की आवाज़","ஜெல்லாவின் குரல்"],
+zellaVoice:["Neelu Voice","Neelu Voice","നീലുവിന്റെ ശബ്ദം","नीलू की आवाज़","நீலுவின் குரல்"],
 voiceTextPh:["What you say will appear here. Edit and send.","Nee paranjathu ivide varum. Edit cheythu send cheyyam.","നിങ്ങൾ പറയുന്നത് ഇവിടെ വരും. എഡിറ്റ് ചെയ്ത് അയക്കാം.","आप जो कहेंगे वह यहाँ आएगा। बदलकर भेज सकते हैं।","நீங்கள் சொல்வது இங்கே வரும். திருத்தி அனுப்பலாம்."],
 listen:["Listen","Kelu","കേൾക്കൂ","सुनो","கேள்"], send:["Send","Send","അയക്കൂ","भेजें","அனுப்பு"],
 liveLoop:["Live Loop","Live Loop","ലൈവ് ലൂപ്പ്","लाइव लूप","நேரடி லூப்"],
@@ -233,7 +233,7 @@ sendToChat:["Send to chat","Chat-il ayakkuka","ചാറ്റിൽ അയക�
 remove:["Remove","Remove","നീക്കൂ","हटाएँ","அகற்று"],
 language:["Language","Language","ഭാഷ","भाषा","மொழி"],
 chooseLanguage:["Choose language","Bhasha select cheyyu","ഭാഷ തിരഞ്ഞെടുക്കൂ","भाषा चुनें","மொழியைத் தேர்ந்தெடு"],
-languageNote:["UI, chat replies and Zella's voice will all use this language.","UI, chat replies, Zella voice ellaam ee bhashayil aakum.","UI, ചാറ്റ് മറുപടികൾ, സെല്ലയുടെ ശബ്ദം എല്ലാം ഈ ഭാഷയിൽ ആകും.","UI, चैट जवाब और ज़ेला की आवाज़ सब इस भाषा में होंगे।","UI, சாட் பதில்கள், ஜெல்லாவின் குரல் எல்லாம் இந்த மொழியில் இருக்கும்."],
+languageNote:["UI, chat replies and Neelu's voice will all use this language.","UI, chat replies, Neelu voice ellaam ee bhashayil aakum.","UI, ചാറ്റ് മറുപടികൾ, നീലുവിന്റെ ശബ്ദം എല്ലാം ഈ ഭാഷയിൽ ആകും.","UI, चैट जवाब और नीलू की आवाज़ सब इस भाषा में होंगे।","UI, சாட் பதில்கள், நீலுவின் குரல் எல்லாம் இந்த மொழியில் இருக்கும்."],
 wakeTitle:["Wake-up","Wake-up","ഉണർത്തൽ","जगाना","எழுப்புதல்"],
 wakeTimeLabel:["Wake-up time","Wake-up time","ഉണരേണ്ട സമയം","जागने का समय","எழும் நேரம்"],
 setWake:["Set Wake-up","Set Wake-up","ഉണർത്തൽ സെറ്റ് ചെയ്യൂ","जगाना सेट करें","எழுப்புதல் அமை"],
@@ -250,8 +250,8 @@ wakeCancelled:["Wake-up cancelled.","Wake-up cancel cheythu.","ഉണർത്�
 wakeSnoozed:["Okay, I will wake you again in 5 minutes.","Sheri, 5 minute kazhinju veendum ezhunelppikkam.","ശരി, 5 മിനിറ്റ് കഴിഞ്ഞ് വീണ്ടും ഉണർത്താം.","ठीक है, 5 मिनट बाद फिर जगाऊँगी।","சரி, 5 நிமிடம் கழித்து மீண்டும் எழுப்புவேன்."],
 wakeGreeting:["Good morning {name}! Time to wake up. Have a beautiful day!","Good morning {name}! Ezhunelkku, samayam aayi. Nalla divasam aakatte!","സുപ്രഭാതം {name}! എഴുന്നേൽക്കൂ, സമയമായി. നല്ല ദിവസം ആകട്ടെ!","सुप्रभात {name}! उठिए, समय हो गया। आपका दिन अच्छा हो!","காலை வணக்கம் {name}! எழுந்திருங்கள், நேரம் ஆகிவிட்டது. நல்ல நாளாக அமையட்டும்!"],
 wakeMissed:["Good morning {name}! I could not wake you at {time} because the app was closed, so I am greeting you now that you opened it.","Good morning {name}! {time}-nu app closed aayathu kondu ezhunelppikkan pattiyilla, ippo open cheythappo parayunnu.","സുപ്രഭാതം {name}! {time}-ന് ആപ്പ് അടച്ചിരുന്നതിനാൽ ഉണർത്താൻ കഴിഞ്ഞില്ല, ഇപ്പോൾ തുറന്നപ്പോൾ പറയുന്നു.","सुप्रभात {name}! {time} बजे ऐप बंद था इसलिए जगा नहीं पाई, अब खोलने पर बता रही हूँ।","காலை வணக்கம் {name}! {time} மணிக்கு ஆப் மூடியிருந்ததால் எழுப்ப முடியவில்லை, இப்போது திறந்ததும் சொல்கிறேன்."],
-avatarPhoto:["Zella Avatar Photo","Zella Avatar Photo","സെല്ലയുടെ അവതാർ ഫോട്ടോ","ज़ेला अवतार फ़ोटो","ஜெல்லா அவதார் புகைப்படம்"],
-avatarPhotoNote:["Make a gallery / camera photo Zella's avatar. It changes on every screen.","Gallery / camera photo Zella avatar aakkam. Ella screen-ilum maarum.","ഗാലറി / ക്യാമറ ഫോട്ടോ സെല്ലയുടെ അവതാർ ആക്കാം. എല്ലാ സ്ക്രീനിലും മാറും.","गैलरी / कैमरा फ़ोटो को ज़ेला का अवतार बनाएँ। हर स्क्रीन पर बदलेगा।","கேலரி / கேமரா புகைப்படத்தை ஜெல்லாவின் அவதார் ஆக்கலாம். எல்லா திரையிலும் மாறும்."],
+avatarPhoto:["Neelu Avatar Photo","Neelu Avatar Photo","നീലുവിന്റെ അവതാർ ഫോട്ടോ","नीलू अवतार फ़ोटो","நீலு அவதார் புகைப்படம்"],
+avatarPhotoNote:["Make a gallery / camera photo Neelu's avatar. It changes on every screen.","Gallery / camera photo Neelu avatar aakkam. Ella screen-ilum maarum.","ഗാലറി / ക്യാമറ ഫോട്ടോ നീലുവിന്റെ അവതാർ ആക്കാം. എല്ലാ സ്ക്രീനിലും മാറും.","गैलरी / कैमरा फ़ोटो को नीलू का अवतार बनाएँ। हर स्क्रीन पर बदलेगा।","கேலரி / கேமரா புகைப்படத்தை நீலுவின் அவதார் ஆக்கலாம். எல்லா திரையிலும் மாறும்."],
 resetDefault:["Reset Default","Reset Default","ഡിഫോൾട്ട് ആക്കൂ","डिफ़ॉल्ट करें","இயல்புநிலை"],
 myProfile:["My Profile","My Profile","എന്റെ പ്രൊഫൈൽ","मेरी प्रोफ़ाइल","என் சுயவிவரம்"],
 phone:["Phone","Phone","ഫോൺ","फ़ोन","தொலைபேசி"], save:["Save","Save","സേവ് ചെയ്യൂ","सेव करें","சேமி"],
@@ -300,7 +300,7 @@ clearChat:["Clear Chat","Clear Chat","ചാറ്റ് മായ്ക്ക�
 clearAllData:["Clear All Data","Clear All Data","എല്ലാ ഡാറ്റയും മായ്ക്കൂ","सारा डेटा साफ़ करें","எல்லா தரவையும் அழி"],
 dataNote:["Profile, chat and memory stay only on this device.","Profile, chat, memory ellaam ee device-il mathram.","പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ എല്ലാം ഈ ഉപകരണത്തിൽ മാത്രം.","प्रोफ़ाइल, चैट और यादें केवल इस डिवाइस पर रहती हैं।","சுயவிவரம், சாட், நினைவு எல்லாம் இந்த சாதனத்தில் மட்டுமே."],
 aboutTitle:["Info / Credits / About","Info / Credits / About","വിവരങ്ങൾ / ക്രെഡിറ്റ്സ് / കുറിച്ച്","जानकारी / क्रेडिट / बारे में","தகவல் / கிரெடிட்ஸ் / பற்றி"],
-aboutText:["ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.4 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.4 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.4 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","ZELLA — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.4 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","ZELLA — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.4 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
+aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.3.5 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.3.5 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.5 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.5 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.5 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
 followCreator:["Follow Creator","Follow Creator","സ്രഷ്ടാവിനെ ഫോളോ ചെയ്യൂ","निर्माता को फॉलो करें","உருவாக்கியவரைப் பின்தொடர்"],
 viewLicense:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
 creatorLine:["Creator @its.me_aabith_","Creator @its.me_aabith_","സ്രഷ്ടാവ് @its.me_aabith_","निर्माता @its.me_aabith_","உருவாக்கியவர் @its.me_aabith_"],
@@ -317,17 +317,17 @@ wishNight:["Good Night","Good Night","ശുഭരാത്രി","शुभ �
 tasksDoneN:["Tasks done: {n}","Tasks done: {n}","പൂർത്തിയായ ജോലികൾ: {n}","पूरे कार्य: {n}","முடிந்த பணிகள்: {n}"],
 you:["You","Nee","നിങ്ങൾ","आप","நீங்கள்"],
 noChatYet:["No chat yet.","Chat thudangiyittilla.","ഇതുവരെ ചാറ്റ് ഇല്ല.","अभी कोई चैट नहीं।","இன்னும் சாட் இல்லை."],
-careMoodHappy:["Zella is happy","Zella happy aanu","സെല്ല സന്തോഷവതിയാണ്","ज़ेला खुश है","ஜெல்லா மகிழ்ச்சியாக இருக்கிறாள்"],
-careMoodNeed:["Zella needs something...","Zella-kku entho venam...","സെല്ലയ്ക്ക് എന്തോ വേണം...","ज़ेला को कुछ चाहिए...","ஜெல்லாவுக்கு ஏதோ வேண்டும்..."],
+careMoodHappy:["Neelu is happy","Neelu happy aanu","നീലു സന്തോഷവതിയാണ്","नीलू खुश है","நீலு மகிழ்ச்சியாக இருக்கிறாள்"],
+careMoodNeed:["Neelu needs something...","Neelu-vinu entho venam...","നീലുവിന് എന്തോ വേണം...","नीलू को कुछ चाहिए...","நீலுவுக்கு ஏதோ வேண்டும்..."],
 hunger:["Hunger","Hunger","വിശപ്പ്","भूख","பசி"], happiness:["Happiness","Happiness","സന്തോഷം","खुशी","மகிழ்ச்சி"],
 energy:["Energy","Energy","ഊർജ്ജം","ऊर्जा","ஆற்றல்"], cleanliness:["Cleanliness","Cleanliness","വൃത്തി","सफ़ाई","சுத்தம்"],
 claim:["Claim","Claim","ക്ലെയിം","दावा करें","பெறு"], unlocked:["Unlocked","Unlocked","അൺലോക്ക് ആയി","अनलॉक हुआ","திறக்கப்பட்டது"],
-m1:["Give Zella food 3 times","Zella-kku 3 pravashyam food kodukku","സെല്ലയ്ക്ക് 3 തവണ ഭക്ഷണം കൊടുക്കൂ","ज़ेला को 3 बार खाना दो","ஜெல்லாவுக்கு 3 முறை உணவு கொடு"],
+m1:["Give Neelu food 3 times","Neelu-vinu 3 pravashyam food kodukku","നീലുവിന് 3 തവണ ഭക്ഷണം കൊടുക്കൂ","नीलू को 3 बार खाना दो","நீலுவுக்கு 3 முறை உணவு கொடு"],
 m2:["Give water 2 times","2 pravashyam vellam kodukku","2 തവണ വെള്ളം കൊടുക്കൂ","2 बार पानी दो","2 முறை தண்ணீர் கொடு"],
-m3:["Let Zella sleep","Zella-ye urakkan vidu","സെല്ലയെ ഉറങ്ങാൻ വിടൂ","ज़ेला को सोने दो","ஜெல்லாவைத் தூங்க விடு"],
-m4:["Give Zella a bath","Zella-ye kulippikku","സെല്ലയെ കുളിപ്പിക്കൂ","ज़ेला को नहलाओ","ஜெல்லாவைக் குளிப்பாட்டு"],
-m5:["Play with Zella / win a game","Zella-yodu kalikku / game jayikku","സെല്ലയോട് കളിക്കൂ / ഗെയിം ജയിക്കൂ","ज़ेला के साथ खेलो / खेल जीतो","ஜெல்லாவுடன் விளையாடு / விளையாட்டில் வெல்"],
-m6:["Talk to Zella with 5 messages","Zella-yodu 5 message samsaarikkuka","സെല്ലയോട് 5 സന്ദേശങ്ങൾ സംസാരിക്കൂ","ज़ेला से 5 संदेश बात करो","ஜெல்லாவுடன் 5 செய்திகள் பேசு"],
+m3:["Let Neelu sleep","Neelu-vine urakkan vidu","നീലുവിനെ ഉറങ്ങാൻ വിടൂ","नीलू को सोने दो","நீலுவைத் தூங்க விடு"],
+m4:["Give Neelu a bath","Neelu-vine kulippikku","നീലുവിനെ കുളിപ്പിക്കൂ","नीलू को नहलाओ","நீலுவைக் குளிப்பாட்டு"],
+m5:["Play with Neelu / win a game","Neelu-vinodu kalikku / game jayikku","നീലുവിനോട് കളിക്കൂ / ഗെയിം ജയിക്കൂ","नीलू के साथ खेलो / खेल जीतो","நீலுவுடன் விளையாடு / விளையாட்டில் வெல்"],
+m6:["Talk to Neelu with 5 messages","Neelu-vinodu 5 message samsaarikkuka","നീലുവിനോട് 5 സന്ദേശങ്ങൾ സംസാരിക്കൂ","नीलू से 5 संदेश बात करो","நீலுவுடன் 5 செய்திகள் பேசு"],
 m7:["Complete 4 care missions","4 care missions complete cheyyu","4 പരിചരണ ദൗത്യങ്ങൾ പൂർത്തിയാക്കൂ","4 देखभाल मिशन पूरे करो","4 பராமரிப்பு பணிகளை முடி"],
 d1:["Give food today","Innu food kodukku","ഇന്ന് ഭക്ഷണം കൊടുക്കൂ","आज खाना दो","இன்று உணவு கொடு"],
 d2:["Give water today","Innu vellam kodukku","ഇന്ന് വെള്ളം കൊടുക്കൂ","आज पानी दो","இன்று தண்ணீர் கொடு"],
@@ -340,14 +340,14 @@ careSayBath:["I had a bath, now I am clean.","Kulichu, ippo nalla clean aayi.","
 careSayPlay:["I loved playing. Thank you.","Kalichathu valare ishtam aayi. Nanni.","കളിച്ചത് വളരെ ഇഷ്ടമായി. നന്ദി.","खेलना बहुत पसंद आया। धन्यवाद।","விளையாடியது மிகவும் பிடித்தது. நன்றி."],
 careSayTalk:["I love talking with you.","Ninnodu samsaarikkunnathu enikku valare ishtam aanu.","നിങ്ങളോട് സംസാരിക്കുന്നത് എനിക്ക് വളരെ ഇഷ്ടമാണ്.","आपसे बात करना मुझे बहुत पसंद है।","உங்களுடன் பேசுவது எனக்கு மிகவும் பிடிக்கும்."],
 cooldown:["Cooldown is on — try again after a little while. Mission count will not increase.","Cooldown undu — kurachu kazhinju veendum cheyyam. Mission count koodilla.","കൂൾഡൗൺ ഉണ്ട് — കുറച്ച് കഴിഞ്ഞ് വീണ്ടും ചെയ്യാം. മിഷൻ എണ്ണം കൂടില്ല.","कूलडाउन है — थोड़ी देर बाद फिर करें। मिशन संख्या नहीं बढ़ेगी।","கூல்டவுன் உள்ளது — சிறிது நேரம் கழித்து மீண்டும் செய். பணி எண்ணிக்கை கூடாது."],
-hintWait:["First take care of Zella, or wait a little. Then I will give a small clue.","Aadyam Zella-ye care cheythu nokku, allenkil kurachu wait cheyyu. Appol cheriya clue tharam.","ആദ്യം സെല്ലയെ പരിചരിച്ച് നോക്കൂ, അല്ലെങ്കിൽ കുറച്ച് കാത്തിരിക്കൂ. അപ്പോൾ ചെറിയ സൂചന തരാം.","पहले ज़ेला की देखभाल करो, या थोड़ा रुको। फिर छोटा संकेत दूँगी।","முதலில் ஜெல்லாவைப் பராமரித்துப் பார், அல்லது சிறிது காத்திரு. அப்போது சிறு குறிப்பு தருவேன்."],
+hintWait:["First take care of Neelu, or wait a little. Then I will give a small clue.","Aadyam Neelu-vine care cheythu nokku, allenkil kurachu wait cheyyu. Appol cheriya clue tharam.","ആദ്യം നീലുവിനെ പരിചരിച്ച് നോക്കൂ, അല്ലെങ്കിൽ കുറച്ച് കാത്തിരിക്കൂ. അപ്പോൾ ചെറിയ സൂചന തരാം.","पहले नीलू की देखभाल करो, या थोड़ा रुको। फिर छोटा संकेत दूँगी।","முதலில் நீலுவைப் பராமரித்துப் பார், அல்லது சிறிது காத்திரு. அப்போது சிறு குறிப்பு தருவேன்."],
 clueHunger:["Something is missing... my tummy is saying so.","Enikku entho kuravundu... vayaru parayunnundu.","എനിക്ക് എന്തോ കുറവുണ്ട്... വയർ പറയുന്നുണ്ട്.","कुछ कमी है... पेट कह रहा है।","ஏதோ குறைவு உள்ளது... வயிறு சொல்கிறது."],
 clueHappiness:["My mind feels a little dull... if someone were with me.","Manassu kurachu dull aanu... aarelum koode undayirunnenkil.","മനസ്സ് കുറച്ച് മങ്ങിയതാണ്... ആരെങ്കിലും കൂടെ ഉണ്ടായിരുന്നെങ്കിൽ.","मन थोड़ा उदास है... कोई साथ होता तो।","மனம் சிறிது சோர்வாக உள்ளது... யாராவது உடன் இருந்தால்."],
 clueEnergy:["My eyes are closing... if I got a little rest.","Kannukal adanju pokunnu... kurachu rest kittiyirunnenkil.","കണ്ണുകൾ അടഞ്ഞുപോകുന്നു... കുറച്ച് വിശ്രമം കിട്ടിയിരുന്നെങ്കിൽ.","आँखें बंद हो रही हैं... थोड़ा आराम मिलता तो।","கண்கள் மூடுகின்றன... சிறிது ஓய்வு கிடைத்தால்."],
 clueCleanliness:["Something feels not fresh... if I saw water.","Entho oru fresh illayma... vellam kandirunnenkil.","എന്തോ ഒരു ഫ്രഷ് ഇല്ലായ്മ... വെള്ളം കണ്ടിരുന്നെങ്കിൽ.","कुछ ताज़गी नहीं लग रही... पानी दिखता तो।","ஏதோ புத்துணர்ச்சி இல்லை... தண்ணீர் பார்த்தால்."],
 levelUpTitle:["Level Up!","Level Up!","ലെവൽ അപ്പ്!","लेवल अप!","லெவல் அப்!"],
 newAvatar:["New Avatar Unlocked: {name}","New Avatar Unlocked: {name}","പുതിയ അവതാർ അൺലോക്ക്: {name}","नया अवतार अनलॉक: {name}","புதிய அவதார் திறக்கப்பட்டது: {name}"],
-zellaGrew:["Zella grew up!","Zella valarnnu!","സെല്ല വളർന്നു!","ज़ेला बड़ी हो गई!","ஜெல்லா வளர்ந்துவிட்டாள்!"],
+zellaGrew:["Neelu grew up!","Neelu valarnnu!","നീലു വളർന്നു!","नीलू बड़ी हो गई!","நீலு வளர்ந்துவிட்டாள்!"],
 super:["Super!","Super!","സൂപ്പർ!","सुपर!","சூப்பர்!"], no:["No","No","വേണ്ട","नहीं","வேண்டாம்"],
 yes:["Yes","Yes","അതെ","हाँ","ஆம்"], close:["Close","Close","അടയ്ക്കൂ","बंद करें","மூடு"],
 cancel:["Cancel","Cancel","റദ്ദാക്കൂ","रद्द करें","ரத்து செய்"],
@@ -384,19 +384,19 @@ wallpaperSet:["Wallpaper set","Wallpaper set cheythu","വാൾപേപ്പ�
 wallpaperRemoved:["Wallpaper removed","Wallpaper remove cheythu","വാൾപേപ്പർ നീക്കി","वॉलपेपर हटाया","வால்பேப்பர் அகற்றப்பட்டது"],
 musicPaused:["Music paused","Music pause cheythu","സംഗീതം നിർത്തി","संगीत रोका","இசை இடைநிறுத்தப்பட்டது"],
 musicPlaying:["{name} playing","{name} play cheyyunnu","{name} പ്ലേ ചെയ്യുന്നു","{name} बज रहा है","{name} இயங்குகிறது"],
-avatarChanged:["Zella avatar changed","Zella avatar maatti","സെല്ലയുടെ അവതാർ മാറ്റി","ज़ेला अवतार बदला","ஜெல்லா அவதார் மாற்றப்பட்டது"],
-avatarReset:["Default Zella avatar restored","Default Zella avatar veendum vechu","ഡിഫോൾട്ട് സെല്ല അവതാർ വീണ്ടും വെച്ചു","डिफ़ॉल्ट ज़ेला अवतार वापस रखा","இயல்புநிலை ஜெல்லா அவதார் மீண்டும் வைக்கப்பட்டது"],
+avatarChanged:["Neelu avatar changed","Neelu avatar maatti","നീലുവിന്റെ അവതാർ മാറ്റി","नीलू अवतार बदला","நீலு அவதார் மாற்றப்பட்டது"],
+avatarReset:["Default Neelu avatar restored","Default Neelu avatar veendum vechu","ഡിഫോൾട്ട് നീലു അവതാർ വീണ്ടും വെച്ചു","डिफ़ॉल्ट नीलू अवतार वापस रखा","இயல்புநிலை நீலு அவதார் மீண்டும் வைக்கப்பட்டது"],
 voiceOn:["Voice replies ON","Voice replies ON","ശബ്ദ മറുപടികൾ ഓൺ","आवाज़ जवाब चालू","குரல் பதில்கள் இயக்கம்"],
 voiceOff:["Voice replies OFF","Voice replies OFF","ശബ്ദ മറുപടികൾ ഓഫ്","आवाज़ जवाब बंद","குரல் பதில்கள் நிறுத்தம்"],
 callEnded:["Call ended","Call end cheythu","കോൾ അവസാനിപ്പിച്ചു","कॉल खत्म हुई","அழைப்பு முடிந்தது"],
 storageFull:["Storage is full. Make the wallpaper smaller.","Storage full aanu. Wallpaper cheruthakku.","സ്റ്റോറേജ് നിറഞ്ഞു. വാൾപേപ്പർ ചെറുതാക്കൂ.","स्टोरेज भर गया है। वॉलपेपर छोटा करें।","சேமிப்பு நிறைந்தது. வால்பேப்பரைச் சிறியதாக்கு."],
 missionDone:["Mission complete. Thank you {name}.","Mission complete aayi. Nanni {name}.","ദൗത്യം പൂർത്തിയായി. നന്ദി {name}.","मिशन पूरा हुआ। धन्यवाद {name}।","பணி முடிந்தது. நன்றி {name}."],
 gameWonSay:["You won. Super {name}.","Nee jayichu. Super {name}.","നിങ്ങൾ ജയിച്ചു. സൂപ്പർ {name}.","आप जीत गए। सुपर {name}।","நீங்கள் வென்றீர்கள். சூப்பர் {name}."],
-voiceMissing:["{voice} voice is not on this device. Install a {voice} ({code}) female voice in device Settings and Zella will speak in {voice}. Voice is paused now to avoid a wrong English accent.","Malayalam voice ee device-il illa. Settings-il Malayalam (ml-IN) female voice install cheythaal Zella Malayalathil samsaarikkum. English accent ozhivaakkan ippo voice nirthivechittundu.","{voice} ശബ്ദം ഈ ഉപകരണത്തിൽ ഇല്ല. ക്രമീകരണങ്ങളിൽ {voice} ({code}) സ്ത്രീ ശബ്ദം ഇൻസ്റ്റാൾ ചെയ്താൽ സെല്ല ആ ഭാഷയിൽ സംസാരിക്കും. തെറ്റായ ഇംഗ്ലീഷ് ഉച്ചാരണം ഒഴിവാക്കാൻ ശബ്ദം ഇപ്പോൾ നിർത്തിവെച്ചിരിക്കുന്നു.","इस डिवाइस पर {voice} आवाज़ नहीं है। सेटिंग्स में {voice} ({code}) महिला आवाज़ इंस्टॉल करें, फिर ज़ेला उस भाषा में बोलेगी। गलत अंग्रेज़ी उच्चारण से बचने के लिए आवाज़ अभी रोकी गई है।","இந்த சாதனத்தில் {voice} குரல் இல்லை. அமைப்புகளில் {voice} ({code}) பெண் குரலை நிறுவினால் ஜெல்லா அந்த மொழியில் பேசுவாள். தவறான ஆங்கில உச்சரிப்பைத் தவிர்க்க குரல் இப்போது நிறுத்தப்பட்டுள்ளது."],
+voiceMissing:["{voice} voice is not on this device. Install a {voice} ({code}) female voice in device Settings and Neelu will speak in {voice}. Voice is paused now to avoid a wrong English accent.","Malayalam voice ee device-il illa. Settings-il Malayalam (ml-IN) female voice install cheythaal Neelu Malayalathil samsaarikkum. English accent ozhivaakkan ippo voice nirthivechittundu.","{voice} ശബ്ദം ഈ ഉപകരണത്തിൽ ഇല്ല. ക്രമീകരണങ്ങളിൽ {voice} ({code}) സ്ത്രീ ശബ്ദം ഇൻസ്റ്റാൾ ചെയ്താൽ നീലു ആ ഭാഷയിൽ സംസാരിക്കും. തെറ്റായ ഇംഗ്ലീഷ് ഉച്ചാരണം ഒഴിവാക്കാൻ ശബ്ദം ഇപ്പോൾ നിർത്തിവെച്ചിരിക്കുന്നു.","इस डिवाइस पर {voice} आवाज़ नहीं है। सेटिंग्स में {voice} ({code}) महिला आवाज़ इंस्टॉल करें, फिर नीलू उस भाषा में बोलेगी। गलत अंग्रेज़ी उच्चारण से बचने के लिए आवाज़ अभी रोकी गई है।","இந்த சாதனத்தில் {voice} குரல் இல்லை. அமைப்புகளில் {voice} ({code}) பெண் குரலை நிறுவினால் நீலு அந்த மொழியில் பேசுவாள். தவறான ஆங்கில உச்சரிப்பைத் தவிர்க்க குரல் இப்போது நிறுத்தப்பட்டுள்ளது."],
 voiceLabel:["Voice: {name} ({voice})","Voice: {name} (Malayalam)","ശബ്ദം: {name} ({voice})","आवाज़: {name} ({voice})","குரல்: {name} ({voice})"],
 voiceNone:["Voice: no {voice} voice","Voice: Malayalam voice illa","ശബ്ദം: {voice} ശബ്ദം ഇല്ല","आवाज़: {voice} आवाज़ नहीं","குரல்: {voice} குரல் இல்லை"],
 licenseTitle:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
-licenseBody:["ZELLA — Malayali AI Friend. Copyright (c) 2026 Aabith. You may use ZELLA for your own personal, non-commercial use. You may not rename, rebrand, republish, redistribute or sell it, and you must keep the \"Created by Aabith\" credit. Full text: LICENSE file in the app folder.","ZELLA — Malayali AI Friend. Copyright (c) 2026 Aabith. Personal, non-commercial use ok aanu. Rename, rebrand, republish, redistribute, sell cheyyan paadilla. \"Created by Aabith\" credit kalayaruthu. Full text: app folder-ile LICENSE file.","ZELLA — മലയാളി AI സുഹൃത്ത്. പകർപ്പവകാശം (c) 2026 ആബിത്. വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം ആകാം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. \"Created by Aabith\" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം: ആപ്പ് ഫോൾഡറിലെ LICENSE ഫയൽ.","ZELLA — मलयाली AI मित्र। कॉपीराइट (c) 2026 आबिथ। व्यक्तिगत, गैर-व्यावसायिक उपयोग ठीक है। नाम बदलना, फिर प्रकाशित करना या बेचना मना है। \"Created by Aabith\" क्रेडिट न हटाएँ। पूरा पाठ: ऐप फ़ोल्डर में LICENSE फ़ाइल।","ZELLA — மலையாளி AI நண்பர். பதிப்புரிமை (c) 2026 ஆபித். தனிப்பட்ட, வணிகமற்ற பயன்பாடு சரி. பெயர் மாற்ற, மீண்டும் வெளியிட, விற்கக் கூடாது. \"Created by Aabith\" கிரெடிட்டை நீக்காதீர்கள். முழு உரை: ஆப் கோப்புறையில் LICENSE கோப்பு."],
+licenseBody:["NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. You may use NEELU for your own personal, non-commercial use. You may not rename, rebrand, republish, redistribute or sell it, and you must keep the \"Created by Aabith\" credit. Full text: LICENSE file in the app folder.","NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. Personal, non-commercial use ok aanu. Rename, rebrand, republish, redistribute, sell cheyyan paadilla. \"Created by Aabith\" credit kalayaruthu. Full text: app folder-ile LICENSE file.","NEELU — മലയാളി AI സുഹൃത്ത്. പകർപ്പവകാശം (c) 2026 ആബിത്. വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം ആകാം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. \"Created by Aabith\" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം: ആപ്പ് ഫോൾഡറിലെ LICENSE ഫയൽ.","NEELU — मलयाली AI मित्र। कॉपीराइट (c) 2026 आबिथ। व्यक्तिगत, गैर-व्यावसायिक उपयोग ठीक है। नाम बदलना, फिर प्रकाशित करना या बेचना मना है। \"Created by Aabith\" क्रेडिट न हटाएँ। पूरा पाठ: ऐप फ़ोल्डर में LICENSE फ़ाइल।","NEELU — மலையாளி AI நண்பர். பதிப்புரிமை (c) 2026 ஆபித். தனிப்பட்ட, வணிகமற்ற பயன்பாடு சரி. பெயர் மாற்ற, மீண்டும் வெளியிட, விற்கக் கூடாது. \"Created by Aabith\" கிரெடிட்டை நீக்காதீர்கள். முழு உரை: ஆப் கோப்புறையில் LICENSE கோப்பு."],
 appOpened:["{name} opened.","{name} thurannu.","{name} തുറന്നു.","{name} खुला।","{name} திறக்கப்பட்டது."],
 popupBlocked:["Popup blocked. Allow popups in the browser.","Popup block aayi. Browser-il popup allow cheyyu.","പോപ്പ്അപ്പ് ബ്ലോക്ക് ആയി. ബ്രൗസറിൽ പോപ്പ്അപ്പ് അനുവദിക്കൂ.","पॉपअप ब्लॉक हुआ। ब्राउज़र में पॉपअप अनुमति दें।","பாப்அப் தடுக்கப்பட்டது. உலாவியில் பாப்அப்பை அனுமதிக்கவும்."],
 appClosed:["{name} closed.","{name} close cheythu.","{name} അടച്ചു.","{name} बंद हुआ।","{name} மூடப்பட்டது."],
@@ -440,7 +440,7 @@ deviceTitle:["Device & Security (Android)","Device & Security (Android)","ഉപ
 fingerprintUnlock:["Fingerprint Unlock","Fingerprint Unlock","വിരലടയാള അൺലോക്ക്","फ़िंगरप्रिंट अनलॉक","கைரேகை திறப்பு"],
 nativeWake:["Wake Alarm (app closed)","Wake Alarm (app closed)","ഉണർത്തൽ അലാറം (ആപ്പ് അടച്ചാലും)","जगाने का अलार्म (ऐप बंद हो तो भी)","எழுப்பு அலாரம் (ஆப் மூடியிருந்தாலும்)"],
 overlayAvatar:["Floating Avatar over other apps","Floating Avatar (mattulla apps-inu mukalil)","മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ ഫ്ലോട്ടിംഗ് അവതാർ","दूसरे ऐप्स के ऊपर फ़्लोटिंग अवतार","மற்ற ஆப்ஸின் மேல் மிதக்கும் அவதார்"],
-deviceNote:["These need the Android app. On web, Zella will tell you honestly if they are not available.","Ithu Android app-il mathram. Web-il pattillenkil Zella sheriyayi parayum.","ഇവയ്ക്ക് Android ആപ്പ് വേണം. വെബിൽ ലഭ്യമല്ലെങ്കിൽ സെല്ല സത്യസന്ധമായി പറയും.","इनके लिए Android ऐप चाहिए। वेब पर उपलब्ध न हो तो ज़ेला सच बता देगी।","இவற்றுக்கு Android ஆப் தேவை. வெபில் இல்லையெனில் ஜெல்லா உண்மையாகச் சொல்லும்."],
+deviceNote:["These need the Android app. On web, Neelu will tell you honestly if they are not available.","Ithu Android app-il mathram. Web-il pattillenkil Neelu sheriyayi parayum.","ഇവയ്ക്ക് Android ആപ്പ് വേണം. വെബിൽ ലഭ്യമല്ലെങ്കിൽ നീലു സത്യസന്ധമായി പറയും.","इनके लिए Android ऐप चाहिए। वेब पर उपलब्ध न हो तो नीलू सच बता देगी।","இவற்றுக்கு Android ஆப் தேவை. வெபில் இல்லையெனில் நீலு உண்மையாகச் சொல்லும்."],
 nativeUnavailable:["This needs the Android app, so it cannot be turned on here.","Ithu Android app-il mathrame pattullu, ivide on aakkan pattilla.","ഇതിന് Android ആപ്പ് വേണം, ഇവിടെ ഓൺ ആക്കാൻ കഴിയില്ല.","इसके लिए Android ऐप चाहिए, यहाँ चालू नहीं हो सकता।","இதற்கு Android ஆப் தேவை, இங்கே இயக்க முடியாது."],
 updateTitle:["App Update","App Update","ആപ്പ് അപ്‌ഡേറ്റ്","ऐप अपडेट","ஆப் புதுப்பிப்பு"],
 versionLabel:["Version","Version","പതിപ്പ്","संस्करण","பதிப்பு"],
@@ -454,8 +454,8 @@ backupExport:["Export Backup","Backup export cheyyu","ബാക്കപ്പ�
 backupImport:["Import Backup","Backup import cheyyu","ബാക്കപ്പ് ഇമ്പോർട്ട് ചെയ്യൂ","बैकअप आयात करें","காப்புப்பிரதி இறக்குமதி"],
 backupNote:["Backup is a password-encrypted file with your profile, chat and memory. Your Gemini API key is never included. If you forget the password, the backup cannot be restored.","Backup password vechu encrypt cheytha file aanu — profile, chat, memory athil undaakum. Gemini API key orikkalum varilla. Password marannal backup restore cheyyan pattilla.","ബാക്കപ്പ് പാസ്‌വേഡ് എൻക്രിപ്റ്റ് ചെയ്ത ഫയലാണ് — പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ അതിലുണ്ടാകും. Gemini API കീ ഒരിക്കലും വരില്ല. പാസ്‌വേഡ് മറന്നാൽ ബാക്കപ്പ് പുനഃസ്ഥാപിക്കാൻ കഴിയില്ല.","बैकअप पासवर्ड-एन्क्रिप्टेड फ़ाइल है।","காப்புப்பிரதி கடவுச்சொல் மறைகுறியாக்கப்பட்ட கோப்பு."],
 backupDone:["Backup file downloaded.","Backup file download aayi.","ബാക്കപ്പ് ഫയൽ ഡൗൺലോഡ് ആയി.","बैकअप फ़ाइल डाउनलोड हुई।","காப்புப்பிரதி கோப்பு பதிவிறங்கியது."],
-restoreDone:["Backup restored. Zella will restart now.","Backup restore aayi. Zella restart aakum.","ബാക്കപ്പ് പുനഃസ്ഥാപിച്ചു. സെല്ല ഇപ്പോൾ പുനരാരംഭിക്കും.","बैकअप रिस्टोर हुआ। ज़ेला अब फिर शुरू होगी।","காப்புப்பிரதி மீட்கப்பட்டது. ஜெல்லா மீண்டும் தொடங்கும்."],
-restoreBad:["That file is not a valid ZELLA backup.","Aa file sheriyaya ZELLA backup alla.","ആ ഫയൽ ശരിയായ ZELLA ബാക്കപ്പ് അല്ല.","वह फ़ाइल सही ZELLA बैकअप नहीं है।","அந்தக் கோப்பு சரியான ZELLA காப்புப்பிரதி அல்ல."],
+restoreDone:["Backup restored. Neelu will restart now.","Backup restore aayi. Neelu restart aakum.","ബാക്കപ്പ് പുനഃസ്ഥാപിച്ചു. നീലു ഇപ്പോൾ പുനരാരംഭിക്കും.","बैकअप रिस्टोर हुआ। नीलू अब फिर शुरू होगी।","காப்புப்பிரதி மீட்கப்பட்டது. நீலு மீண்டும் தொடங்கும்."],
+restoreBad:["That file is not a valid NEELU backup.","Aa file sheriyaya NEELU backup alla.","ആ ഫയൽ ശരിയായ NEELU ബാക്കപ്പ് അല്ല.","वह फ़ाइल सही NEELU बैकअप नहीं है।","அந்தக் கோப்பு சரியான NEELU காப்புப்பிரதி அல்ல."],
 feedbackTitle:["Feedback & Suggestions","Feedback & Suggestions","അഭിപ്രായവും നിർദ്ദേശങ്ങളും","प्रतिक्रिया और सुझाव","கருத்து & பரிந்துரைகள்"],
 feedbackType:["Type","Type","തരം","प्रकार","வகை"],
 feedbackWord:["Feedback","Feedback","അഭിപ്രായം","प्रतिक्रिया","கருத்து"],
@@ -470,10 +470,10 @@ skip:["Skip","Skip","ഒഴിവാക്കൂ","छोड़ें","தவ�
 next:["Next","Next","അടുത്തത്","आगे","அடுத்து"],
 doneWord:["Done","Done","കഴിഞ്ഞു","हो गया","முடிந்தது"],
 attachHonest:["Photo received, {name}. I can preview it here, but I cannot analyse photos offline. You can set it as wallpaper from the Image tab.","Photo kitti, {name}. Ivide preview kaanam, pakshe offline-il photo analyse cheyyan pattilla. Image tab-il wallpaper aakkam.","ഫോട്ടോ കിട്ടി, {name}. ഇവിടെ പ്രിവ്യൂ കാണാം, പക്ഷേ ഓഫ്‌ലൈനിൽ ഫോട്ടോ വിശകലനം ചെയ്യാൻ കഴിയില്ല. Image ടാബിൽ വാൾപേപ്പർ ആക്കാം.","फ़ोटो मिला, {name}। यहाँ प्रीव्यू देख सकते हैं, लेकिन ऑफ़लाइन फ़ोटो का विश्लेषण नहीं कर सकती। Image टैब से वॉलपेपर बना सकते हैं।","புகைப்படம் கிடைத்தது, {name}. இங்கே முன்னோட்டம் பார்க்கலாம், ஆனால் ஆஃப்லைனில் புகைப்படத்தைப் பகுப்பாய்வு செய்ய முடியாது. Image டேபில் வால்பேப்பர் ஆக்கலாம்."],
-fileHonest:["File received: {name}. I cannot open this file type inside ZELLA yet.","File kitti: {name}. Ee file type ZELLA-kkullil thurakkan ippo pattilla.","ഫയൽ കിട്ടി: {name}. ഈ ഫയൽ തരം ZELLA-യ്ക്കുള്ളിൽ ഇപ്പോൾ തുറക്കാൻ കഴിയില്ല.","फ़ाइल मिली: {name}। इस फ़ाइल प्रकार को ZELLA में अभी नहीं खोल सकती।","கோப்பு கிடைத்தது: {name}. இந்தக் கோப்பு வகையை ZELLA-வில் இப்போது திறக்க முடியாது."],
+fileHonest:["File received: {name}. I cannot open this file type inside NEELU yet.","File kitti: {name}. Ee file type NEELU-vinullil thurakkan ippo pattilla.","ഫയൽ കിട്ടി: {name}. ഈ ഫയൽ തരം നീലുവിനുള്ളിൽ ഇപ്പോൾ തുറക്കാൻ കഴിയില്ല.","फ़ाइल मिली: {name}। इस फ़ाइल प्रकार को NEELU में अभी नहीं खोल सकती।","கோப்பு கிடைத்தது: {name}. இந்தக் கோப்பு வகையை நீலுவில் இப்போது திறக்க முடியாது."],
 emailMock:["Demo inbox: these are sample emails, not your real mailbox. Drafts are saved only on this device; sending here does not deliver a real email.","Demo inbox: ithu sample emails aanu, ninte real mailbox alla. Drafts ee device-il mathram; ivide send cheythal real email pokilla.","ഡെമോ ഇൻബോക്സ്: ഇവ സാമ്പിൾ ഇമെയിലുകളാണ്, നിങ്ങളുടെ യഥാർത്ഥ മെയിൽബോക്സ് അല്ല. ഡ്രാഫ്റ്റുകൾ ഈ ഉപകരണത്തിൽ മാത്രം; ഇവിടെ അയച്ചാൽ യഥാർത്ഥ ഇമെയിൽ പോകില്ല.","डेमो इनबॉक्स: ये नमूना ईमेल हैं, आपका असली मेलबॉक्स नहीं। ड्राफ़्ट सिर्फ़ इस डिवाइस पर रहते हैं; यहाँ भेजने से असली ईमेल नहीं जाता।","டெமோ இன்பாக்ஸ்: இவை மாதிரி மின்னஞ்சல்கள், உங்கள் உண்மையான மெயில்பாக்ஸ் அல்ல. டிராஃப்ட்கள் இந்தச் சாதனத்தில் மட்டும்; இங்கே அனுப்பினால் உண்மையான மின்னஞ்சல் போகாது."],
 unknownLang:["Sorry {name}, I do not know that language yet. I can chat in English, Manglish and Malayalam. Tap Commands to see what I can do.","Sorry {name}, aa bhasha enikku ariyilla. English, Manglish, Malayalam ennivayil samsaarikkam. Enikku enthu cheyyan pattum ennu kaanan Commands amarthu.","ക്ഷമിക്കണം {name}, ആ ഭാഷ എനിക്ക് അറിയില്ല. ഇംഗ്ലീഷ്, മാംഗ്ലീഷ്, മലയാളം എന്നിവയിൽ സംസാരിക്കാം. എനിക്ക് എന്ത് ചെയ്യാൻ കഴിയുമെന്ന് കാണാൻ Commands അമർത്തൂ.","माफ़ करें {name}, वह भाषा मुझे नहीं आती। मैं English, Manglish, Malayalam में बात कर सकती हूँ।","மன்னிக்கவும் {name}, அந்த மொழி எனக்குத் தெரியாது. English, Manglish, Malayalam ஆகியவற்றில் பேசலாம்."],
-brainItem:["Brain of Zella","Brain of Zella","സെല്ലയുടെ ബ്രെയിൻ","ज़ेला का ब्रेन","ஜெல்லாவின் பிரெய்ன்"],
+brainItem:["Brain of Neelu","Brain of Neelu","നീലുവിന്റെ ബ്രെയിൻ","नीलू का ब्रेन","நீலுவின் பிரெய்ன்"],
 roleplayItem:["Roleplay","Roleplay","റോൾപ്ലേ","रोलप्ले","ரோல்பிளே"],
 moreTools:["More Tools","More Tools","കൂടുതൽ ടൂളുകൾ","और टूल्स","மேலும் கருவிகள்"],
 licenceItem:["Licence","Licence","ലൈസൻസ്","लाइसेंस","உரிமம்"],
@@ -521,7 +521,7 @@ function t(key, vars) {
   return fillName(s);
 }
 
-/* ---------- v1.3.4 chat scroll: messages scroll alone, composer fixed ----------
+/* ---------- v1.3.5 chat scroll: messages scroll alone, composer fixed ----------
    The composer is a flex:none row in the 100dvh chat column (style.css
    body.chat-open), so it never moves when messages scroll. It rides above
    the keyboard because Android adjustResize / dvh shrink the column.
@@ -583,7 +583,7 @@ function afterChatAppend133() {
 /* localized offline brain replies (main intents) */
 const BRAIN = {
 en: { hi:"Hi {name}! How are you? Tell me something.", how:"I am fine. How are you?",
-  name:"My name is Zella. I am your English assistant friend.",
+  name:"My name is Neelu. I am your English assistant friend.",
   creator:"Aabith created me. Aabith is my creator, always.",
   thanks:"You are welcome, {name}. Tell me if you need anything else.",
   bored:"Feeling bored? Play a game in Offline Mode, or I can tell a joke.",
@@ -599,7 +599,7 @@ en: { hi:"Hi {name}! How are you? Tell me something.", how:"I am fine. How are y
   movies:["Premam, a feel-good Malayalam cinema about school, college and love.","Bangalore Days, cousins, friendship and fun in Bangalore.","Manjummel Boys, friendship and survival, a must-watch in theatre."],
   moviePrefix:"A good Malayalam movie: ", fallback:"That is a nice thing, {name}. Connect Gemini online and I will give a better reply. For now, try asking for a joke, song, story, weather or calculator." },
 manglish: { hi:"Hai {name}! Entha vishesham? Ennodu enthenkilum parayu.", how:"Enikku sukham aanu. Ninakku sukham aano?",
-  name:"Ente peru Zella. Njan ninte Malayali AI friend aanu.",
+  name:"Ente peru Neelu. Njan ninte Malayali AI friend aanu.",
   creator:"Enne undakkiyathu Aabith aanu. Aabith aanu ente creator, eppozhum.",
   thanks:"Welcome {name}. Vere enthenkilum venamenkil parayu.",
   bored:"Bored aano? Offline mode-il oru game kalikkam, allenkil joke parayam.",
@@ -609,7 +609,7 @@ manglish: { hi:"Hai {name}! Entha vishesham? Ennodu enthenkilum parayu.", how:"E
   jokes:[], quotes:[], songs:[], stories:[], movies:[], moviePrefix:"Oru nalla Malayalam movie: ",
   fallback:"Athu nalla karyam aanu {name}. Online Gemini connect cheythal njan ithinu kooduthal nalla marupadi tharam. Ippo joke, song, katha, weather, calculator enniva chodichu nokku." },
 ml: { hi:"ഹായ് {name}! എന്താ വിശേഷം? എന്നോട് എന്തെങ്കിലും പറയൂ.", how:"എനിക്ക് സുഖമാണ്. നിങ്ങൾക്ക് സുഖമാണോ?",
-  name:"എന്റെ പേര് സെല്ല. ഞാൻ നിങ്ങളുടെ മലയാളി AI സുഹൃത്താണ്.",
+  name:"എന്റെ പേര് നീലു. ഞാൻ നിങ്ങളുടെ മലയാളി AI സുഹൃത്താണ്.",
   creator:"എന്നെ ഉണ്ടാക്കിയത് ആബിത് ആണ്. ആബിത് ആണ് എന്റെ സ്രഷ്ടാവ്, എപ്പോഴും.",
   thanks:"സ്വാഗതം {name}. വേറെ എന്തെങ്കിലും വേണമെങ്കിൽ പറയൂ.",
   bored:"ബോറടിക്കുന്നുണ്ടോ? ഓഫ്‌ലൈൻ മോഡിൽ ഒരു ഗെയിം കളിക്കാം, അല്ലെങ്കിൽ ഒരു തമാശ പറയാം.",
@@ -626,7 +626,7 @@ ml: { hi:"ഹായ് {name}! എന്താ വിശേഷം? എന്ന�
   moviePrefix:"ഒരു നല്ല മലയാള സിനിമ: ",
   fallback:"അത് നല്ല കാര്യമാണ് {name}. ഓൺലൈൻ Gemini കണക്ട് ചെയ്താൽ ഞാൻ ഇതിന് കൂടുതൽ നല്ല മറുപടി തരാം. ഇപ്പോൾ തമാശ, പാട്ട്, കഥ, കാലാവസ്ഥ, കാൽക്കുലേറ്റർ എന്നിവ ചോദിച്ച് നോക്കൂ." },
 hi: { hi:"हाय {name}! कैसे हो? मुझसे कुछ कहो।", how:"मैं ठीक हूँ। आप कैसे हैं?",
-  name:"मेरा नाम ज़ेला है। मैं आपकी हिंदी सहायक मित्र हूँ।",
+  name:"मेरा नाम नीलू है। मैं आपकी हिंदी सहायक मित्र हूँ।",
   creator:"मुझे आबिथ ने बनाया है। आबिथ ही मेरे निर्माता हैं, हमेशा।",
   thanks:"आपका स्वागत है {name}। कुछ और चाहिए तो बताइए।",
   bored:"बोर हो रहे हो? ऑफ़लाइन मोड में एक खेल खेलो, या मैं चुटकुला सुनाऊँ।",
@@ -643,7 +643,7 @@ hi: { hi:"हाय {name}! कैसे हो? मुझसे कुछ क�
   moviePrefix:"एक अच्छी मलयालम फ़िल्म: ",
   fallback:"यह अच्छी बात है {name}। ऑनलाइन Gemini जोड़ने पर मैं बेहतर जवाब दूँगी। अभी चुटकुला, गाना, कहानी, मौसम या कैलकुलेटर पूछकर देखिए।" },
 ta: { hi:"ஹாய் {name}! எப்படி இருக்கிறீர்கள்? என்னிடம் ஏதாவது சொல்லுங்கள்.", how:"நான் நலமாக இருக்கிறேன். நீங்கள் நலமா?",
-  name:"என் பெயர் ஜெல்லா. நான் உங்கள் தமிழ் உதவியாளர் நண்பர்.",
+  name:"என் பெயர் நீலு. நான் உங்கள் தமிழ் உதவியாளர் நண்பர்.",
   creator:"என்னை ஆபித் உருவாக்கினார். ஆபித் தான் என் உருவாக்கியவர், எப்போதும்.",
   thanks:"வரவேற்கிறேன் {name}. வேறு ஏதாவது வேண்டுமானால் சொல்லுங்கள்.",
   bored:"சலிப்பாக இருக்கிறதா? ஆஃப்லைன் பயன்முறையில் ஒரு விளையாட்டு விளையாடலாம், அல்லது ஜோக் சொல்கிறேன்.",
@@ -706,7 +706,7 @@ function playMusic(i) {
 function stopMusic() { if (musicTimer) clearInterval(musicTimer); musicTimer = null; currentTrack = -1; }
 
 /* ---------- voice: clean female Malayalam TTS, no emoji reading ---------- */
-const ML = { hai:"ഹായ്", hello:"ഹലോ", njan:"ഞാൻ", aanu:"ആണ്", aabith:"ആബിത്", zella:"സെല്ല", entha:"എന്താ",
+const ML = { hai:"ഹായ്", hello:"ഹലോ", njan:"ഞാൻ", aanu:"ആണ്", aabith:"ആബിത്", zella:"നീലു", entha:"എന്താ",
   sukham:"സുഖം", ninakku:"നിനക്ക്", enikku:"എനിക്ക്", parayu:"പറയൂ", parayam:"പറയാം", nanni:"നന്ദി",
   vellam:"വെള്ളം", food:"ഭക്ഷണം", kazhichu:"കഴിച്ചു", urangam:"ഉറങ്ങാം", kalikkam:"കളിക്കാം",
   snehathode:"സ്നേഹത്തോടെ", nale:"നാളെ", kaanam:"കാണാം", innu:"ഇന്ന്", ippo:"ഇപ്പോൾ", ippol:"ഇപ്പോൾ",
@@ -814,7 +814,7 @@ const EN_TTS = {
   dont:"ഡോണ്ട്", cant:"കാന്റ്", wont:"വോണ്ട്", isnt:"ഇസന്റ്", plus:"പ്ലസ്",
   equals:"ഈക്വൽസ്", check:"ചെക്ക്", normal:"നോർമൽ", live:"ലൈവ്", youtube:"യൂട്യൂബ്",
   whatsapp:"വാട്സ്ആപ്പ്", instagram:"ഇൻസ്റ്റാഗ്രാം", google:"ഗൂഗിൾ", gmail:"ജിമെയിൽ", spotify:"സ്പോട്ടിഫൈ",
-  maps:"മാപ്സ്", map:"മാപ്പ്", github:"ഗിറ്റ്ഹബ്", gemini:"ജെമിനി", zella:"സെല്ല",
+  maps:"മാപ്സ്", map:"മാപ്പ്", github:"ഗിറ്റ്ഹബ്", gemini:"ജെമിനി", zella:"നീലു",
   aabith:"ആബിത്", akhil:"അഖിൽ", ai:"എഐ", cv:"സിവി", pdf:"പിഡിഎഫ്",
   ats:"എടിഎസ്", xp:"എക്സ്പി", template:"ടെംപ്ലേറ്റ്", templates:"ടെംപ്ലേറ്റ്സ്", feedback:"ഫീഡ്ബാക്ക്",
   rating:"റേറ്റിംഗ്", ratings:"റേറ്റിംഗ്സ്", floating:"ഫ്ലോട്ടിംഗ്", avatar:"അവതാർ", screen:"സ്ക്രീൻ",
@@ -869,7 +869,7 @@ const ML_FIX = { vechu:"വെച്ച്", aakku:"ആക്കൂ", nallathaan
   kalikkan:"കളിക്കാൻ", urangan:"ഉറങ്ങാൻ", kazhikkan:"കഴിക്കാൻ", kudikkan:"കുടിക്കാൻ",
   kulikkan:"കുളിക്കാൻ", edukkan:"എടുക്കാൻ", kodukkan:"കൊടുക്കാൻ", tharan:"തരാൻ",
   tharum:"തരും", aakam:"ആകും", thurakkam:"തുറക്കാം", amarthiyaal:"അമർത്തിയാൽ", pole:"പോലെ" };
-/* Manglish suffixes after a hyphen: Settings-il, games-um, Zella-kku */
+/* Manglish suffixes after a hyphen: Settings-il, games-um, Neelu-vinu */
 const ML_SUFFIX = { il:"ഇൽ", ile:"ഇലെ", ilum:"ഇലും", um:"ഉം", kku:"ക്ക്", kk:"ക്ക്",
   yodu:"യോട്", odu:"ഓട്", ye:"യെ", la:"ല", aayi:"ആയി", aanu:"ആണ്", vechu:"വെച്ച്", pole:"പോലെ" };
 function ttsWord(bare) {
@@ -1187,7 +1187,7 @@ function renderHome() {
   $("#greeting").textContent = wishNow().label + ", " + userName();
   const chat = activeChat();
   const last = chat && chat.msgs.length ? chat.msgs[chat.msgs.length - 1] : null;
-  $("#recentChat").textContent = last ? (last.role === "user" ? t("you") + ": " : "Zella: ") + last.text.slice(0, 90) : t("noChatYet");
+  $("#recentChat").textContent = last ? (last.role === "user" ? t("you") + ": " : "Neelu: ") + last.text.slice(0, 90) : t("noChatYet");
   renderXP();
 }
 function fillProfile() {
@@ -1591,7 +1591,7 @@ const ML_TO_MANGLISH = { "യൂട്യൂബ്":"youtube", "ഇൻസ്റ�
   "ചെയ്യ്":"cheyyu", "പറയൂ":"parayu", "പറയ്":"parayu", "തമാശ":"joke", "പാട്ട്":"song",
   "കഥ":"katha", "സിനിമ":"movie", "സംഗീതം":"music", "ഇമെയിൽ":"email", "കാലാവസ്ഥ":"weather",
   "സമയം":"time", "എന്താ":"entha", "എന്താണ്":"enthaanu", "ആരാണ്":"aaraanu", "ഞാൻ":"njan",
-  "ആണ്":"aanu", "ആബിത്":"aabith", "ആബിദ്":"aabith", "സെല്ല":"zella", "ഹായ്":"hai",
+  "ആണ്":"aanu", "ആബിത്":"aabith", "ആബിദ്":"aabith", "നീലു":"zella", "ഹായ്":"hai",
   "സുപ്രഭാതം":"good morning", "ശുഭരാത്രി":"good night", "എന്റെ":"ente", "പേര്":"peru",
   "സ്ഥലം":"place", "വയസ്സ്":"vayassu", "ഹോബി":"hobby", "ഫുട്ബോൾ":"football",
   "കൊച്ചി":"kochi", "തൃശ്ശൂർ":"thrissur", "കോഴിക്കോട്":"kozhikode", "വിശക്കുന്നു":"vishakkunnu",
@@ -1668,7 +1668,7 @@ async function handleCommandBase110(raw) {
   }
 
   if (/close all|ellaam close|ellam close/.test(m)) {
-    confirmModal("Close All Apps", "Zella thuranna ella tabs-um close cheyyatte?", "Yes, close all", () => {
+    confirmModal("Close All Apps", "Neelu thuranna ella tabs-um close cheyyatte?", "Yes, close all", () => {
       Object.keys(openedTabs).forEach((k) => { try { openedTabs[k].close(); } catch {} delete openedTabs[k]; });
       toast("Ella tabs-um close cheythu");
     });
@@ -1749,7 +1749,7 @@ async function wikiText(topic) {
   } catch { return t("wikiNet"); }
 }
 
-/* ---------- Gemini status + user's own API key (v1.3.4) ----------
+/* ---------- Gemini status + user's own API key (v1.3.5) ----------
    Key lives ONLY in this device/browser localStorage under its own
    entry (not in state S, so backup export never contains it) and is
    sent only to Google Gemini. Never log or display the full key. */
@@ -1788,7 +1788,7 @@ async function geminiDirect132(text, history) {
   const key = geminiKey();
   if (!key) return { error: "nokey" };
   const langName = lang() === "ml" ? "Malayalam script" : lang() === "en" ? "English" : "Manglish (Malayalam in Roman script)";
-  const sys = "You are Zella, a friendly Malayali AI friend created by Aabith. The user's name is " +
+  const sys = "You are Neelu, a friendly Malayali AI friend created by Aabith. The user's name is " +
     (userName() || "friend") + ". Reply in " + langName + ", short and natural like a friend. " +
     "Never read or explain emojis. Safe and family friendly. If you do not know, say so honestly.";
   const contents = (history || []).filter((h) => h && h.text).slice(-8).map((h) => ({
@@ -2074,10 +2074,10 @@ function callScreen(video) {
   const started = Date.now();
   openModal(video ? "Video Call" : "Voice Call", `<div style="text-align:center">
     <div class="call-stage">
-      <img class="avatar-lg skin-avatar" src="${avatarSrc()}" alt="Zella">
+      <img class="avatar-lg skin-avatar" src="${avatarSrc()}" alt="Neelu">
       ${video ? `<video class="call-pip" id="callVideo" autoplay playsinline muted></video>` : ""}
     </div>
-    <h3>Zella</h3><p class="muted" id="callTime">00:00</p>
+    <h3>Neelu</h3><p class="muted" id="callTime">00:00</p>
     <p id="callCaption" class="call-caption muted">...</p>
     <div class="row"><button class="btn primary" id="callTalk">${icon("mic")}${t("listen")}</button>
     <button class="btn soft danger" id="callEnd">End Call</button></div></div>`);
@@ -2092,14 +2092,14 @@ function callScreen(video) {
       .then((st) => { camStream = st; const v = $("#callVideo"); if (v) v.srcObject = st; })
       .catch(() => { const c = $("#callCaption"); if (c) c.textContent = t("nativeUnavailable"); });
   }
-  const greet = brain().hi; $("#callCaption").textContent = "Zella: " + greet; speak(greet);
+  const greet = brain().hi; $("#callCaption").textContent = "Neelu: " + greet; speak(greet);
   $("#callTalk").onclick = () => listenOnce(async (text) => {
     if (!text) return;
     $("#callCaption").textContent = userName() + ": " + text;
     let reply = await handleCommand(text);
     if (reply && typeof reply === "object") reply = reply.text;
     if (!reply) reply = variedFallback110();
-    const cap = $("#callCaption"); if (cap) cap.textContent = "Zella: " + reply;
+    const cap = $("#callCaption"); if (cap) cap.textContent = "Neelu: " + reply;
     speak(reply);
   }, null, { continuous: true, maxMs: 15000 });
   $("#callEnd").onclick = () => { clearInterval(tick); speechSynthesis.cancel(); closeModal(); toast(t("callEnded")); };
@@ -2132,7 +2132,7 @@ $("#videoBtn").onclick = () => callScreen(true);
 const MOCK_EMAILS = [
   { from: "YouTube", email: "noreply@youtube.com", subject: "Ninte video-kku puthiya comments", body: "Hai {name}, ninte puthiya cinema edit-inu aalukal nalla comments ittittundu. Kaanan YouTube thurakku." },
   { from: "Instagram", email: "no-reply@instagram.com", subject: "Puthiya followers", body: "Ninte AEMP4 account-ilekku puthiya followers vannittundu. Cinema edits ellavarkkum ishtam aanu." },
-  { from: "Zella Team", email: "hello@zella.app", subject: "Welcome to ZELLA", body: "Hai {name}, ZELLA ready aanu. Offline mode-il enne care cheythu level up aakku, online mode-il ennodu samsaarikkuka." },
+  { from: "Neelu Team", email: "hello@neelu.app", subject: "Welcome to NEELU", body: "Hai {name}, NEELU ready aanu. Offline mode-il enne care cheythu level up aakku, online mode-il ennodu samsaarikkuka." },
 ];
 function openEmailOrig130() {
   openModal("Email Inbox", `<p class="muted small" style="border:1px solid var(--border);border-radius:14px;padding:.6rem .8rem">${esc(t("emailMock"))}</p>` + MOCK_EMAILS.map((e, i) =>
@@ -2254,7 +2254,7 @@ setInterval(() => {
       r.done = true; changed = true;
       toast("Reminder: " + r.text); speak("Reminder. " + r.text);
       if ("Notification" in window && Notification.permission === "granted")
-        new Notification("ZELLA Reminder", { body: r.text });
+        new Notification("NEELU Reminder", { body: r.text });
     }
   });
   if (changed) save();
@@ -2382,7 +2382,7 @@ function fireWake(missed) {
   $("#wakeText").textContent = msg;
   $("#wakeBanner").classList.remove("hidden");
   if ("Notification" in window && Notification.permission === "granted") {
-    try { new Notification("ZELLA — " + t("wakeTitle"), { body: msg }); } catch {}
+    try { new Notification("NEELU — " + t("wakeTitle"), { body: msg }); } catch {}
   }
   speak(msg, null, true);
   try { clearTimeout(wakeAutoTimer134);
@@ -2435,31 +2435,31 @@ init();
 /* ================= v1.1.0 module ================= */
 /* Standard English license text — same text as the LICENSE file (worker C). */
 const LICENSE_TEXT_110 = [
-  "ZELLA - Malayali AI Friend",
+  "NEELU - Malayali AI Friend",
   "Copyright (c) 2026 Aabith. All rights reserved.",
   "",
-  "ZELLA, including its source code, artwork, name, and branding, is the",
+  "NEELU, including its source code, artwork, name, and branding, is the",
   "proprietary work of Aabith. No ownership rights are transferred by this",
   "license.",
   "",
-  "Permission is granted to download, install, and use ZELLA for personal,",
+  "Permission is granted to download, install, and use NEELU for personal,",
   "non-commercial purposes only.",
   "",
   "Without the prior written permission of Aabith, you may not:",
-  "- rename, rebrand, or present ZELLA or any part of it as your own work;",
-  "- copy, modify, publish, redistribute, sublicense, or sell ZELLA or any",
+  "- rename, rebrand, or present NEELU or any part of it as your own work;",
+  "- copy, modify, publish, redistribute, sublicense, or sell NEELU or any",
   "  part of it, in original or modified form;",
-  "- use ZELLA or any part of it for any commercial purpose; or",
+  "- use NEELU or any part of it for any commercial purpose; or",
   "- remove, hide, or alter the \"Created by Aabith\" credit or any copyright",
   "  or ownership notice.",
   "",
   "All rights not expressly granted above are reserved by Aabith.",
   "",
-  "ZELLA is provided \"as is\", without warranty of any kind, express or",
+  "NEELU is provided \"as is\", without warranty of any kind, express or",
   "implied, including but not limited to warranties of merchantability,",
   "fitness for a particular purpose, and non-infringement. In no event shall",
   "Aabith be liable for any claim, damages, or other liability arising from",
-  "the use of, or inability to use, ZELLA.",
+  "the use of, or inability to use, NEELU.",
   "",
   "Created by Aabith.",
 ].join("\n");
@@ -2533,11 +2533,11 @@ function detectLanguageBase110(text) {
 }
 const LANG_NAMES_110 = { en: "English", manglish: "Manglish", ml: "മലയാളം", hi: "हिंदी", ta: "தமிழ்" };
 const SWITCH_ASK_110 = {
-  en: { q: "It looks like you are speaking English. Shall I switch Zella to English?", yes: "Yes, switch", no: "No, keep" },
-  manglish: { q: "Nee Manglish samsaarikkunnu ennu thonnunnu. Zella Manglish-ilekku maattatte?", yes: "Yes, maattu", no: "No, venda" },
-  ml: { q: "നിങ്ങൾ മലയാളം സംസാരിക്കുന്നതായി തോന്നുന്നു. സെല്ലയെ മലയാളത്തിലേക്ക് മാറ്റട്ടേ?", yes: "അതെ, മാറ്റൂ", no: "വേണ്ട" },
-  hi: { q: "लगता है आप हिंदी बोल रहे हैं। क्या ज़ेला को हिंदी में बदल दूँ?", yes: "हाँ, बदलो", no: "नहीं" },
-  ta: { q: "நீங்கள் தமிழில் பேசுவது போல் தெரிகிறது. ஜெல்லாவை தமிழுக்கு மாற்றவா?", yes: "ஆம், மாற்று", no: "வேண்டாம்" },
+  en: { q: "It looks like you are speaking English. Shall I switch Neelu to English?", yes: "Yes, switch", no: "No, keep" },
+  manglish: { q: "Nee Manglish samsaarikkunnu ennu thonnunnu. Neelu Manglish-ilekku maattatte?", yes: "Yes, maattu", no: "No, venda" },
+  ml: { q: "നിങ്ങൾ മലയാളം സംസാരിക്കുന്നതായി തോന്നുന്നു. നീലുവിനെ മലയാളത്തിലേക്ക് മാറ്റട്ടേ?", yes: "അതെ, മാറ്റൂ", no: "വേണ്ട" },
+  hi: { q: "लगता है आप हिंदी बोल रहे हैं। क्या नीलू को हिंदी में बदल दूँ?", yes: "हाँ, बदलो", no: "नहीं" },
+  ta: { q: "நீங்கள் தமிழில் பேசுவது போல் தெரிகிறது. நீலுவை தமிழுக்கு மாற்றவா?", yes: "ஆம், மாற்று", no: "வேண்டாம்" },
 };
 let langSwitchDeclined110 = "";
 function languageGateBase110(raw) {
@@ -2576,7 +2576,7 @@ const BRAIN2_110 = {
     love: "You are my best friend, {name}. I am always here for you.",
     age: "I am a young AI friend, {name}. I grow with your care and XP in Offline Mode.",
     where: "I live in your phone, {name}, always near you.",
-    identity: "I am Zella, your AI friend. Aabith created me.",
+    identity: "I am Neelu, your AI friend. Aabith created me.",
     ok: "Okay {name}. What shall we do next? A joke, a song, or a game?",
     yes: "Super, {name}. Tell me what you want next.",
     no: "No problem, {name}. Tell me something else.",
@@ -2594,7 +2594,7 @@ const BRAIN2_110 = {
     love: "Nee ente ettavum nalla friend aanu, {name}. Njan eppozhum ivide undu.",
     age: "Njan oru cheriya AI friend aanu, {name}. Offline mode-il ninte care-um XP-um kondu njan valarum.",
     where: "Njan ninte phone-il aanu, {name}, eppozhum ninte aduthu.",
-    identity: "Njan Zella, ninte AI friend. Enne undakkiyathu Aabith aanu.",
+    identity: "Njan Neelu, ninte AI friend. Enne undakkiyathu Aabith aanu.",
     ok: "Sheri {name}. Ini enthu cheyyam? Joke, paattu, allenkil game?",
     yes: "Super, {name}. Ini enthu venam ennu parayu.",
     no: "Prashnamilla, {name}. Vere enthenkilum parayu.",
@@ -2612,7 +2612,7 @@ const BRAIN2_110 = {
     love: "നിങ്ങൾ എന്റെ ഏറ്റവും നല്ല സുഹൃത്താണ്, {name}. ഞാൻ എപ്പോഴും ഇവിടെ ഉണ്ട്.",
     age: "ഞാൻ ഒരു ചെറിയ AI സുഹൃത്താണ്, {name}. ഓഫ്‌ലൈൻ മോഡിൽ നിങ്ങളുടെ പരിചരണവും XP-യും കൊണ്ട് ഞാൻ വളരും.",
     where: "ഞാൻ നിങ്ങളുടെ ഫോണിലാണ്, {name}, എപ്പോഴും അടുത്ത്.",
-    identity: "ഞാൻ സെല്ല, നിങ്ങളുടെ AI സുഹൃത്ത്. എന്നെ ഉണ്ടാക്കിയത് ആബിത് ആണ്.",
+    identity: "ഞാൻ നീലു, നിങ്ങളുടെ AI സുഹൃത്ത്. എന്നെ ഉണ്ടാക്കിയത് ആബിത് ആണ്.",
     ok: "ശരി {name}. ഇനി എന്ത് ചെയ്യാം? തമാശ, പാട്ട്, അല്ലെങ്കിൽ ഗെയിം?",
     yes: "സൂപ്പർ, {name}. ഇനി എന്ത് വേണമെന്ന് പറയൂ.",
     no: "പ്രശ്നമില്ല, {name}. വേറെ എന്തെങ്കിലും പറയൂ.",
@@ -2630,7 +2630,7 @@ const BRAIN2_110 = {
     love: "तुम मेरे सबसे अच्छे दोस्त हो, {name}। मैं हमेशा यहाँ हूँ।",
     age: "मैं एक छोटी AI दोस्त हूँ, {name}। ऑफ़लाइन मोड में तुम्हारी देखभाल और XP से मैं बढ़ती हूँ।",
     where: "मैं तुम्हारे फ़ोन में रहती हूँ, {name}, हमेशा पास।",
-    identity: "मैं ज़ेला हूँ, तुम्हारी AI दोस्त। मुझे आबिथ ने बनाया है।",
+    identity: "मैं नीलू हूँ, तुम्हारी AI दोस्त। मुझे आबिथ ने बनाया है।",
     ok: "ठीक है {name}। अब क्या करें? चुटकुला, गाना या खेल?",
     yes: "सुपर, {name}। बताओ अब क्या चाहिए।",
     no: "कोई बात नहीं, {name}। कुछ और बताओ।",
@@ -2648,7 +2648,7 @@ const BRAIN2_110 = {
     love: "நீங்கள் என் சிறந்த நண்பர், {name}. நான் எப்போதும் இங்கே உள்ளேன்.",
     age: "நான் ஒரு சிறிய AI நண்பர், {name}. ஆஃப்லைன் பயன்முறையில் உங்கள் பராமரிப்பும் XP-யும் கொண்டு வளர்வேன்.",
     where: "நான் உங்கள் போனில் உள்ளேன், {name}, எப்போதும் அருகில்.",
-    identity: "நான் ஜெல்லா, உங்கள் AI நண்பர். என்னை ஆபித் உருவாக்கினார்.",
+    identity: "நான் நீலு, உங்கள் AI நண்பர். என்னை ஆபித் உருவாக்கினார்.",
     ok: "சரி {name}. இனி என்ன செய்யலாம்? ஜோக், பாட்டு, அல்லது விளையாட்டு?",
     yes: "சூப்பர், {name}. இனி என்ன வேண்டும் சொல்லுங்கள்.",
     no: "பரவாயில்லை, {name}. வேறு ஏதாவது சொல்லுங்கள்.",
@@ -2899,7 +2899,7 @@ const COMMANDS_110 = [
      ["What is the time?", "Samayam entha?", "സമയം എന്താ?", "समय क्या है?", "நேரம் என்ன?"]],
   ]},
   { g: ["Care & Games", "Care & Games", "പരിചരണവും ഗെയിമുകളും", "देखभाल और खेल", "பராமரிப்பு & விளையாட்டுகள்"], items: [
-    [["Care for Zella (Offline)", "Zella-ye care cheyyu (Offline)", "സെല്ലയെ പരിചരിക്കൂ (ഓഫ്‌ലൈൻ)", "ज़ेला की देखभाल (ऑफ़लाइन)", "ஜெல்லாவைப் பராமரி (ஆஃப்லைன்)"],
+    [["Care for Neelu (Offline)", "Neelu-vine care cheyyu (Offline)", "നീലുവിനെ പരിചരിക്കൂ (ഓഫ്‌ലൈൻ)", "नीलू की देखभाल (ऑफ़लाइन)", "நீலுவைப் பராமரி (ஆஃப்லைன்)"],
      ["Offline Mode", "Offline Mode", "ഓഫ്‌ലൈൻ മോഡ്", "ऑफ़लाइन मोड", "ஆஃப்லைன் பயன்முறை"], "offline"],
     [["Give food", "Food kodukku", "ഭക്ഷണം കൊടുക്കൂ", "खाना दो", "உணவு கொடு"],
      ["Food tharu", "Food tharu", "ഭക്ഷണം തരൂ", "खाना दो", "உணவு கொடு"]],
@@ -2919,9 +2919,9 @@ const COMMANDS_110 = [
   { g: ["Music & Memory", "Music & Memory", "സംഗീതവും ഓർമ്മയും", "संगीत और यादें", "இசை & நினைவு"], items: [
     [["Play music", "Music idu", "സംഗീതം ഇടൂ", "संगीत बजाओ", "இசை போடு"],
      ["Music play", "Music play", "സംഗീതം ഇടൂ", "संगीत बजाओ", "இசை போடு"]],
-    [["Teach Zella a fact", "Zella-ye padippikku", "സെല്ലയെ പഠിപ്പിക്കൂ", "ज़ेला को सिखाओ", "ஜெல்லாவுக்குக் கற்றுக்கொடு"],
+    [["Teach Neelu a fact", "Neelu-vine padippikku", "നീലുവിനെ പഠിപ്പിക്കൂ", "नीलू को सिखाओ", "நீலுவுக்குக் கற்றுக்கொடு"],
      ["Padikku, ente favourite colour pink aanu", "Padikku, ente favourite colour pink aanu", "പഠിക്കൂ, എന്റെ favourite colour pink ആണ്", "Padikku, ente favourite colour pink aanu", "Padikku, ente favourite colour pink aanu"]],
-    [["Ask what Zella remembers", "Zella orthathu chodikkuka", "സെല്ല ഓർത്തത് ചോദിക്കൂ", "ज़ेला को क्या याद है पूछो", "ஜெல்லாவுக்கு நினைவிருப்பதைக் கேள்"],
+    [["Ask what Neelu remembers", "Neelu orthathu chodikkuka", "നീലു ഓർത്തത് ചോദിക്കൂ", "नीलू को क्या याद है पूछो", "நீலுவுக்கு நினைவிருப்பதைக் கேள்"],
      ["Ente favourite colour entha?", "Ente favourite colour entha?", "എന്റെ favourite colour എന്താ?", "Ente favourite colour entha?", "Ente favourite colour entha?"]],
   ]},
 ];
@@ -2951,11 +2951,11 @@ function openInfoBase110(kind) {
   if (kind === "license") { openLicense110(); return; }
   const L = lang();
   const info = {
-    en: "ZELLA is your AI friend: offline care, missions and games to level her up, live voice chat, app controls, email drafts, weather, reminders and wake-up. Version " + APP_VERSION + ".",
-    manglish: "ZELLA ninte AI friend aanu: offline care, missions, games vechu level up, live voice chat, app controls, email drafts, weather, reminders, wake-up. Version " + APP_VERSION + ".",
-    ml: "സെല്ല നിങ്ങളുടെ AI സുഹൃത്താണ്: ഓഫ്‌ലൈൻ പരിചരണം, ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ് ചാറ്റ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റുകൾ, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഉണർത്തൽ. പതിപ്പ് " + APP_VERSION + ".",
-    hi: "ज़ेला तुम्हारी AI दोस्त है: ऑफ़लाइन देखभाल, मिशन और खेल, लाइव आवाज़ चैट, ऐप नियंत्रण, ईमेल ड्राफ़्ट, मौसम, रिमाइंडर और जगाना। संस्करण " + APP_VERSION + "।",
-    ta: "ஜெல்லா உங்கள் AI நண்பர்: ஆஃப்லைன் பராமரிப்பு, பணிகள், விளையாட்டுகள், நேரடி குரல் சாட், ஆப் கட்டுப்பாடு, மின்னஞ்சல் டிராஃப்ட்கள், வானிலை, நினைவூட்டல்கள், எழுப்புதல். பதிப்பு " + APP_VERSION + ".",
+    en: "NEELU is your AI friend: offline care, missions and games to level her up, live voice chat, app controls, email drafts, weather, reminders and wake-up. Version " + APP_VERSION + ".",
+    manglish: "NEELU ninte AI friend aanu: offline care, missions, games vechu level up, live voice chat, app controls, email drafts, weather, reminders, wake-up. Version " + APP_VERSION + ".",
+    ml: "നീലു നിങ്ങളുടെ AI സുഹൃത്താണ്: ഓഫ്‌ലൈൻ പരിചരണം, ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ് ചാറ്റ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റുകൾ, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഉണർത്തൽ. പതിപ്പ് " + APP_VERSION + ".",
+    hi: "नीलू तुम्हारी AI दोस्त है: ऑफ़लाइन देखभाल, मिशन और खेल, लाइव आवाज़ चैट, ऐप नियंत्रण, ईमेल ड्राफ़्ट, मौसम, रिमाइंडर और जगाना। संस्करण " + APP_VERSION + "।",
+    ta: "நீலு உங்கள் AI நண்பர்: ஆஃப்லைன் பராமரிப்பு, பணிகள், விளையாட்டுகள், நேரடி குரல் சாட், ஆப் கட்டுப்பாடு, மின்னஞ்சல் டிராஃப்ட்கள், வானிலை, நினைவூட்டல்கள், எழுப்புதல். பதிப்பு " + APP_VERSION + ".",
   }[L];
   if (kind === "info") {
     openModal(t("infoItem"), `<p>${esc(info)}</p>
@@ -2969,8 +2969,8 @@ function openInfoBase110(kind) {
   }
   if (kind === "credits") {
     openModal(t("creditsItem"), `<div style="text-align:center">
-      <img class="avatar-lg skin-avatar" src="${avatarSrc()}" alt="Zella">
-      <h3>ZELLA</h3><p>${esc(t("createdBy"))}</p>
+      <img class="avatar-lg skin-avatar" src="${avatarSrc()}" alt="Neelu">
+      <h3>NEELU</h3><p>${esc(t("createdBy"))}</p>
       <p class="muted">${esc(t("creatorLine"))}</p>
       <div class="row"><a class="btn primary follow-btn" href="https://www.instagram.com/its.me_aabith_" target="_blank" rel="noopener">${esc(t("followCreator"))}</a>
       <button class="btn soft" id="creditsLicense">${esc(t("viewLicense"))}</button></div></div>`);
@@ -3047,8 +3047,8 @@ function importBackup110(file) { openBackupImport134(file); }
 
 /* ---------- first-time tutorial ---------- */
 const TUTORIAL_110 = [
-  { t: { en: "Welcome to ZELLA", manglish: "ZELLA-yilekku swagatham", ml: "സെല്ലയിലേക്ക് സ്വാഗതം", hi: "ज़ेला में स्वागत है", ta: "ஜெல்லாவிற்கு வரவேற்கிறோம்" },
-    x: { en: "I am Zella, your AI friend. I speak English, Manglish and Malayalam — change language in Settings.", manglish: "Njan Zella, ninte AI friend. English, Manglish, Malayalam samsaarikkam — Settings-il language maattam.", ml: "ഞാൻ സെല്ല, നിങ്ങളുടെ AI സുഹൃത്ത്. ഇംഗ്ലീഷ്, മാംഗ്ലീഷ്, മലയാളം സംസാരിക്കാം — ക്രമീകരണങ്ങളിൽ ഭാഷ മാറ്റാം.", hi: "मैं ज़ेला हूँ, तुम्हारी AI दोस्त। English, Manglish, Malayalam, Hindi, Tamil बोलती हूँ — सेटिंग्स में भाषा बदलो।", ta: "நான் ஜெல்லா, உங்கள் AI நண்பர். English, Manglish, Malayalam, Hindi, Tamil பேசுவேன் — அமைப்புகளில் மொழியை மாற்றுங்கள்." } },
+  { t: { en: "Welcome to NEELU", manglish: "NEELU-vilekku swagatham", ml: "നീലുവിലേക്ക് സ്വാഗതം", hi: "नीलू में स्वागत है", ta: "நீலுவிற்கு வரவேற்கிறோம்" },
+    x: { en: "I am Neelu, your AI friend. I speak English, Manglish and Malayalam — change language in Settings.", manglish: "Njan Neelu, ninte AI friend. English, Manglish, Malayalam samsaarikkam — Settings-il language maattam.", ml: "ഞാൻ നീലു, നിങ്ങളുടെ AI സുഹൃത്ത്. ഇംഗ്ലീഷ്, മാംഗ്ലീഷ്, മലയാളം സംസാരിക്കാം — ക്രമീകരണങ്ങളിൽ ഭാഷ മാറ്റാം.", hi: "मैं नीलू हूँ, तुम्हारी AI दोस्त। English, Manglish, Malayalam, Hindi, Tamil बोलती हूँ — सेटिंग्स में भाषा बदलो।", ta: "நான் நீலு, உங்கள் AI நண்பர். English, Manglish, Malayalam, Hindi, Tamil பேசுவேன் — அமைப்புகளில் மொழியை மாற்றுங்கள்." } },
   { t: { en: "Offline Mode", manglish: "Offline Mode", ml: "ഓഫ്‌ലൈൻ മോഡ്", hi: "ऑफ़लाइन मोड", ta: "ஆஃப்லைன் பயன்முறை" },
     x: { en: "Care for me with food, water, sleep, bath, play and talk. Missions and games give XP to level up.", manglish: "Food, water, sleep, bath, play, talk vechu enne care cheyyu. Missions-um games-um XP tharum, level up aakam.", ml: "ഭക്ഷണം, വെള്ളം, ഉറക്കം, കുളി, കളി, സംസാരം എന്നിവയാൽ എന്നെ പരിചരിക്കൂ. ദൗത്യങ്ങളും ഗെയിമുകളും XP തരും.", hi: "खाना, पानी, नींद, नहाना, खेल और बात से मेरी देखभाल करो। मिशन और खेल XP देते हैं।", ta: "உணவு, தண்ணீர், தூக்கம், குளியல், விளையாட்டு, பேச்சு மூலம் என்னைப் பராமரியுங்கள். பணிகளும் விளையாட்டுகளும் XP தரும்." } },
   { t: { en: "Chat & Commands", manglish: "Chat & Commands", ml: "ചാറ്റും കമാൻഡുകളും", hi: "चैट और कमांड", ta: "சாட் & கட்டளைகள்" },
@@ -3108,7 +3108,7 @@ function sendFeedback110() {
     errors ? "Recent error log:\n" + errors : "Recent error log: none",
   ].join("\n");
   const url = "https://github.com/its-me-aabith/zella-malayali-ai-friend/issues/new?title=" +
-    encodeURIComponent("[ZELLA " + type + "] " + text.slice(0, 60)) +
+    encodeURIComponent("[NEELU " + type + "] " + text.slice(0, 60)) +
     "&body=" + encodeURIComponent(body);
   window.open(url, "_blank"); /* no native openUrl in AndroidBridge; honest web open */
 }
@@ -3241,7 +3241,7 @@ window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
    friend, level unlocks, more games and tools. Created by Aabith. */
 const L120 = {
   lockTitle:["Locked","Locked","ലോക്ക് ചെയ്തു","लॉक है","பூட்டப்பட்டது"],
-  brainNote:["Saved only on this device. Zella uses these facts in chat.","Ee device-il mathram save cheyyum. Chat-il Zella ee facts use cheyyum.","ഈ ഉപകരണത്തിൽ മാത്രം സേവ് ചെയ്യും. ചാറ്റിൽ സെല്ല ഈ വിവരങ്ങൾ ഉപയോഗിക്കും.","केवल इस डिवाइस पर सेव होगा। चैट में ज़ेला इन तथ्यों का उपयोग करेगी।","இந்த சாதனத்தில் மட்டும் சேமிக்கும். சாட்டில் ஜெல்லா இவற்றைப் பயன்படுத்தும்."],
+  brainNote:["Saved only on this device. Neelu uses these facts in chat.","Ee device-il mathram save cheyyum. Chat-il Neelu ee facts use cheyyum.","ഈ ഉപകരണത്തിൽ മാത്രം സേവ് ചെയ്യും. ചാറ്റിൽ നീലു ഈ വിവരങ്ങൾ ഉപയോഗിക്കും.","केवल इस डिवाइस पर सेव होगा। चैट में नीलू इन तथ्यों का उपयोग करेगी।","இந்த சாதனத்தில் மட்டும் சேமிக்கும். சாட்டில் நீலு இவற்றைப் பயன்படுத்தும்."],
   addFact:["Add fact","Fact add cheyyu","വിവരം ചേർക്കൂ","तथ्य जोड़ो","தகவல் சேர்"],
   factKey:["What is it about? (e.g. hobby)","Enthine kurichu? (eg: hobby)","എന്തിനെക്കുറിച്ച്? (ഉദാ: hobby)","किस बारे में? (जैसे hobby)","எதைப் பற்றி? (எ.கா hobby)"],
   factValue:["Value","Value","മൂല്യം","मान","மதிப்பு"],
@@ -3249,7 +3249,7 @@ const L120 = {
   editWord:["Edit","Edit","തിരുത്തൂ","बदलो","திருத்து"],
   deleteWord:["Delete","Delete","ഇല്ലാതാക്കൂ","हटाओ","நீக்கு"],
   pinWord:["Pin","Pin","പിൻ ചെയ്യൂ","पिन करो","பின் செய்"],
-  noFacts:["No facts yet. Teach Zella in chat: \"ente hobby drawing aanu\".","Facts illa. Chat-il padippikku: \"ente hobby drawing aanu\".","വിവരങ്ങളില്ല. ചാറ്റിൽ പഠിപ്പിക്കൂ: \"ente hobby drawing aanu\".","कोई तथ्य नहीं। चैट में सिखाओ: \"ente hobby drawing aanu\"।","தகவல் இல்லை. சாட்டில் கற்பிக்கவும்: \"ente hobby drawing aanu\"."],
+  noFacts:["No facts yet. Teach Neelu in chat: \"ente hobby drawing aanu\".","Facts illa. Chat-il padippikku: \"ente hobby drawing aanu\".","വിവരങ്ങളില്ല. ചാറ്റിൽ പഠിപ്പിക്കൂ: \"ente hobby drawing aanu\".","कोई तथ्य नहीं। चैट में सिखाओ: \"ente hobby drawing aanu\"।","தகவல் இல்லை. சாட்டில் கற்பிக்கவும்: \"ente hobby drawing aanu\"."],
   roleplayNote:["Safe, family-friendly roleplay. Say \"stop roleplay\" anytime. Full natural roleplay needs Online Gemini with your API key; offline scenes are scripted.","Safe, family-friendly roleplay. Eppozhum \"stop roleplay\" parayam. Full natural roleplay-kku Online Gemini (ninte API key) venam; offline scenes scripted aanu.","സുരക്ഷിതമായ കുടുംബ-സൗഹൃദ റോൾപ്ലേ. എപ്പോഴും \"stop roleplay\" പറയാം. പൂർണ്ണ സ്വാഭാവിക റോൾപ്ലേയ്ക്ക് Online Gemini വേണം; ഓഫ്‌ലൈൻ രംഗങ്ങൾ സ്ക്രിപ്റ്റ് ചെയ്തതാണ്.","सुरक्षित, परिवार-अनुकूल रोलप्ले। कभी भी \"stop roleplay\" कहो। पूर्ण स्वाभाविक रोलप्ले के लिए Online Gemini चाहिए; ऑफ़लाइन दृश्य स्क्रिप्टेड हैं।","பாதுகாப்பான குடும்ப ரோல்பிளே. எப்போதும் \"stop roleplay\" சொல்லலாம். முழு இயல்பான ரோல்பிளேக்கு Online Gemini தேவை; ஆஃப்லைன் காட்சிகள் ஸ்கிரிப்ட் செய்யப்பட்டவை."],
   closeWord:["Close","Close","അടയ്ക്കൂ","बंद करो","மூடு"],
   moreNote:["Each tool lives here only. Health and Music Library are coming in a future update.","Ella tools-um ivide mathram. Health-um Music Library-um future update-il varum.","എല്ലാ ടൂളുകളും ഇവിടെ മാത്രം. Health-ഉം Music Library-യും Lv.3-ൽ അൺലോക്ക് ആകും.","सभी टूल्स यहीं हैं। Health और Music Library Lv.3 पर खुलेंगे।","எல்லா கருவிகளும் இங்கே மட்டும். Health மற்றும் Music Library Lv.3-இல் திறக்கும்."],
@@ -3260,9 +3260,9 @@ const FEATURE_LEVEL_120 = { brain: 2, reactions: 2, roleplay: 2, floatingSpeech:
   health: 3, musicLibrary: 3, personality: 4, liveFull: 4 };
 const UNLOCKS_120 = {
   1: "Chat, care, basic games, Commands, app controls",
-  2: "Brain of Zella, emoji reactions",
+  2: "Brain of Neelu, emoji reactions",
   3: "Floating avatar speech, care alerts",
-  4: "Personality sliders, full Live Zella",
+  4: "Personality sliders, full Live Neelu",
 };
 function migrate120() {
   const d = { brain: [], pending: null, roleplay: null, learnStep: null,
@@ -3291,15 +3291,15 @@ const V120 = () => { if (!S.v120) migrate120(); return S.v120; };
 function requireLevel120(lv, label) {
   if (levelOf().lv >= lv) return true;
   openModal(tx120("lockTitle"), `<p>${icon("lock")} <b>${esc(label)}</b></p>
-    <p>${esc(t("lockedLv", { lv }))}. ${esc(say120("You are at Lv." + levelOf().lv + " now. Care for Zella, play games and finish missions in Offline Mode to level up.",
-      "Ippo nee Lv." + levelOf().lv + "-il aanu. Offline Mode-il Zella-ye care cheythu, games kalichu, missions finish cheythu level up aakku."))}</p>
+    <p>${esc(t("lockedLv", { lv }))}. ${esc(say120("You are at Lv." + levelOf().lv + " now. Care for Neelu, play games and finish missions in Offline Mode to level up.",
+      "Ippo nee Lv." + levelOf().lv + "-il aanu. Offline Mode-il Neelu-vine care cheythu, games kalichu, missions finish cheythu level up aakku."))}</p>
     <p class="muted small">Lv.${lv}: ${esc(UNLOCKS_120[lv] || "")}</p>
     <div class="row"><button class="btn primary" id="lockGoOffline">Offline Mode</button>
     <button class="btn soft" onclick="closeModal()">${esc(tx120("closeWord"))}</button></div>`);
   $("#lockGoOffline").onclick = () => { closeModal(); show("offline"); };
   return false;
 }
-/* ---------- Brain of Zella (facts) ---------- */
+/* ---------- Brain of Neelu (facts) ---------- */
 function brainSet120(key, value, pin) {
   const v = V120(), k = String(key || "").trim(), val = String(value || "").trim();
   if (!k || !val) return null;
@@ -3363,12 +3363,12 @@ function openInfo110(kind) {
   const name = userName();
   if (kind === "credits") {
     openModal(t("creditsItem"), `<div style="text-align:center">
-      <img class="avatar-lg skin-avatar" src="${avatarSrc()}" alt="Zella">
-      <h3>ZELLA — Malayali AI Friend</h3>
+      <img class="avatar-lg skin-avatar" src="${avatarSrc()}" alt="Neelu">
+      <h3>NEELU — Malayali AI Friend</h3>
       <p><b>Created by Aabith</b></p>
       <p class="muted">Creator: @its.me_aabith_</p>
-      <p class="muted small">${esc(say120("Aabith is Zella's creator, always. You are chatting as " + name + ".",
-        "Aabith aanu Zella-yude creator, eppozhum. Nee " + name + " aayi aanu chat cheyyunnathu."))}</p>
+      <p class="muted small">${esc(say120("Aabith is Neelu's creator, always. You are chatting as " + name + ".",
+        "Aabith aanu Neelu-vinte creator, eppozhum. Nee " + name + " aayi aanu chat cheyyunnathu."))}</p>
       <div class="row"><a class="btn primary follow-btn" href="https://www.instagram.com/its.me_aabith_" target="_blank" rel="noopener">${esc(t("followCreator"))} @its.me_aabith_</a>
       <button class="btn soft" id="creditsLicense120">${esc(t("licenceItem"))}</button></div></div>`);
     applySkin();
@@ -3376,8 +3376,8 @@ function openInfo110(kind) {
     return;
   }
   const features = say120(
-    "Offline care, missions and games to level Zella up; live voice chat; Brain memory that learns what you teach her; app controls (YouTube search, WhatsApp draft with your consent, Chrome, Contacts and more); email drafts; weather; reminders and wake-up; roleplay. Health, music library, more levels and more games are coming in future updates.",
-    "Offline care, missions, games vechu Zella-ye level up cheyyam; live voice chat; nee padippikkunnathu orkunnna Brain memory; app controls (YouTube search, ninte consent-ode WhatsApp draft, Chrome, Contacts thudangiyava); email drafts; weather; reminders, wake-up; roleplay. Health, music library, kooduthal levels, kooduthal games future updates-il varum.");
+    "Offline care, missions and games to level Neelu up; live voice chat; Brain memory that learns what you teach her; app controls (YouTube search, WhatsApp draft with your consent, Chrome, Contacts and more); email drafts; weather; reminders and wake-up; roleplay. Health, music library, more levels and more games are coming in future updates.",
+    "Offline care, missions, games vechu Neelu-vine level up cheyyam; live voice chat; nee padippikkunnathu orkunnna Brain memory; app controls (YouTube search, ninte consent-ode WhatsApp draft, Chrome, Contacts thudangiyava); email drafts; weather; reminders, wake-up; roleplay. Health, music library, kooduthal levels, kooduthal games future updates-il varum.");
   const unlocks = [1, 2, 3, 4].map((lv) =>
     `<div class="brain-item"><span>${icon(levelOf().lv >= lv ? "check" : "lock")}</span>
      <span class="grow"><b>Lv.${lv}</b> — ${esc(UNLOCKS_120[lv])}</span></div>`).join("");
@@ -3394,11 +3394,11 @@ function openInfo110(kind) {
     return;
   }
   openModal(t("aboutItem"), `<div style="text-align:center">
-    <img class="avatar-lg skin-avatar" src="${avatarSrc()}" alt="Zella">
-    <h3>ZELLA</h3><p class="tagline">${esc(LANG_META[lang()].tagline)}</p></div>
+    <img class="avatar-lg skin-avatar" src="${avatarSrc()}" alt="Neelu">
+    <h3>NEELU</h3><p class="tagline">${esc(LANG_META[lang()].tagline)}</p></div>
     <p>${esc(features)}</p>
-    <p>${esc(say120("Zella is a friendly, family-safe AI companion. She learns only what you teach her, keeps it on this device, and grows with your care. Created by Aabith.",
-      "Zella oru friendly, family-safe AI companion aanu. Nee padippikkunnathu mathram padikkum, ee device-il mathram sookshikkum, ninte care kondu valarum. Created by Aabith."))}</p>
+    <p>${esc(say120("Neelu is a friendly, family-safe AI companion. She learns only what you teach her, keeps it on this device, and grows with your care. Created by Aabith.",
+      "Neelu oru friendly, family-safe AI companion aanu. Nee padippikkunnathu mathram padikkum, ee device-il mathram sookshikkum, ninte care kondu valarum. Created by Aabith."))}</p>
     <p class="muted small">${esc(t("versionLabel"))} ${APP_VERSION} · Creator @its.me_aabith_</p>
     <div class="row"><a class="btn primary follow-btn" href="https://www.instagram.com/its.me_aabith_" target="_blank" rel="noopener">${esc(t("followCreator"))}</a>
     <button class="btn soft" id="aboutLicense120">${esc(t("licenceItem"))}</button></div>`);
@@ -3444,11 +3444,11 @@ function buildLiveSettings120() {
   const v = V120(), p = v.personality, live = v.live;
   const card = document.createElement("div");
   card.className = "card set-card"; card.dataset.setcat = "floating"; card.id = "liveSettingsCard120";
-  card.innerHTML = `<b>Live Zella</b>
+  card.innerHTML = `<b>Live Neelu</b>
     <p class="muted small" id="liveMood120"></p>
     <label class="switch-row"><span>${esc(say120("Proactive messages", "Proactive messages"))}</span>
       <input type="checkbox" id="liveProactive120" ${live.proactive ? "checked" : ""}></label>
-    <label class="switch-row"><span>${esc(say120("Mute Live Zella", "Live Zella mute cheyyu"))}</span>
+    <label class="switch-row"><span>${esc(say120("Mute Live Neelu", "Live Neelu mute cheyyu"))}</span>
       <input type="checkbox" id="liveMuted120" ${live.muted ? "checked" : ""}></label>
     <label>${esc(say120("Talk after silence (minutes)", "Silence kazhinju samsaarikkuka (minutes)"))}
       <select id="liveFreq120">${[10, 20, 30, 60, 120].map((n) =>
@@ -3492,17 +3492,17 @@ function mood120() {
   decayCare();
   const avg = (S.care.hunger + S.care.happiness + S.care.energy + S.care.cleanliness) / 4;
   const h = new Date().getHours();
-  if (S.care.energy < 30 || h >= 23 || h < 5) return { key: "sleepy", label: say120("Zella is sleepy", "Zella-kku urakkam varunnu") };
-  if (S.care.hunger < 30) return { key: "hungry", label: say120("Zella is hungry", "Zella-kku vishakkunnu") };
-  if (avg < 45) return { key: "sad", label: say120("Zella needs care", "Zella-kku care venam") };
-  if (avg > 75) return { key: "happy", label: say120("Zella is happy", "Zella happy aanu") };
-  return { key: "ok", label: say120("Zella is fine", "Zella sukham aanu") };
+  if (S.care.energy < 30 || h >= 23 || h < 5) return { key: "sleepy", label: say120("Neelu is sleepy", "Neelu-vinu urakkam varunnu") };
+  if (S.care.hunger < 30) return { key: "hungry", label: say120("Neelu is hungry", "Neelu-vinu vishakkunnu") };
+  if (avg < 45) return { key: "sad", label: say120("Neelu needs care", "Neelu-vinu care venam") };
+  if (avg > 75) return { key: "happy", label: say120("Neelu is happy", "Neelu happy aanu") };
+  return { key: "ok", label: say120("Neelu is fine", "Neelu sukham aanu") };
 }
 function updateLiveInfo120() {
   const mood = $("#liveMood120"); if (mood) mood.textContent = mood120().label;
   const fd = $("#friendDays120");
-  if (fd) fd.textContent = say120(`Friendship: day ${friendshipDays120()} with Zella.`,
-    `Friendship: Zella-yodoppam ${friendshipDays120()}-aam divasam.`);
+  if (fd) fd.textContent = say120(`Friendship: day ${friendshipDays120()} with Neelu.`,
+    `Friendship: Neelu-vinodoppam ${friendshipDays120()}-aam divasam.`);
   const care = $("#careMood"); if (care) care.textContent = mood120().label;
 }
 
@@ -3555,8 +3555,8 @@ function roleplayReply120(raw, m) {
   const v = V120();
   if (/^(stop roleplay|roleplay stop|roleplay nirthu|nirthu roleplay)\b/.test(m)) {
     v.roleplay = null; save();
-    return say120("Roleplay stopped. I am Zella again, your friend.",
-      "Roleplay nirthi. Njan veendum Zella, ninte friend.");
+    return say120("Roleplay stopped. I am Neelu again, your friend.",
+      "Roleplay nirthi. Njan veendum Neelu, ninte friend.");
   }
   if (!v.roleplay) return null;
   if (/(sex|porn|nude|explicit|romantic scene|kiss me)/.test(m))
@@ -3620,8 +3620,8 @@ function openHealth120Orig130() {
   } catch {}
   openModal(t("healthItem"), `
     ${native ? `<p>${esc(say120("From your phone: ", "Phone-il ninnu: "))}${esc(String(native).slice(0, 300))}</p>`
-      : `<p class="muted small">${esc(say120("No health data from the phone yet. Enter today's numbers yourself; Zella only gives general care suggestions, never a diagnosis.",
-        "Phone-il ninnu health data illa. Innathe numbers nee thanne adikku; Zella general care suggestions mathrame tharullu, diagnosis alla."))}</p>`}
+      : `<p class="muted small">${esc(say120("No health data from the phone yet. Enter today's numbers yourself; Neelu only gives general care suggestions, never a diagnosis.",
+        "Phone-il ninnu health data illa. Innathe numbers nee thanne adikku; Neelu general care suggestions mathrame tharullu, diagnosis alla."))}</p>`}
     <label>Steps<input id="healthSteps" type="number" min="0" value="${esc(v.health.steps)}"></label>
     <label>${esc(say120("Sleep (hours)", "Urakkam (hours)"))}<input id="healthSleep" type="number" min="0" step="0.5" value="${esc(v.health.sleep)}"></label>
     <label>${esc(say120("Water (glasses)", "Vellam (glass)"))}<input id="healthWater" type="number" min="0" value="${esc(v.health.water)}"></label>
@@ -3642,8 +3642,8 @@ let musicLib120 = { files: [], idx: 0, audio: null };
 function openMusicLibrary120Orig130() {
   if (!requireLevel120(FEATURE_LEVEL_120.musicLibrary, t("musicLibrary"))) return;
   openModal(t("musicLibrary"), `
-    <p class="muted small">${esc(say120("Pick audio files from your phone. Music keeps playing while you use Zella; minimize the app and use the floating avatar controls where Android allows it.",
-      "Phone-ile audio files select cheyyu. Zella use cheyyumbol music play aakum; app minimize cheythal floating avatar controls Android anumathikkunna pole use cheyyam."))}</p>
+    <p class="muted small">${esc(say120("Pick audio files from your phone. Music keeps playing while you use Neelu; minimize the app and use the floating avatar controls where Android allows it.",
+      "Phone-ile audio files select cheyyu. Neelu use cheyyumbol music play aakum; app minimize cheythal floating avatar controls Android anumathikkunna pole use cheyyam."))}</p>
     <input type="file" id="musicFiles120" accept="audio/*" multiple>
     <div id="musicList120">${musicLib120.files.map((f, i) =>
       `<div class="tool-row"><span class="grow">${esc(f.name)}</span>
@@ -3725,8 +3725,8 @@ let focusTimer120 = null;
 function openFocus120Orig130() {
   openModal(t("focusItem"), `<div style="text-align:center">
     <h2 id="focusClock120">25:00</h2>
-    <p class="muted small">${esc(say120("Focus for 25 minutes, then rest 5. Zella will tell you when time is up.",
-      "25 minute focus cheyyu, pinne 5 minute rest. Samayam kazhinjal Zella parayum."))}</p>
+    <p class="muted small">${esc(say120("Focus for 25 minutes, then rest 5. Neelu will tell you when time is up.",
+      "25 minute focus cheyyu, pinne 5 minute rest. Samayam kazhinjal Neelu parayum."))}</p>
     <div class="row"><button class="btn primary" id="focusStart120">Start 25</button>
     <button class="btn soft" id="focusBreak120">Break 5</button>
     <button class="btn soft" id="focusStop120">Stop</button></div></div>`);
@@ -3753,8 +3753,8 @@ function openFocus120Orig130() {
 function openDeviceCare120() {
   const mins = Math.max(1, Math.round((Date.now() - V120().sessionStart) / 60000));
   openModal(t("deviceTitle"), `
-    <p>${esc(say120(`You have been with Zella for about ${mins} minute(s) this session. Rest your eyes every 20 minutes.`,
-      `Ee session-il nee Zella-yodoppam ${mins} minute aayi. 20 minute koodumbol kanninu rest kodu.`))}</p>
+    <p>${esc(say120(`You have been with Neelu for about ${mins} minute(s) this session. Rest your eyes every 20 minutes.`,
+      `Ee session-il nee Neelu-vinodoppam ${mins} minute aayi. 20 minute koodumbol kanninu rest kodu.`))}</p>
     <p id="batteryOut120" class="muted">${esc(say120("Checking battery...", "Battery nokkunnu..."))}</p>
     <button class="btn soft" onclick="closeModal()">${esc(tx120("closeWord"))}</button>`);
   const nativeBatt = bridgeCall110("batteryInfo");
@@ -3787,8 +3787,8 @@ function openTranslate120() {
 }
 function openVoiceDiary120() {
   openModal(t("voiceDiaryItem"), `
-    <p class="muted small">${esc(say120("Speak or type today's diary. It is saved in Brain of Zella on this device.",
-      "Innathe diary parayu allenkil type cheyyu. Brain of Zella-yil ee device-il save aakum."))}</p>
+    <p class="muted small">${esc(say120("Speak or type today's diary. It is saved in Brain of Neelu on this device.",
+      "Innathe diary parayu allenkil type cheyyu. Brain of Neelu-vil ee device-il save aakum."))}</p>
     <textarea id="diaryText120" rows="4" placeholder="Innu..."></textarea>
     <div class="row"><button class="btn soft" id="diaryMic120">${icon("mic")} ${esc(t("listen"))}</button>
     <button class="btn primary" id="diarySave120">${esc(tx120("saveWord"))}</button></div>`);
@@ -3832,8 +3832,8 @@ function openExpense120Orig130() {
 function openEmergency120() {
   const v = V120();
   openModal(t("emergencyItem"), `
-    <p class="muted small">${esc(say120("Save one trusted number. Zella never calls or messages without you tapping.",
-      "Oru viswasikkunna number save cheyyu. Nee amarthathe Zella call/message cheyyilla."))}</p>
+    <p class="muted small">${esc(say120("Save one trusted number. Neelu never calls or messages without you tapping.",
+      "Oru viswasikkunna number save cheyyu. Nee amarthathe Neelu call/message cheyyilla."))}</p>
     <label>Number<input id="emgNum120" type="tel" value="${esc(v.emergency)}" placeholder="9876543210"></label>
     <button class="btn primary" id="emgSave120">${esc(tx120("saveWord"))}</button>
     <div class="row" style="margin-top:.8rem">
@@ -3862,8 +3862,8 @@ function openWord120() {
 function openNews120() {
   openModal(t("newsItem"), `
     <p>${esc(say120("Movie suggestion: ", "Movie suggestion: "))}${esc(pick(MOVIES))}</p>
-    <p class="muted small">${esc(say120("Live news needs internet. Open a news site below; Zella does not invent headlines offline.",
-      "Live news-inu internet venam. Thazhe news site thurakku; offline-il Zella headlines undaakkilla."))}</p>
+    <p class="muted small">${esc(say120("Live news needs internet. Open a news site below; Neelu does not invent headlines offline.",
+      "Live news-inu internet venam. Thazhe news site thurakku; offline-il Neelu headlines undaakkilla."))}</p>
     <div class="row">
       <a class="btn soft follow-btn" href="https://news.google.com" target="_blank" rel="noopener">Google News</a>
       <button class="btn soft" id="newsMovie120">${esc(say120("Another movie", "Vere movie"))}</button>
@@ -3979,7 +3979,7 @@ function pushMsg(role, text, img, meta) {
   if (meta && meta.quote) msg.quote = meta.quote;
   if (role === "user") {
     window.__lastUserText120 = text;
-    /* Zella occasionally reacts by context (Lv.2+) */
+    /* Neelu occasionally reacts by context (Lv.2+) */
     if (window.__v120ready && levelOf().lv >= FEATURE_LEVEL_120.reactions && text) {
       const low = text.toLowerCase();
       const hash = [...low].reduce((s, ch) => s + ch.charCodeAt(0), 0);
@@ -4219,8 +4219,8 @@ function brain120(raw, m) {
   }
   /* --- explicit language naming / Roman Hindi identity --- */
   if (/\b(tum kon|tum kaun|aap kaun|tumhara naam)\b/.test(low)) {
-    return say120("I am Zella, your AI friend, created by Aabith. First Version speaks English, Manglish and Malayalam.",
-      "Njan Zella aanu, ninte AI friend, Aabith undakkiyathu. First Version English, Manglish, Malayalam mathram aanu.");
+    return say120("I am Neelu, your AI friend, created by Aabith. First Version speaks English, Manglish and Malayalam.",
+      "Njan Neelu aanu, ninte AI friend, Aabith undakkiyathu. First Version English, Manglish, Malayalam mathram aanu.");
   }
   /* --- stop / lock / what --- */
   if (/^(stop|nirthu|mathi|stop cheyyu|nirthu cheyyu)[!. ]*$/.test(m)) {
@@ -4346,11 +4346,11 @@ function brain120(raw, m) {
           "Athu offline ariyilla. More Tools-ile Translation-il Google Translate online undu.");
   }
   if (/\bcv\b/.test(m) && /(make|undakku|cheyyu|venam|maker)/.test(m))
-    return say120("CV Maker is not in ZELLA First Version. I can help with Brain memory, weather, reminders and more — tap Commands.",
-      "CV Maker ZELLA First Version-il illa. Brain memory, weather, reminders thudangiyava cheyyam — Commands amarthu.");
+    return say120("CV Maker is not in NEELU First Version. I can help with Brain memory, weather, reminders and more — tap Commands.",
+      "CV Maker NEELU First Version-il illa. Brain memory, weather, reminders thudangiyava cheyyam — Commands amarthu.");
   if (/(brain of zella|brain thurakku|open brain)/.test(m)) {
     openBrain120();
-    return levelOf().lv >= 2 ? say120("Brain of Zella opened.", "Brain of Zella thurannu.")
+    return levelOf().lv >= 2 ? say120("Brain of Neelu opened.", "Brain of Neelu thurannu.")
       : t("lockedLv", { lv: 2 });
   }
   if (/(more tools|tools thurakku|open tools|health|music library|calendar|habit|focus timer|expense|screen share)/.test(m)) return comingSoonReply130();
@@ -4413,7 +4413,7 @@ function appControl120(raw, m) {
     const app = APP_ALIAS_120[openMatch[1]];
     if (app === "settings" && !(window.AndroidBridge)) {
       show("profile");
-      return say120("ZELLA Settings opened.", "ZELLA Settings thurannu.");
+      return say120("NEELU Settings opened.", "NEELU Settings thurannu.");
     }
     return openApp(app);
   }
@@ -4522,7 +4522,7 @@ function startGame(kind) {
       area.innerHTML = `<p class="muted">${esc(say120(
         `Word Chain (${gameLevelWord134(level)}): say a word starting with the last letter. Score ${score}/${target}.`,
         `Word Chain (${gameLevelWord134(level)}): avasana aksharathil thudangunna vakku parayu. Score ${score}/${target}.`))}</p>
-        <p><b>Zella: ${esc(current)}</b> → <b>${esc(current.slice(-1).toUpperCase())}</b></p>
+        <p><b>Neelu: ${esc(current)}</b> → <b>${esc(current.slice(-1).toUpperCase())}</b></p>
         ${msg ? `<p>${esc(msg)}</p>` : ""}
         <div class="row"><input id="wcIn" placeholder="Word">
         <button class="btn primary" id="wcBtn">${t("check")}</button></div>`;
@@ -4531,7 +4531,7 @@ function startGame(kind) {
         if (!w || w[0] !== current.slice(-1)) { draw(say120("That word must start with " + current.slice(-1).toUpperCase() + ".", "Aa vakku " + current.slice(-1).toUpperCase() + " kondu thudanganam.")); return; }
         if (used.has(w)) { draw(say120("Already used. Try another word.", "Athu already use cheythu. Vere vakku try cheyyu.")); return; }
         used.add(w); score++;
-        if (score >= target) { area.innerHTML = `<p><b>Zella: ${esc(w)}</b></p>`; win("wordchain"); return; }
+        if (score >= target) { area.innerHTML = `<p><b>Neelu: ${esc(w)}</b></p>`; win("wordchain"); return; }
         const nexts = (bank[w.slice(-1)] || []).filter((n) => !used.has(n));
         current = nexts.length ? pick(nexts) : w;
         used.add(current);
@@ -4592,7 +4592,7 @@ function startGame(kind) {
     };
   }
 }
-/* ---------- Live Zella: proactive, care, check-ins ---------- */
+/* ---------- Live Neelu: proactive, care, check-ins ---------- */
 function floatBubble120(msg, speakIt) {
   try { if (window.AndroidBridge && AndroidBridge.setFloatingState)
     AndroidBridge.setFloatingState(String(msg || ""), mood120().key); } catch {}
@@ -4736,13 +4736,13 @@ function explainScreen110() {
 function openCommands110() {
   const li = LANGS.indexOf(lang());
   const extra = [
-    { g: ["Brain of Zella", "Brain of Zella", "Brain of Zella", "Brain of Zella", "Brain of Zella"], items: [
-      [["Teach Zella", "Zella-ye padippikku", "സെല്ലയെ പഠിപ്പിക്കൂ", "ज़ेला को सिखाओ", "ஜெல்லாவுக்குக் கற்பி"],
+    { g: ["Brain of Neelu", "Brain of Neelu", "Brain of Neelu", "Brain of Neelu", "Brain of Neelu"], items: [
+      [["Teach Neelu", "Neelu-vine padippikku", "നീലുവിനെ പഠിപ്പിക്കൂ", "नीलू को सिखाओ", "நீலுவுக்குக் கற்பி"],
        ["Ente hobby drawing aanu", "Ente hobby drawing aanu", "Ente hobby drawing aanu", "Ente hobby drawing aanu", "Ente hobby drawing aanu"]],
       [["Who am I?", "Njan aara?", "ഞാൻ ആരാണ്?", "मैं कौन हूँ?", "நான் யார்?"],
        ["Njan aara", "Njan aara", "Njan aara", "Njan aara", "Njan aara"]],
-      [["Brain of Zella (Lv.2)", "Brain of Zella (Lv.2)", "Brain of Zella (Lv.2)", "Brain of Zella (Lv.2)", "Brain of Zella (Lv.2)"],
-       ["Brain of Zella", "Brain of Zella", "Brain of Zella", "Brain of Zella", "Brain of Zella"], "brain"],
+      [["Brain of Neelu (Lv.2)", "Brain of Neelu (Lv.2)", "Brain of Neelu (Lv.2)", "Brain of Neelu (Lv.2)", "Brain of Neelu (Lv.2)"],
+       ["Brain of Neelu", "Brain of Neelu", "Brain of Neelu", "Brain of Neelu", "Brain of Neelu"], "brain"],
     ]},
     { g: ["Lock", "Lock", "ലോക്ക്", "Lock", "Lock"], items: [
       [["Lock the app", "App lock cheyyu", "ആപ്പ് ലോക്ക് ചെയ്യൂ", "ऐप लॉक करो", "ஆப்பைப் பூட்டு"],
@@ -4889,7 +4889,7 @@ window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
   FEATURE_LEVEL_120, UNLOCKS_120, wordOfDay120, expenseSummary120,
 });
 /*BACKUP-CRYPTO-START*/
-/* Password backup crypto (v1.3.4): PBKDF2-HMAC-SHA256 + AES-256-GCM.
+/* Password backup crypto (v1.3.5): PBKDF2-HMAC-SHA256 + AES-256-GCM.
    Uses WebCrypto subtle where available (https web/PWA). Android WebView
    loads file:///android_asset/, where subtle may be missing, so a pure-JS
    implementation of the same format is included as fallback — a backup
@@ -5104,13 +5104,13 @@ async function encryptBackup134(plainText, password, forceFallback) {
     const key = z134Pbkdf2(password, salt, Z134_ITER, 32);
     cipher = z134AesGcm(key, iv, data, aad, false);
   }
-  return { app: "ZELLA", format: "zella-backup", version: "1.3.4",
+  return { app: "NEELU", format: "zella-backup", version: "1.3.5",
     encrypted: true, alg: "AES-256-GCM", kdf: "PBKDF2-HMAC-SHA256",
     iterations: Z134_ITER, salt: saltB64, iv: ivB64,
     exportedAt: new Date().toISOString(), data: z134B64(cipher) };
 }
 async function decryptBackup134(file, password, forceFallback) {
-  if (!file || file.app !== "ZELLA" || !file.encrypted || !file.data ||
+  if (!file || file.app !== "NEELU" || !file.encrypted || !file.data ||
       !file.salt || !file.iv) throw new Error("bad-backup");
   const salt = z134UnB64(file.salt), iv = z134UnB64(file.iv);
   const cipher = z134UnB64(file.data), aad = z134Aad(file.salt, file.iv);
@@ -5130,7 +5130,7 @@ async function decryptBackup134(file, password, forceFallback) {
 }
 /*BACKUP-CRYPTO-END*/
 
-/* ================= v1.3.4 module =================
+/* ================= v1.3.5 module =================
    Chat overlap fix is in style.css (#messages children never shrink).
    Here: floating avatar position/bubble, keyboard handling, Online Mode
    API prompt, wake popup close/auto-hide, password backup, PWA register.
@@ -5281,14 +5281,14 @@ function backupPayload134() {
   delete data.geminiKey; delete data.apiKey; delete data.gemini_api_key;
   if (data.settings) { delete data.settings.security;
     delete data.settings.apiKey; delete data.settings.geminiKey; }
-  return JSON.stringify({ app: "ZELLA", version: APP_VERSION,
+  return JSON.stringify({ app: "NEELU", version: APP_VERSION,
     exportedAt: new Date().toISOString(), state: data });
 }
 function downloadBackup134(obj) {
   const blob = new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "zella-backup-" + effToday() + ".json";
+  a.download = "neelu-backup-" + effToday() + ".json";
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
@@ -5298,9 +5298,9 @@ function openBackupExport134() {
     "Ee backup file-inu oru password set cheyyu. Ninte profile, chat, memory athu vechu encrypt cheyyum. Gemini API key orikkalum backup-il varilla.",
     "ഈ ബാക്കപ്പ് ഫയലിന് ഒരു പാസ്‌വേഡ് സെറ്റ് ചെയ്യൂ. നിങ്ങളുടെ പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ അതുവെച്ച് എൻക്രിപ്റ്റ് ചെയ്യും. Gemini API കീ ഒരിക്കലും ബാക്കപ്പിൽ വരില്ല."))}</p>
     <p class="error small">${esc(say134(
-      "Warning: if you forget this password, the backup can never be restored. Zella cannot recover it.",
-      "Warning: password marannal backup orikkalum restore cheyyan pattilla. Zella-kku athu recover cheyyanum pattilla.",
-      "മുന്നറിയിപ്പ്: പാസ്‌വേഡ് മറന്നാൽ ബാക്കപ്പ് ഒരിക്കലും പുനഃസ്ഥാപിക്കാൻ കഴിയില്ല. സെല്ലയ്ക്ക് അത് വീണ്ടെടുക്കാനും കഴിയില്ല."))}</p>
+      "Warning: if you forget this password, the backup can never be restored. Neelu cannot recover it.",
+      "Warning: password marannal backup orikkalum restore cheyyan pattilla. Neelu-vinu athu recover cheyyanum pattilla.",
+      "മുന്നറിയിപ്പ്: പാസ്‌വേഡ് മറന്നാൽ ബാക്കപ്പ് ഒരിക്കലും പുനഃസ്ഥാപിക്കാൻ കഴിയില്ല. നീലുവിന് അത് വീണ്ടെടുക്കാനും കഴിയില്ല."))}</p>
     <label>${esc(say134("Backup password", "Backup password", "ബാക്കപ്പ് പാസ്‌വേഡ്"))}
       <input id="backupPw134" type="password" autocomplete="new-password"></label>
     <label>${esc(say134("Type it again", "Veendum type cheyyu", "വീണ്ടും ടൈപ്പ് ചെയ്യൂ"))}
@@ -5349,12 +5349,12 @@ function openBackupImport134(file) {
   file.text().then((txt) => {
     let d;
     try { d = JSON.parse(txt); } catch { toast(t("restoreBad")); return; }
-    if (!d || d.app !== "ZELLA") { toast(t("restoreBad")); return; }
+    if (!d || d.app !== "NEELU" && d.app !== "ZELLA") { toast(t("restoreBad")); return; }
     if (d.encrypted) {
       openModal(t("backupTitle"), `<p class="muted small">${esc(say134(
-        "This backup is password-protected. Enter its password to restore. Restoring replaces your current Zella data on this device.",
-        "Ee backup password vechu protect cheythathaanu. Restore cheyyan password adikku. Restore cheythaal ee device-ile ippozhathe Zella data maarum.",
-        "ഈ ബാക്കപ്പ് പാസ്‌വേഡ് സംരക്ഷിതമാണ്. പുനഃസ്ഥാപിക്കാൻ പാസ്‌വേഡ് നൽകൂ. പുനഃസ്ഥാപിച്ചാൽ ഈ ഉപകരണത്തിലെ നിലവിലെ Zella ഡാറ്റ മാറും."))}</p>
+        "This backup is password-protected. Enter its password to restore. Restoring replaces your current Neelu data on this device.",
+        "Ee backup password vechu protect cheythathaanu. Restore cheyyan password adikku. Restore cheythaal ee device-ile ippozhathe Neelu data maarum.",
+        "ഈ ബാക്കപ്പ് പാസ്‌വേഡ് സംരക്ഷിതമാണ്. പുനഃസ്ഥാപിക്കാൻ പാസ്‌വേഡ് നൽകൂ. പുനഃസ്ഥാപിച്ചാൽ ഈ ഉപകരണത്തിലെ നിലവിലെ Neelu ഡാറ്റ മാറും."))}</p>
         <label>${esc(say134("Backup password", "Backup password", "ബാക്കപ്പ് പാസ്‌വേഡ്"))}
           <input id="restorePw134" type="password" autocomplete="current-password"></label>
         <p class="error small" id="restorePwErr134"></p>
@@ -5386,9 +5386,9 @@ function openBackupImport134(file) {
     if (d.state) {
       /* old unencrypted backup: warn + explicit confirm before switching data */
       openModal(t("backupTitle"), `<p class="error small">${esc(say134(
-        "Warning: this is an old backup without a password — anyone with the file can read it. Restoring replaces your current Zella data on this device. Continue?",
-        "Warning: ithu password illatha pazhaya backup aanu — file ullavarkku aarkkum vaayikkam. Restore cheythaal ee device-ile ippozhathe Zella data maarum. Continue cheyyatte?",
-        "മുന്നറിയിപ്പ്: ഇത് പാസ്‌വേഡില്ലാത്ത പഴയ ബാക്കപ്പാണ് — ഫയൽ ഉള്ള ആർക്കും വായിക്കാം. പുനഃസ്ഥാപിച്ചാൽ ഈ ഉപകരണത്തിലെ നിലവിലെ Zella ഡാറ്റ മാറും. തുടരട്ടെ?"))}</p>
+        "Warning: this is an old backup without a password — anyone with the file can read it. Restoring replaces your current Neelu data on this device. Continue?",
+        "Warning: ithu password illatha pazhaya backup aanu — file ullavarkku aarkkum vaayikkam. Restore cheythaal ee device-ile ippozhathe Neelu data maarum. Continue cheyyatte?",
+        "മുന്നറിയിപ്പ്: ഇത് പാസ്‌വേഡില്ലാത്ത പഴയ ബാക്കപ്പാണ് — ഫയൽ ഉള്ള ആർക്കും വായിക്കാം. പുനഃസ്ഥാപിച്ചാൽ ഈ ഉപകരണത്തിലെ നിലവിലെ Neelu ഡാറ്റ മാറും. തുടരട്ടെ?"))}</p>
         <div class="row"><button class="btn primary" id="restoreOldYes134">${esc(say134(
           "Yes, restore", "Athe, restore cheyyu", "അതെ, പുനഃസ്ഥാപിക്കൂ"))}</button>
         <button class="btn soft" onclick="closeModal()">${esc(tx120("closeWord"))}</button></div>`);
@@ -5414,4 +5414,191 @@ function openBackupImport134(file) {
 renderOnlineModeState134();
 window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
   encryptBackup134, decryptBackup134, openOnlineMode134, applyFloatPos134,
+});
+
+/* ================= v1.3.5 module — Neelu rename fixes =================
+   1) Floating avatar stays fully inside the app column (never half-clipped
+      at the screen edge) and hides while drawer/modal is open.
+   2) Toast (incl. +XP) sits at the top, never over the typing box.
+   3) Language switch prompt only on clear switch intent; plain English
+      messages get a direct answer.
+   4) Backup import opens a visible modal first (file + password fields
+      on screen, testable) instead of jumping straight to a file picker.
+   Created by Aabith. */
+const say135 = (en, mg, ml) => lang() === "en" ? en : lang() === "ml" && ml ? ml : mg;
+
+/* ---------- 1) floating avatar: clamp inside app column ---------- */
+function floatBounds135() {
+  const app = $("#app");
+  const r = app ? app.getBoundingClientRect() : null;
+  const left = r ? Math.max(0, r.left) : 0;
+  const right = r ? Math.min(innerWidth, r.right) : innerWidth;
+  return { left, right };
+}
+function clampFloat135() {
+  const el = $("#floatAvatar"); if (!el || el.classList.contains("hidden")) return;
+  const w = el.offsetWidth || 46, h = el.offsetHeight || 46;
+  const b = floatBounds135();
+  let x = el.offsetLeft, y = el.offsetTop;
+  if (!el.style.left) x = b.right - w - 10;
+  x = Math.max(b.left + 8, Math.min(b.right - w - 8, x));
+  y = Math.max(64, Math.min(innerHeight - h - 96, y));
+  el.style.left = x + "px"; el.style.top = y + "px";
+  el.style.right = "auto"; el.style.bottom = "auto";
+  if (typeof positionFloatBubble134 === "function") positionFloatBubble134();
+}
+(function initFloat135() {
+  const el = $("#floatAvatar"); if (!el) return;
+  /* runs after the original drag handler: re-clamp inside the column */
+  el.addEventListener("pointermove", () => clampFloat135());
+  el.addEventListener("pointerup", () => { clampFloat135(); saveFloatPos134(); });
+  window.addEventListener("resize", () => clampFloat135());
+  /* re-clamp whenever the avatar is shown (login -> app, tab switch) */
+  if (typeof MutationObserver !== "undefined") {
+    new MutationObserver(() => clampFloat135())
+      .observe(el, { attributes: true, attributeFilter: ["class"] });
+    /* hide avatar while side drawer or a modal is open: no overlap */
+    const syncOverlay = () => {
+      const drawer = $("#drawer"), modal = $("#modal");
+      const open = (drawer && !drawer.classList.contains("hidden")) ||
+                   (modal && !modal.classList.contains("hidden"));
+      document.body.classList.toggle("overlay-open", !!open);
+    };
+    for (const id of ["#drawer", "#modal"]) {
+      const node = $(id); if (!node) continue;
+      new MutationObserver(syncOverlay)
+        .observe(node, { attributes: true, attributeFilter: ["class"] });
+    }
+    syncOverlay();
+  }
+  clampFloat135();
+})();
+
+/* ---------- 3) language gate: prompt only on clear switch intent ---------- */
+languageGate110 = function (raw) {
+  const r = String(raw || "").trim(), low = r.toLowerCase();
+  const name = userName();
+  /* explicit switch requests only */
+  const switchTo =
+    /\b(speak|talk|chat|reply|switch|change)\b[^.?!]{0,24}\benglish\b/.test(low) ||
+    /\benglish\b[^.?!]{0,24}\b(speak|talk|chat|reply|switch|mode|mathi|mathram|only)\b/.test(low) ||
+    /english-?il samsa+r/.test(low) ? "en"
+    : /\b(speak|talk|chat|reply|switch|change)\b[^.?!]{0,24}\bmanglish\b/.test(low) ||
+      /\bmanglish\b[^.?!]{0,24}\b(speak|talk|chat|reply|switch|mode|mathi|mathram|only)\b/.test(low) ||
+      /manglish-?il samsa+r/.test(low) ? "manglish"
+    : /\b(speak|talk|chat|reply|switch|change)\b[^.?!]{0,24}\bmalayalam\b/.test(low) ||
+      /\bmalayalam\b[^.?!]{0,24}\b(speak|talk|chat|reply|switch|mode|mathi|mathram|only)\b/.test(low) ||
+      /malayalam-?il samsa+r/.test(low) || /മലയാളത്തിൽ സംസാര/.test(r) ? "ml"
+    : null;
+  if (switchTo) {
+    if (switchTo === lang()) return null;
+    const ask = SWITCH_ASK_110[switchTo];
+    return { text: ask.q, langSwitch: switchTo };
+  }
+  if (/\b(speak|talk|switch|change)\b[^.?!]{0,24}\b(hindi|tamil)\b/.test(low) ||
+      /\b(hindi|tamil)\b[^.?!]{0,24}\b(speak|talk|switch|mode|mathi|only)\b/.test(low))
+    return { text: say135("That language is not in First Version yet. I speak English, Manglish and Malayalam.",
+      "Aa bhasha First Version-il ippo illa. Njan English, Manglish, Malayalam samsaarikkam.",
+      "ആ ഭാഷ ഫസ്റ്റ് വേർഷനിൽ ഇപ്പോൾ ഇല്ല. ഞാൻ ഇംഗ്ലീഷ്, മംഗ്ലീഷ്, മലയാളം സംസാരിക്കാം.") };
+  const det = detectLanguage110(raw);
+  if (det.lang === "unknown") return t("unknownLang");
+  /* plain English message: direct English answer, no switch prompt */
+  if (det.lang === "en" && lang() !== "en") {
+    if (/how are you|how r u/.test(low))
+      return "I am fine, " + name + ". How are you? Tell me a joke, a song, or shall we play a game?";
+    if (/thank/.test(low)) return "You are welcome, " + name + ".";
+    if (/what.*(the )?time|time now/.test(low)) return "The time is " + nowTime() + ", " + name + ".";
+    if (/your name|who are you/.test(low))
+      return "I am Neelu, your Malayali AI friend. Aabith created me.";
+    if (/who (made|created|built) you|your creator/.test(low))
+      return "Aabith created me, " + name + ".";
+    if (/^(hi|hello|hey)\b/.test(low)) return "Hi " + name + "! How can I help you?";
+    if (/good morning/.test(low)) return "Good morning, " + name + "!";
+    if (/good night/.test(low)) return "Good night, " + name + ". Sleep well.";
+    if (/help|what can you do/.test(low))
+      return "I can chat, tell jokes and stories, suggest movies, do calculations, set reminders and wake-up, and play care games with you, " + name + ".";
+    /* other English: let the normal brain answer directly, no prompt */
+    return null;
+  }
+  return null;
+};
+
+/* ---------- 4) backup import: visible modal first ---------- */
+function openBackupImport135() {
+  openModal(t("backupTitle"), `<p class="muted small">${esc(say135(
+    "Step 1: choose your Neelu backup file. Step 2: if it is password-protected, type its password. Step 3: tap Import Backup. Restoring replaces the current data on this device.",
+    "Step 1: ninte Neelu backup file select cheyyu. Step 2: password ulla backup aanenkil password adikku. Step 3: Import Backup amarthu. Restore cheythaal ee device-ile ippozhathe data maarum.",
+    "ഘട്ടം 1: നിങ്ങളുടെ നീലു ബാക്കപ്പ് ഫയൽ തിരഞ്ഞെടുക്കൂ. ഘട്ടം 2: പാസ്‌വേഡുള്ള ബാക്കപ്പാണെങ്കിൽ പാസ്‌വേഡ് നൽകൂ. ഘട്ടം 3: Import Backup അമർത്തൂ. പുനഃസ്ഥാപിച്ചാൽ ഈ ഉപകരണത്തിലെ നിലവിലെ ഡാറ്റ മാറും."))}</p>
+    <label>${esc(say135("Backup file", "Backup file", "ബാക്കപ്പ് ഫയൽ"))}
+      <input id="restoreFile135" type="file" accept=".json,application/json"></label>
+    <p class="muted small" id="restoreFileState135">${esc(say135(
+      "No file chosen yet.", "File onnum select cheythittilla.", "ഫയൽ ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല."))}</p>
+    <label>${esc(say135("Backup password (only if the file asks for one)",
+      "Backup password (file chodichaal mathram)", "ബാക്കപ്പ് പാസ്‌വേഡ് (ഫയൽ ചോദിച്ചാൽ മാത്രം)"))}
+      <input id="restorePw135" type="password" autocomplete="current-password"></label>
+    <p class="error small" id="restorePwErr135"></p>
+    <div class="row"><button class="btn primary" id="restoreDo135" disabled>${esc(t("backupImport"))}</button>
+    <button class="btn soft" onclick="closeModal()">${esc(tx120("closeWord"))}</button></div>`);
+  let parsed = null;
+  const fileIn = $("#restoreFile135"), state = $("#restoreFileState135"),
+        err = $("#restorePwErr135"), btn = $("#restoreDo135"), pwIn = $("#restorePw135");
+  fileIn.onchange = () => {
+    parsed = null; btn.disabled = true; err.textContent = "";
+    const file = fileIn.files && fileIn.files[0];
+    if (!file) { state.textContent = say135("No file chosen yet.",
+      "File onnum select cheythittilla.", "ഫയൽ ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല."); return; }
+    file.text().then((txt) => {
+      let d;
+      try { d = JSON.parse(txt); } catch { err.textContent = t("restoreBad"); return; }
+      if (!d || (d.app !== "NEELU" && d.app !== "ZELLA")) {
+        err.textContent = t("restoreBad"); return;
+      }
+      parsed = d;
+      if (d.encrypted) {
+        state.textContent = say135("Password-protected backup chosen. Type its password, then tap Import Backup.",
+          "Password ulla backup select aayi. Password adichu Import Backup amarthu.",
+          "പാസ്‌വേഡുള്ള ബാക്കപ്പ് തിരഞ്ഞെടുത്തു. പാസ്‌വേഡ് നൽകി Import Backup അമർത്തൂ.");
+        pwIn.focus();
+      } else if (d.state) {
+        state.textContent = say135("Warning: old backup without a password — anyone with the file can read it. Tap Import Backup only if you trust this file.",
+          "Warning: password illatha pazhaya backup aanu — file ullavarkku aarkkum vaayikkam. Ee file viswasam aanenkil mathram Import Backup amarthu.",
+          "മുന്നറിയിപ്പ്: പാസ്‌വേഡില്ലാത്ത പഴയ ബാക്കപ്പാണ് — ഫയൽ ഉള്ള ആർക്കും വായിക്കാം. ഈ ഫയൽ വിശ്വാസമാണെങ്കിൽ മാത്രം Import Backup അമർത്തൂ.");
+      } else { err.textContent = t("restoreBad"); parsed = null; return; }
+      btn.disabled = false;
+    }).catch(() => { err.textContent = t("restoreBad"); });
+  };
+  btn.onclick = async () => {
+    if (!parsed) return;
+    err.textContent = "";
+    if (parsed.encrypted) {
+      const pw = pwIn.value;
+      if (!pw) { err.textContent = say135("Enter the backup password.",
+        "Backup password adikku.", "ബാക്കപ്പ് പാസ്‌വേഡ് നൽകൂ."); return; }
+      btn.disabled = true;
+      try {
+        const plain = await decryptBackup134(parsed, pw);
+        const inner = JSON.parse(plain);
+        closeModal();
+        restoreState134(inner && inner.state);
+      } catch (e) {
+        btn.disabled = false;
+        err.textContent = e && e.message === "wrong-password" ? say135(
+          "Wrong password. This backup cannot be opened with it.",
+          "Password thettaanu. Ee password vechu backup thurakkan pattilla.",
+          "പാസ്‌വേഡ് തെറ്റാണ്. ഈ പാസ്‌വേഡ് കൊണ്ട് ബാക്കപ്പ് തുറക്കാൻ കഴിയില്ല.")
+          : t("restoreBad");
+      }
+      return;
+    }
+    closeModal();
+    try { restoreState134(parsed.state); } catch { toast(t("restoreBad")); }
+  };
+}
+(function initBackupImport135() {
+  const btn = $("#restoreBtn");
+  if (btn) btn.onclick = openBackupImport135;
+})();
+
+window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
+  languageGate110, openBackupImport135, clampFloat135,
 });

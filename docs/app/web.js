@@ -1,5 +1,5 @@
 "use strict";
-/* ZELLA web mode (v1.3.4) — Created by Aabith.
+/* NEELU web mode (v1.3.5) — Created by Aabith.
    Loaded before app.js in docs/app/ only (never in the Android APK).
    - window.ZELLA_WEB routes Android-only features to an honest popup
      with the Android download instead of dead/fake behaviour.
@@ -8,7 +8,7 @@
      ("zella_gemini_key"), so it carries over on the same domain, and
      is sent only to Google Gemini (app.js geminiDirect132).
    - Keyboard-inset tracking for the fixed chat composer
-     (shared v1.3.4 chat layout in app.js/style.css + web.css). */
+     (shared v1.3.5 chat layout in app.js/style.css + web.css). */
 window.ZELLA_WEB = true;
 /* Same APK URL as the main site (docs/script.js APK_URL). */
 window.ZELLA_APK_URL =
@@ -26,7 +26,7 @@ window.ZELLA_APK_URL =
       download: "Download Android App",
       close: "Close",
       feature: {
-        overlay: "Floating Zella over other apps works only in the Android app. In the browser she floats inside this page only.",
+        overlay: "Floating Neelu over other apps works only in the Android app. In the browser she floats inside this page only.",
         fingerprint: "Fingerprint / PIN unlock works only in the Android app. On web, login is with your name.",
         nativeWake: "Wake alarm while the app is closed works only in the Android app. On web, keep this tab open.",
         wake: "Wake-up is set. On web it rings only while this tab stays open — for a closed-app alarm, use the Android app.",
@@ -35,11 +35,11 @@ window.ZELLA_APK_URL =
       },
       appOpenWeb: "I cannot open the {name} app from the browser. That works in the Android app — download it for app controls.",
       appCloseWeb: "I cannot close the {name} app from the browser. That works in the Android app.",
-      settingsTitle: "Zella Android App",
+      settingsTitle: "Neelu Android App",
       settingsText: "More features — floating over other apps, fingerprint unlock, wake alarm and background care alerts — are in the Android version.",
       backSite: "Back to website",
       keyTitle: "Connect online chat?",
-      keyBody: "Zella works offline without any key. With your own free Gemini API key she can also reply online. The key stays only in this browser and is sent only to Google Gemini. Allow connecting?",
+      keyBody: "Neelu works offline without any key. With your own free Gemini API key she can also reply online. The key stays only in this browser and is sent only to Google Gemini. Allow connecting?",
       keyAllow: "Allow",
       keyDecline: "Not now — offline",
       keyOfflineNote: "Okay, offline mode only. You can add a key later in Settings.",
@@ -50,7 +50,7 @@ window.ZELLA_APK_URL =
       download: "Android App Download Cheyyu",
       close: "Close",
       feature: {
-        overlay: "Mattu apps-inte mukalil floating Zella Android app-il mathrame pattullu. Browser-il ee page-inte ullil mathram float cheyyum.",
+        overlay: "Mattu apps-inte mukalil floating Neelu Android app-il mathrame pattullu. Browser-il ee page-inte ullil mathram float cheyyum.",
         fingerprint: "Fingerprint / PIN unlock Android app-il mathrame pattullu. Web-il peru vechu login cheyyam.",
         nativeWake: "App closed aayalum wake alarm Android app-il mathrame pattullu. Web-il ee tab open aayirikkanam.",
         wake: "Wake-up set aayi. Web-il ee tab open aayirikkumbol mathrame ring cheyyullu — app closed aayalum alarm venamenkil Android app use cheyyu.",
@@ -59,11 +59,11 @@ window.ZELLA_APK_URL =
       },
       appOpenWeb: "Browser-il ninnu {name} app open cheyyan enikku pattilla. Athu Android app-il work aakum — app controls-inu athu download cheyyu.",
       appCloseWeb: "Browser-il ninnu {name} app close cheyyan enikku pattilla. Athu Android app-il work aakum.",
-      settingsTitle: "Zella Android App",
+      settingsTitle: "Neelu Android App",
       settingsText: "Kooduthal features — mattu apps-inte mukalil floating, fingerprint unlock, wake alarm, background care alerts — Android version-il undu.",
       backSite: "Website-ilekku thirichu",
       keyTitle: "Online chat connect cheyyatte?",
-      keyBody: "Key illathe Zella offline work cheyyum. Ninte swantham free Gemini API key undenkil online-um reply tharam. Key ee browser-il mathram, Google Gemini-kku mathram pokum. Connect cheyyan allow cheyyamo?",
+      keyBody: "Key illathe Neelu offline work cheyyum. Ninte swantham free Gemini API key undenkil online-um reply tharam. Key ee browser-il mathram, Google Gemini-kku mathram pokum. Connect cheyyan allow cheyyamo?",
       keyAllow: "Allow",
       keyDecline: "Ippo venda — offline",
       keyOfflineNote: "Sheri, offline mode mathram. Pinneedu Settings-il key add cheyyam.",
@@ -74,7 +74,7 @@ window.ZELLA_APK_URL =
       download: "Android ആപ്പ് ഡൗൺലോഡ് ചെയ്യൂ",
       close: "അടയ്ക്കൂ",
       feature: {
-        overlay: "മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ ഫ്ലോട്ടിംഗ് Zella Android ആപ്പിൽ മാത്രമേ കഴിയൂ. ബ്രൗസറിൽ ഈ പേജിനുള്ളിൽ മാത്രം ഫ്ലോട്ട് ചെയ്യും.",
+        overlay: "മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ ഫ്ലോട്ടിംഗ് Neelu Android ആപ്പിൽ മാത്രമേ കഴിയൂ. ബ്രൗസറിൽ ഈ പേജിനുള്ളിൽ മാത്രം ഫ്ലോട്ട് ചെയ്യും.",
         fingerprint: "വിരലടയാളം / PIN അൺലോക്ക് Android ആപ്പിൽ മാത്രമേ കഴിയൂ. വെബിൽ പേര് വെച്ച് ലോഗിൻ ചെയ്യാം.",
         nativeWake: "ആപ്പ് അടച്ചാലും വേക്ക് അലാറം Android ആപ്പിൽ മാത്രമേ കഴിയൂ. വെബിൽ ഈ ടാബ് തുറന്നിരിക്കണം.",
         wake: "ഉണർത്തൽ സെറ്റ് ചെയ്തു. വെബിൽ ഈ ടാബ് തുറന്നിരിക്കുമ്പോൾ മാത്രമേ മുഴങ്ങൂ — ആപ്പ് അടച്ചാലും അലാറത്തിന് Android ആപ്പ് ഉപയോഗിക്കൂ.",
@@ -83,11 +83,11 @@ window.ZELLA_APK_URL =
       },
       appOpenWeb: "ബ്രൗസറിൽ നിന്ന് {name} ആപ്പ് തുറക്കാൻ എനിക്ക് കഴിയില്ല. അത് Android ആപ്പിൽ പ്രവർത്തിക്കും — ആപ്പ് നിയന്ത്രണങ്ങൾക്ക് അത് ഡൗൺലോഡ് ചെയ്യൂ.",
       appCloseWeb: "ബ്രൗസറിൽ നിന്ന് {name} ആപ്പ് അടയ്ക്കാൻ എനിക്ക് കഴിയില്ല. അത് Android ആപ്പിൽ പ്രവർത്തിക്കും.",
-      settingsTitle: "Zella Android ആപ്പ്",
+      settingsTitle: "Neelu Android ആപ്പ്",
       settingsText: "കൂടുതൽ ഫീച്ചറുകൾ — മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ ഫ്ലോട്ടിംഗ്, വിരലടയാള അൺലോക്ക്, വേക്ക് അലാറം, പശ്ചാത്തല പരിചരണ അലേർട്ടുകൾ — Android പതിപ്പിലുണ്ട്.",
       backSite: "വെബ്സൈറ്റിലേക്ക് മടങ്ങൂ",
       keyTitle: "ഓൺലൈൻ ചാറ്റ് കണക്ട് ചെയ്യട്ടെ?",
-      keyBody: "കീ ഇല്ലാതെ Zella ഓഫ്‌ലൈൻ പ്രവർത്തിക്കും. നിങ്ങളുടെ സ്വന്തം സൗജന്യ Gemini API കീ ഉണ്ടെങ്കിൽ ഓൺലൈനിലും മറുപടി തരാം. കീ ഈ ബ്രൗസറിൽ മാത്രം, Google Gemini-ക്ക് മാത്രം പോകും. കണക്ട് ചെയ്യാൻ അനുവദിക്കാമോ?",
+      keyBody: "കീ ഇല്ലാതെ Neelu ഓഫ്‌ലൈൻ പ്രവർത്തിക്കും. നിങ്ങളുടെ സ്വന്തം സൗജന്യ Gemini API കീ ഉണ്ടെങ്കിൽ ഓൺലൈനിലും മറുപടി തരാം. കീ ഈ ബ്രൗസറിൽ മാത്രം, Google Gemini-ക്ക് മാത്രം പോകും. കണക്ട് ചെയ്യാൻ അനുവദിക്കാമോ?",
       keyAllow: "അനുവദിക്കൂ",
       keyDecline: "ഇപ്പോൾ വേണ്ട — ഓഫ്‌ലൈൻ",
       keyOfflineNote: "ശരി, ഓഫ്‌ലൈൻ മോഡ് മാത്രം. പിന്നീട് ക്രമീകരണങ്ങളിൽ കീ ചേർക്കാം.",
@@ -370,7 +370,7 @@ window.ZELLA_APK_URL =
   /* ---------- chat keyboard safety ----------
      Fixed composer, independent #messages scroll and the down-arrow
      (#scrollBottomBtn, shown only when scrolled up) are the shared
-     v1.3.4 implementation in app.js/style.css. Web adds the
+     v1.3.5 implementation in app.js/style.css. Web adds the
      visual-viewport keyboard inset for browsers where 100dvh does
      not shrink with the on-screen keyboard (web.css uses --web-kb). */
   function initKeyboardInset() {

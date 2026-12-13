@@ -1,8 +1,8 @@
 "use strict";
-/* ZELLA web app service worker (v1.3.4) — Created by Aabith.
+/* NEELU web app service worker (v1.3.5) — Created by Aabith.
    Caches the app shell so Add to Home Screen / PWA opens offline.
    API calls (Gemini etc.) are never cached. */
-const CACHE = "zella-app-v1.3.4";
+const CACHE = "neelu-app-v1.3.5";
 const SHELL = ["./", "index.html", "style.css", "web.css", "app.js", "web.js",
   "avatar.js", "manifest.webmanifest", "icon.svg"];
 self.addEventListener("install", (e) => {
