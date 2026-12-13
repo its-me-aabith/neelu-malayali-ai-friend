@@ -352,3 +352,33 @@ html[data-theme="bright"] #floatBubble{background:#fff}
   #commandsBtn{order:5}}
 /* commands button never hidden */
 #commandsBtn{display:inline-flex;flex:none}
+
+/* ================= v1.3.3 chat: fixed composer + scroll-to-bottom =================
+   Chat is a full-height (100dvh) flex column: head + chips fixed at top,
+   #messages is the only scrolling area, attach/quote bars and the composer
+   are flex:none rows pinned at the bottom above the bottom nav. The
+   composer therefore cannot move when messages scroll; when the keyboard
+   opens, adjustResize/dvh shrink the column so it stays visible above the
+   keyboard. Other screens keep normal page scroll (body.chat-open only). */
+body.chat-open{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
+body.chat-open #topbar,body.chat-open #xpStrip{flex:none}
+body.chat-open #app{flex:1 1 auto;min-height:0;width:100%;padding:.5rem 1rem 0}
+#screen-chat{position:relative;height:100%;min-height:0;animation:none;
+  padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+#screen-chat .chat-head{flex:none;margin:.35rem 0 .15rem}
+#screen-chat .chips{flex:none}
+#screen-chat #messages{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;
+  overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+  padding:.6rem .15rem 1.25rem}
+#screen-chat #attachBar,#screen-chat #quoteBar{flex:none;position:static}
+#screen-chat .composer{flex:none;position:relative;bottom:auto;margin:.35rem 0 0}
+/* down-arrow: shown by app.js only while scrolled up from the latest message */
+#scrollBottomBtn{position:absolute;right:.35rem;z-index:7;width:44px;height:44px;
+  bottom:calc(166px + env(safe-area-inset-bottom));
+  display:grid;place-items:center;border-radius:50%;cursor:pointer;
+  background:var(--card-solid);color:var(--primary);
+  border:1px solid var(--border);box-shadow:var(--shadow);
+  backdrop-filter:blur(10px);animation:rise .25s ease both}
+#scrollBottomBtn:hover{border-color:var(--primary)}
+#scrollBottomBtn .ic{margin:0}
+#scrollBottomBtn .ic svg{width:24px;height:24px}

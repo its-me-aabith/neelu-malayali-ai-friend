@@ -36,7 +36,7 @@ function applyGraphics(level) {
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const KEY = "zella2_state";
-const APP_VERSION = "1.3.2";
+const APP_VERSION = "1.3.3";
 const avatarSrc = () => window.ZELLA_AVATAR || (window.ZELLA_ANDROID ? "static/zella-avatar.jpg" : "/static/zella-avatar.jpg");
 const LEVELS = [
   { lv: 1, name: "New", xp: 0 }, { lv: 2, name: "Friend", xp: 150 },
@@ -95,6 +95,7 @@ const ICON_PATHS = {
  volume:'<path d="M4 10v4h4l5 4V6l-5 4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>',
  reply:'<path d="m9 17-5-5 5-5"/><path d="M4 12h9a7 7 0 0 1 7 7v1"/>',
  alert:'<path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17.5h.01"/>',
+ chevronDown:'<path d="m6 9 6 6 6-6"/>',
 };
 const icon = (name) => `<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24">${ICON_PATHS[name] || ICON_PATHS.star}</svg></span>`;
 function hydrateIcons(root = document) {
@@ -211,6 +212,7 @@ reaction:["Reaction","Reaction","പ്രതികരണം","प्रति�
 camera:["Camera","Camera","ക്യാമറ","कैमरा","கேமரா"], gallery:["Gallery","Gallery","ഗാലറി","गैलरी","கேலரி"],
 file:["File","File","ഫയൽ","फ़ाइल","கோப்பு"],
 msgPh:["Message Zella...","Message Zella...","സെല്ലയ്ക്ക് സന്ദേശം...","ज़ेला को संदेश...","ஜெல்லாவுக்கு செய்தி..."],
+scrollToLatest:["Scroll to latest message","Latest message-ilekku poku","ഏറ്റവും പുതിയ സന്ദേശത്തിലേക്ക് പോകൂ","नवीनतम संदेश पर जाएँ","சமீபத்திய செய்திக்குச் செல்"],
 zellaVoice:["Zella Voice","Zella Voice","സെല്ലയുടെ ശബ്ദം","ज़ेला की आवाज़","ஜெல்லாவின் குரல்"],
 voiceTextPh:["What you say will appear here. Edit and send.","Nee paranjathu ivide varum. Edit cheythu send cheyyam.","നിങ്ങൾ പറയുന്നത് ഇവിടെ വരും. എഡിറ്റ് ചെയ്ത് അയക്കാം.","आप जो कहेंगे वह यहाँ आएगा। बदलकर भेज सकते हैं।","நீங்கள் சொல்வது இங்கே வரும். திருத்தி அனுப்பலாம்."],
 listen:["Listen","Kelu","കേൾക്കൂ","सुनो","கேள்"], send:["Send","Send","അയക്കൂ","भेजें","அனுப்பு"],
@@ -293,7 +295,7 @@ clearChat:["Clear Chat","Clear Chat","ചാറ്റ് മായ്ക്ക�
 clearAllData:["Clear All Data","Clear All Data","എല്ലാ ഡാറ്റയും മായ്ക്കൂ","सारा डेटा साफ़ करें","எல்லா தரவையும் அழி"],
 dataNote:["Profile, chat and memory stay only on this device.","Profile, chat, memory ellaam ee device-il mathram.","പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ എല്ലാം ഈ ഉപകരണത്തിൽ മാത്രം.","प्रोफ़ाइल, चैट और यादें केवल इस डिवाइस पर रहती हैं।","சுயவிவரம், சாட், நினைவு எல்லாம் இந்த சாதனத்தில் மட்டுமே."],
 aboutTitle:["Info / Credits / About","Info / Credits / About","വിവരങ്ങൾ / ക്രെഡിറ്റ്സ് / കുറിച്ച്","जानकारी / क्रेडिट / बारे में","தகவல் / கிரெடிட்ஸ் / பற்றி"],
-aboutText:["ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.2 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.2 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.2 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","ZELLA — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.2 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","ZELLA — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.2 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
+aboutText:["ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.3 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — Malayali AI Friend · Created by Aabith · Version 1.3.3 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","ZELLA — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.3 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","ZELLA — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.3 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","ZELLA — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.3 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
 followCreator:["Follow Creator","Follow Creator","സ്രഷ്ടാവിനെ ഫോളോ ചെയ്യൂ","निर्माता को फॉलो करें","உருவாக்கியவரைப் பின்தொடர்"],
 viewLicense:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
 creatorLine:["Creator @its.me_aabith_","Creator @its.me_aabith_","സ്രഷ്ടാവ് @its.me_aabith_","निर्माता @its.me_aabith_","உருவாக்கியவர் @its.me_aabith_"],
@@ -513,6 +515,66 @@ function t(key, vars) {
   if (vars) for (const [k, v] of Object.entries(vars)) s = s.split("{" + k + "}").join(v);
   return fillName(s);
 }
+
+/* ---------- v1.3.3 chat scroll: messages scroll alone, composer fixed ----------
+   The composer is a flex:none row in the 100dvh chat column (style.css
+   body.chat-open), so it never moves when messages scroll. It rides above
+   the keyboard because Android adjustResize / dvh shrink the column.
+   chatStickToBottom133 = user is at (or sent from) the latest message:
+   new content keeps them pinned there. Scrolled up: position is kept and
+   the down-arrow button appears until they return to the bottom. */
+let chatStickToBottom133 = true;
+function chatAtBottom133() {
+  const m = $("#messages");
+  if (!m || !m.clientHeight) return true;
+  return m.scrollHeight - m.scrollTop - m.clientHeight <= 80;
+}
+function updateScrollBottomBtn133() {
+  const b = $("#scrollBottomBtn"), m = $("#messages"), scr = $("#screen-chat");
+  if (!b || !m || !scr) return;
+  const chatVisible = !scr.classList.contains("hidden");
+  b.classList.toggle("hidden", !chatVisible || chatAtBottom133());
+  try { b.setAttribute("aria-label", t("scrollToLatest")); } catch {}
+}
+function scrollChatToBottom133(smooth) {
+  const m = $("#messages");
+  if (!m) return;
+  chatStickToBottom133 = true;
+  const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const go = () => {
+    if (smooth && !reduced && m.scrollTo) m.scrollTo({ top: m.scrollHeight, behavior: "smooth" });
+    else m.scrollTop = m.scrollHeight;
+    updateScrollBottomBtn133();
+  };
+  go();
+  if (smooth) setTimeout(updateScrollBottomBtn133, 500);
+  else requestAnimationFrame(go); /* again after layout/images settle */
+}
+function afterChatAppend133() {
+  if (chatStickToBottom133) scrollChatToBottom133(false);
+  else updateScrollBottomBtn133();
+}
+(function bindChatScroll133() {
+  const m = $("#messages"), b = $("#scrollBottomBtn");
+  if (!m || !b || b.dataset.bound133) return;
+  b.dataset.bound133 = "1";
+  m.addEventListener("scroll", () => {
+    chatStickToBottom133 = chatAtBottom133();
+    updateScrollBottomBtn133();
+  }, { passive: true });
+  m.addEventListener("load", afterChatAppend133, true); /* late images */
+  b.onclick = () => scrollChatToBottom133(true);
+  const onResize = () => { /* keyboard open/close, rotation */
+    const scr = $("#screen-chat");
+    if (chatStickToBottom133 && scr && !scr.classList.contains("hidden")) scrollChatToBottom133(false);
+    else updateScrollBottomBtn133();
+  };
+  window.addEventListener("resize", onResize);
+  if (window.visualViewport) window.visualViewport.addEventListener("resize", onResize);
+  const inp = $("#msgInput");
+  if (inp) inp.addEventListener("focus", () => setTimeout(onResize, 300));
+  updateScrollBottomBtn133();
+})();
 /* localized offline brain replies (main intents) */
 const BRAIN = {
 en: { hi:"Hi {name}! How are you? Tell me something.", how:"I am fine. How are you?",
@@ -1015,6 +1077,7 @@ function confirmModal(title, text, yesLabel, onYes) {
 let currentScreen = "login";
 function showBase110(name) {
   currentScreen = name;
+  document.body.classList.toggle("chat-open", name === "chat");
   ["login", "home", "offline", "chat", "voice", "image", "profile"].forEach((s) =>
     $("#screen-" + s).classList.toggle("hidden", s !== name));
   const inApp = name !== "login";
@@ -1401,7 +1464,7 @@ function renderMessagesBase110() {
   $("#messages").innerHTML = c.msgs.map((m) =>
     `<div class="msg ${m.role}">${m.img ? `<img src="${m.img}">` : esc(m.text)}<span class="time">${esc(m.time || "")}${m.role === "user" ? icon("check") : ""}</span></div>`).join("")
     || `<p class="muted" style="text-align:center">${t("sayHiStart")}</p>`;
-  window.scrollTo(0, document.body.scrollHeight);
+  scrollChatToBottom133(false);
 }
 function pushMsgBase110(role, text, img) {
   const c = activeChat();
@@ -1659,7 +1722,7 @@ async function wikiText(topic) {
   } catch { return t("wikiNet"); }
 }
 
-/* ---------- Gemini status + user's own API key (v1.3.2) ----------
+/* ---------- Gemini status + user's own API key (v1.3.3) ----------
    Key lives ONLY in this device/browser localStorage under its own
    entry (not in state S, so backup export never contains it) and is
    sent only to Google Gemini. Never log or display the full key. */
@@ -1735,7 +1798,7 @@ async function sendMessageBase110(text, speakReply = true, displayText = null) {
   save(); renderMissions();
   const typing = document.createElement("div");
   typing.className = "typing"; typing.textContent = "...";
-  $("#messages").appendChild(typing); window.scrollTo(0, document.body.scrollHeight);
+  $("#messages").appendChild(typing); afterChatAppend133();
   const started = Date.now();
   let reply = await handleCommand(text);
   if (reply === null && geminiKey()) {
@@ -2196,6 +2259,7 @@ function applyLanguageBase110() {
   document.documentElement.lang = meta.html;
   $$("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   $$("[data-i18n-ph]").forEach((el) => { el.placeholder = t(el.dataset.i18nPh); });
+  $$("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
   $$(".tagline-text").forEach((el) => { el.textContent = meta.tagline; });
   $$(".chip").forEach((c) => { if (c.dataset.chip) c.textContent = t(c.dataset.chip); });
   const sel = $("#langSelect"); if (sel) sel.value = L;
@@ -2443,7 +2507,7 @@ function renderLangChips110(target) {
   };
   noBtn.onclick = () => { div.remove(); langSwitchDeclined110 = target; };
   $("#messages").appendChild(div);
-  window.scrollTo(0, document.body.scrollHeight);
+  afterChatAppend133();
 }
 
 /* ---------- richer offline brain ---------- */
@@ -3788,6 +3852,9 @@ function setQuote120(text) {
 }
 function renderMessages() {
   const c = activeChat();
+  const box133 = $("#messages");
+  const prevTop133 = box133 ? box133.scrollTop : 0;
+  const stick133 = chatStickToBottom133 || chatAtBottom133();
   $("#messages").innerHTML = c.msgs.map((m, i) => `
     <div class="msg ${m.role}" data-mi="${i}">
       ${m.quote ? `<span class="msg-quote">${esc(m.quote)}</span>` : ""}
@@ -3800,7 +3867,8 @@ function renderMessages() {
       <span class="time">${esc(m.time || "")}${m.role === "user" ? icon("check") : ""}</span>
     </div>`).join("") || `<p class="muted" style="text-align:center">${t("sayHiStart")}</p>`;
   bindMsgActions120();
-  window.scrollTo(0, document.body.scrollHeight);
+  if (stick133) scrollChatToBottom133(false);
+  else if (box133) { void box133.scrollHeight; box133.scrollTop = prevTop133; updateScrollBottomBtn133(); }
 }
 function bindMsgActions120() {
   $$(".msg-copy").forEach((b) => b.onclick = async (e) => {
@@ -3890,6 +3958,7 @@ function pushMsg(role, text, img, meta) {
     }
   }
   if (role === "zella" && window.__lastUserText120) msg.src = window.__lastUserText120;
+  if (role === "user") chatStickToBottom133 = true;
   c.msgs.push(msg);
   if (role === "user" && c.title === "New Chat") c.title = text.slice(0, 34) || "Photo";
   save(); renderMessages();
@@ -4686,6 +4755,7 @@ function levelUpPopup() {
 }
 function show(name) {
   showBase110(name);
+  if (name === "chat") scrollChatToBottom133(false);
   if (!window.__v120ready) return;
   if (name === "profile") { settingsCat120 = null; buildLiveSettings120(); renderSettingsCats120(); }
   if (name === "offline") { renderGameChances(); updateLiveInfo120(); }

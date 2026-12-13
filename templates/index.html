@@ -2,7 +2,7 @@
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>ZELLA — Malayali AI Friend</title>
 <link rel="stylesheet" href="/static/style.css">
 </head>
@@ -198,6 +198,7 @@
     <button class="chip" data-chip="chipStory">Katha parayu</button><button class="chip" data-chip="chipMovie">Movie suggest cheyyu</button>
   </div>
   <div id="messages"></div>
+  <button type="button" id="scrollBottomBtn" class="hidden" aria-label="Scroll to latest message" data-i18n-aria="scrollToLatest"><span class="ic" data-icon="chevronDown"></span></button>
   <div id="attachBar" class="hidden">
     <button class="btn soft" id="attachCamera"><span class="ic" data-icon="camera"></span> <span data-i18n="camera">Camera</span></button>
     <button class="btn soft" id="attachGallery"><span class="ic" data-icon="image"></span> <span data-i18n="gallery">Gallery</span></button>
@@ -411,7 +412,7 @@
   </div>
   <div class="card set-card" data-setcat="feedback">
     <b data-i18n="updateTitle">App Update</b>
-    <p class="muted small"><span data-i18n="versionLabel">Version</span> <b id="versionText">1.3.2</b></p>
+    <p class="muted small"><span data-i18n="versionLabel">Version</span> <b id="versionText">1.3.3</b></p>
     <button class="btn soft" id="updateCheckBtn" data-i18n="checkUpdate">Check for Update</button>
     <p class="muted small" id="updateOut"></p>
   </div>

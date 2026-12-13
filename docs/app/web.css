@@ -1,0 +1,39 @@
+/* ZELLA web mode (v1.3.3) — Created by Aabith.
+   Loaded after style.css in docs/app/ only. Same dark pink-purple
+   glass theme; this file only adds web adjustments + web-only UI.
+   Chat layout (fixed composer, #messages scrolls alone, down-arrow
+   only when scrolled up) is the shared v1.3.3 implementation in
+   style.css/app.js (body.chat-open). */
+
+/* typing box pinned at the bottom of the chat column, above the
+   bottom nav; keyboard-safe via dvh + the --web-kb inset (web.js) */
+body.chat-open #screen-chat .composer{position:sticky;
+  bottom:calc(96px + env(safe-area-inset-bottom))}
+body.chat-open.web-kb-open #screen-chat{padding-bottom:calc(10px + var(--web-kb,0px))}
+body.chat-open.web-kb-open #screen-chat .composer{bottom:calc(10px + var(--web-kb,0px))}
+body.chat-open.web-kb-open #scrollBottomBtn{bottom:calc(82px + var(--web-kb,0px))}
+body.web-kb-open #bottomNav{display:none}
+
+/* ---------- Android-only feature popup (auto-vanishes, web.js) ---------- */
+#webLimitPopup{position:fixed;left:50%;transform:translateX(-50%);z-index:94;
+  width:min(520px,calc(100vw - 24px));box-sizing:border-box;
+  bottom:calc(104px + env(safe-area-inset-bottom));
+  background:var(--glass);backdrop-filter:blur(20px);
+  border:1.5px solid var(--primary);border-radius:24px;
+  padding:1rem 1.1rem;box-shadow:var(--glow);animation:rise .35s ease both}
+body.chat-open #webLimitPopup{bottom:calc(176px + env(safe-area-inset-bottom) + var(--web-kb,0px))}
+#webLimitPopup.hidden{display:none!important}
+.web-limit-title{margin:.1rem 0 .35rem;font-weight:800}
+.web-limit-text{margin:0 0 .8rem}
+#webLimitPopup .btn{text-align:center;text-decoration:none;display:inline-block}
+
+/* ---------- first-use Gemini key permission modal ---------- */
+#webKeyModal{position:fixed;inset:0;z-index:96;background:rgba(8,4,16,.58);
+  backdrop-filter:blur(5px);display:grid;place-items:center;padding:1rem}
+#webKeyModal.hidden{display:none!important}
+.web-key-card{width:min(520px,100%);max-height:88dvh;overflow:auto;
+  background:var(--glass);backdrop-filter:blur(20px)}
+.web-key-title{margin:.2rem 0 .6rem}
+
+/* ---------- settings Android download card ---------- */
+#webDownloadCard .btn{text-align:center;text-decoration:none;display:inline-block}

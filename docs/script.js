@@ -4,7 +4,7 @@
    localStorage "zella-site-lang". First Version only: 28 live V1
    features in 7 category tabs + 1 Coming Soon tab. */
 /* === UPDATE AFTER APK BUILD: version + size strings live HERE === */
-const APK_VERSION = "v1.3.2";
+const APK_VERSION = "v1.3.3";
 const APK_SIZE = "1.8 MB";
 /* Existing download mechanism kept: direct GitHub Release asset. */
 const APK_URL = "https://github.com/its-me-aabith/zella-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
@@ -12,6 +12,8 @@ const I18N = {
  "en": {
   "nav_features": "Features",
   "nav_demo": "Demo",
+  "use_zella": "Use Zella",
+  "use_zella_note": "Full Zella in your browser — chat, care, levels, Brain memory and voice. No install needed; more features are in the Android app.",
   "nav_creator": "Creator",
   "nav_suggestions": "Suggestions",
   "nav_install": "Install",
@@ -50,7 +52,7 @@ const I18N = {
   "creator_p": "Visual creator and video editor behind cinema edits, typography and posters. He built Zella so a Malayali could have an AI friend who speaks his language, remembers him, and grows with him — offline as a care game, online as a smart assistant.",
   "github_repo": "GitHub Repo",
   "whats_new_title": "What's new in {version}",
-  "whats_new_text": "First Version Core Friend, cleaned up: category tabs on this website, care and 4 levels, Brain of Zella memory, chat with copy/retry/swipe/reactions, live-feeling check-ins, and Graphics Low/Medium/High for low-RAM phones.",
+  "whats_new_text": "Use Zella in your browser now: the full web app (chat, care, levels, Brain memory, voice) opens from the Use Zella button, with your own Gemini key carried over from this site. First Version Core Friend: category tabs, care and 4 levels, chat with copy/retry/swipe/reactions, live-feeling check-ins, and Graphics Low/Medium/High for low-RAM phones.",
   "tutorial_title": "Install Zella from GitHub (Web Version)",
   "voice_cmd_title": "Commands to try — voice or text",
   "voice_cmd_note": "Say it or type it — app controls work both ways. Tap the mic, speak in Manglish or Malayalam, check the text, then send.",
@@ -469,6 +471,8 @@ const I18N = {
  "mg": {
   "nav_features": "Features",
   "nav_demo": "Demo",
+  "use_zella": "Zella Use Cheyyu",
+  "use_zella_note": "Browser-il thanne full Zella — chat, care, levels, Brain memory, voice. Install venda; kooduthal features Android app-il undu.",
   "nav_creator": "Creator",
   "nav_suggestions": "Suggestions",
   "nav_install": "Install",
@@ -507,7 +511,7 @@ const I18N = {
   "creator_p": "Cinema edits, typography, posters ennivayude pinnile visual creator-um video editor-um aanu Aabith. Oru Malayalikku avante bhaashayil samsaarikkunna, avane orkkunna, avanodu koode valarunna oru AI friend venam ennu karuthi aanu avan Zella-ye undaakkiyathu — offline-il care game aayi, online-il smart assistant aayi.",
   "github_repo": "GitHub Repo",
   "whats_new_title": "{version}-il puthiyathu enthellam",
-  "whats_new_text": "First Version Core Friend, clean aakki: ee website-il category tabs, care-um 4 levels-um, Brain of Zella memory, copy/retry/swipe/reactions ulla chat, live-feeling check-ins, low-RAM phone-inu Graphics Low/Medium/High.",
+  "whats_new_text": "Ippo browser-il thanne Zella use cheyyam: Use Zella button-il ninnu full web app (chat, care, levels, Brain memory, voice) thurakkum, ee site-il save cheytha Gemini key avideyum work aakum. First Version Core Friend: category tabs, care-um 4 levels-um, copy/retry/swipe/reactions ulla chat, live-feeling check-ins, low-RAM phone-inu Graphics Low/Medium/High.",
   "tutorial_title": "GitHub-il Ninnu Zella Install Cheyyu (Web Version)",
   "voice_cmd_title": "Try cheyyenda commands — voice allenkil text",
   "voice_cmd_note": "Parayaam allenkil type cheyyaam — app controls randu vazhiyum work cheyyum. Mic tap cheyyu, Manglish-ilo Malayalam-ilo samsaarikkuka, text check cheythu send cheyyu.",
@@ -926,6 +930,8 @@ const I18N = {
  "ml": {
   "nav_features": "ഫീച്ചറുകൾ",
   "nav_demo": "ഡെമോ",
+  "use_zella": "Zella ഉപയോഗിക്കൂ",
+  "use_zella_note": "ബ്രൗസറിൽ തന്നെ മുഴുവൻ Zella — ചാറ്റ്, പരിചരണം, ലെവലുകൾ, Brain ഓർമ്മ, ശബ്ദം. ഇൻസ്റ്റാൾ വേണ്ട; കൂടുതൽ ഫീച്ചറുകൾ Android ആപ്പിലുണ്ട്.",
   "nav_creator": "ക്രിയേറ്റർ",
   "nav_suggestions": "നിർദ്ദേശങ്ങൾ",
   "nav_install": "ഇൻസ്റ്റാൾ",
@@ -964,7 +970,7 @@ const I18N = {
   "creator_p": "സിനിമ എഡിറ്റുകൾ, ടൈപ്പോഗ്രഫി, പോസ്റ്ററുകൾ എന്നിവയുടെ പിന്നിലെ വിഷ്വൽ ക്രിയേറ്ററും വീഡിയോ എഡിറ്ററുമാണ് Aabith. ഒരു മലയാളിക്ക് അവന്റെ ഭാഷയിൽ സംസാരിക്കുന്ന, അവനെ ഓർക്കുന്ന, അവനോട് കൂടെ വളരുന്ന ഒരു AI ഫ്രണ്ട് വേണമെന്ന് കരുതിയാണ് അവൻ Zella-യെ ഉണ്ടാക്കിയത് — ഓഫ്‌ലൈനിൽ കെയർ ഗെയിമായി, ഓൺലൈനിൽ സ്മാർട്ട് അസിസ്റ്റന്റായി.",
   "github_repo": "GitHub റെപ്പോ",
   "whats_new_title": "{version}-ൽ പുതിയത് എന്തെല്ലാം",
-  "whats_new_text": "ഫസ്റ്റ് വേർഷൻ കോർ ഫ്രണ്ട്, വൃത്തിയാക്കി: ഈ വെബ്സൈറ്റിൽ വിഭാഗ ടാബുകൾ, പരിചരണവും 4 ലെവലുകളും, Brain of Zella ഓർമ്മ, copy/retry/swipe/reactions ഉള്ള ചാറ്റ്, ലൈവ്-ഫീലിംഗ് ചെക്ക്-ഇന്നുകൾ, ലോ-RAM ഫോണിന് Graphics Low/Medium/High.",
+  "whats_new_text": "ഇപ്പോൾ ബ്രൗസറിൽ തന്നെ Zella ഉപയോഗിക്കാം: Use Zella ബട്ടണിൽ നിന്ന് മുഴുവൻ വെബ് ആപ്പ് (ചാറ്റ്, പരിചരണം, ലെവലുകൾ, Brain ഓർമ്മ, ശബ്ദം) തുറക്കും, ഈ സൈറ്റിൽ സേവ് ചെയ്ത Gemini കീ അവിടെയും പ്രവർത്തിക്കും. ഫസ്റ്റ് വേർഷൻ കോർ ഫ്രണ്ട്: വിഭാഗ ടാബുകൾ, പരിചരണവും 4 ലെവലുകളും, copy/retry/swipe/reactions ഉള്ള ചാറ്റ്, ലൈവ്-ഫീലിംഗ് ചെക്ക്-ഇന്നുകൾ, ലോ-RAM ഫോണിന് Graphics Low/Medium/High.",
   "tutorial_title": "GitHub-ൽ നിന്ന് Zella ഇൻസ്റ്റാൾ ചെയ്യൂ (വെബ് പതിപ്പ്)",
   "voice_cmd_title": "ശ്രമിക്കേണ്ട കമാൻഡുകൾ — വോയ്സ് അല്ലെങ്കിൽ ടെക്സ്റ്റ്",
   "voice_cmd_note": "പറയാം അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യാം — ആപ്പ് കൺട്രോളുകൾ രണ്ട് വഴിയും പ്രവർത്തിക്കും. മൈക്ക് ടാപ്പ് ചെയ്യൂ, മംഗ്ലീഷിലോ മലയാളത്തിലോ സംസാരിക്കൂ, ടെക്സ്റ്റ് ചെക്ക് ചെയ്ത് അയക്കൂ.",
@@ -1519,7 +1525,7 @@ function resetDemo() {
   });
 }
 
-/* ---------- user's own Gemini API key (website demo, v1.3.2) ----------
+/* ---------- user's own Gemini API key (website demo, v1.3.3) ----------
    Key only in this browser's localStorage, sent only to Google. */
 const SITE_KEY_LS = "zella_gemini_key";
 const siteKey = () => { try { return (localStorage.getItem(SITE_KEY_LS) || "").trim(); } catch { return ""; } };
