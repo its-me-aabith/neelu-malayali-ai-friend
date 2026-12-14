@@ -38,7 +38,7 @@ function applyGraphics(level) {
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const KEY = "zella2_state";
-const APP_VERSION = "1.4.0";
+const APP_VERSION = "1.4.1";
 const avatarSrc = () => window.ZELLA_AVATAR || "zella-avatar.jpg";
 const LEVELS = [
   { lv: 1, name: "New", xp: 0 }, { lv: 2, name: "Friend", xp: 150 },
@@ -117,6 +117,7 @@ window.ZELLA_TEST = { wishForHour };
 const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 const nowTime = () => new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 
+const cloneDefault140 = (o) => (typeof structuredClone === "function" ? structuredClone(o) : JSON.parse(JSON.stringify(o)));
 const DEFAULT = {
   profile: { name: "", phone: "", place: "", age: "", hobby: "" },
   xp: 0, skin: "classic", theme: "dark", chatColour: "#E75480",
@@ -134,8 +135,8 @@ const DEFAULT = {
   home: { light: false, fan: false }, loggedIn: false, tutorialDone: false, lastSeenDate: "", errorLog: [], feedbackRating: 0,
 };
 let S;
-try { S = Object.assign(structuredClone(DEFAULT), JSON.parse(localStorage.getItem(KEY) || "{}")); }
-catch { S = structuredClone(DEFAULT); }
+try { S = Object.assign(cloneDefault140(DEFAULT), JSON.parse(localStorage.getItem(KEY) || "{}")); }
+catch { S = cloneDefault140(DEFAULT); }
 S.profile = Object.assign({}, DEFAULT.profile, S.profile);
 S.settings = Object.assign({}, DEFAULT.settings, S.settings);
 S.care = Object.assign({}, DEFAULT.care, S.care);
@@ -302,7 +303,7 @@ clearChat:["Clear Chat","Clear Chat","ചാറ്റ് മായ്ക്ക�
 clearAllData:["Clear All Data","Clear All Data","എല്ലാ ഡാറ്റയും മായ്ക്കൂ","सारा डेटा साफ़ करें","எல்லா தரவையும் அழி"],
 dataNote:["Profile, chat and memory stay only on this device.","Profile, chat, memory ellaam ee device-il mathram.","പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ എല്ലാം ഈ ഉപകരണത്തിൽ മാത്രം.","प्रोफ़ाइल, चैट और यादें केवल इस डिवाइस पर रहती हैं।","சுயவிவரம், சாட், நினைவு எல்லாம் இந்த சாதனத்தில் மட்டுமே."],
 aboutTitle:["Info / Credits / About","Info / Credits / About","വിവരങ്ങൾ / ക്രെഡിറ്റ്സ് / കുറിച്ച്","जानकारी / क्रेडिट / बारे में","தகவல் / கிரெடிட்ஸ் / பற்றி"],
-aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.0 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.0 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.4.0 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.4.0 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.4.0 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
+aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.1 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.1 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.4.1 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.4.1 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.4.1 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
 followCreator:["Follow Creator","Follow Creator","സ്രഷ്ടാവിനെ ഫോളോ ചെയ്യൂ","निर्माता को फॉलो करें","உருவாக்கியவரைப் பின்தொடர்"],
 viewLicense:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
 creatorLine:["Creator @its.me_aabith_","Creator @its.me_aabith_","സ്രഷ്ടാവ് @its.me_aabith_","निर्माता @its.me_aabith_","உருவாக்கியவர் @its.me_aabith_"],
@@ -1048,7 +1049,7 @@ function renderXP() {
   const pct = next ? Math.round((S.xp - l.xp) / (next.xp - l.xp) * 100) : 100;
   $("#levelBadge").textContent = "Lv." + l.lv;
   $("#xpFill").style.width = pct + "%";
-  $("#xpText").textContent = S.xp + " XP" + (next ? " · next " + next.xp : " · MAX");
+  $("#xpText").textContent = S.xp + " XP · " + pct + "%" + (next ? " · next " + next.xp : " · MAX");
   $("#homeLevel").textContent = "Lv." + l.lv + " " + l.name;
   $("#homeXpFill").style.width = pct + "%";
   $("#homeTasks").textContent = t("tasksDoneN", { n: S.tasksDone });
@@ -2382,6 +2383,7 @@ $("#wakeSetBtn").onclick = () => {
   const v = $("#wakeTimeInput").value;
   if (!v) { toast(t("wakeAskTime")); return; }
   const [h, mi] = v.split(":").map(Number);
+  if (!Number.isInteger(h) || !Number.isInteger(mi) || h < 0 || h > 23 || mi < 0 || mi > 59) { toast(t("wakeAskTime")); return; }
   const when = new Date(); when.setHours(h, mi, 0, 0);
   if (when.getTime() <= Date.now()) when.setDate(when.getDate() + 1);
   toast(setWake(when.getTime()));
@@ -2406,7 +2408,10 @@ function init() {
   show(S.loggedIn ? "home" : "login");
   checkWake(true); /* passed while closed -> greet on open, noting missed */
 }
-init();
+/* init() is called at the very end of this file (v1.4.1): later modules
+   define consts (say120, V120, LICENSE_TEXT_110) that init/render paths use;
+   calling init here threw a TDZ ReferenceError and killed every handler
+   registered below this point (chat send, games, menu, brain). */
 
 /* ================= v1.1.0 module ================= */
 /* Standard English license text — same text as the LICENSE file (worker C). */
@@ -5313,7 +5318,7 @@ function openBackupExport134() {
 function sanitizeState140(state) {
   const cleanStr = (v, n) => typeof v === "string" ? v.slice(0, n || 500) : "";
   const cleanNum = (v, lo, hi, d) => { const n = Number(v); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d; };
-  const out = structuredClone(DEFAULT);
+  const out = cloneDefault140(DEFAULT);
   out.profile = { name: cleanStr(state.profile?.name, 60), phone: cleanStr(state.profile?.phone, 15).replace(/[^0-9+]/g, ""),
     place: cleanStr(state.profile?.place, 60), age: cleanStr(state.profile?.age, 10), hobby: cleanStr(state.profile?.hobby, 80) };
   out.xp = cleanNum(state.xp, 0, 100000, 0);
@@ -5632,3 +5637,6 @@ window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
 /* v1.4.0 voice interrupt: tap avatar / typing stops Neelu speaking */
 document.addEventListener("pointerdown",(e)=>{ if(e.target.closest && e.target.closest("#floatAvatar,#voiceAvatar")){ if(speaking) window.__avatarStop140=Date.now(); stopSpeaking140(); } },true);
 document.addEventListener("input",(e)=>{ if(e.target && e.target.id==="msgInput" && speaking) stopSpeaking140(); });
+
+/* v1.4.1: init last, after every module/const is defined */
+init();

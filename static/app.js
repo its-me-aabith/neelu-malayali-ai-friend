@@ -115,6 +115,7 @@ window.ZELLA_TEST = { wishForHour };
 const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 const nowTime = () => new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 
+const cloneDefault140 = (o) => (typeof structuredClone === "function" ? structuredClone(o) : JSON.parse(JSON.stringify(o)));
 const DEFAULT = {
   profile: { name: "", phone: "", place: "", age: "", hobby: "" },
   xp: 0, skin: "classic", theme: "dark", chatColour: "#E75480",
@@ -132,8 +133,8 @@ const DEFAULT = {
   home: { light: false, fan: false }, loggedIn: false, tutorialDone: false, lastSeenDate: "", errorLog: [], feedbackRating: 0,
 };
 let S;
-try { S = Object.assign(structuredClone(DEFAULT), JSON.parse(localStorage.getItem(KEY) || "{}")); }
-catch { S = structuredClone(DEFAULT); }
+try { S = Object.assign(cloneDefault140(DEFAULT), JSON.parse(localStorage.getItem(KEY) || "{}")); }
+catch { S = cloneDefault140(DEFAULT); }
 S.profile = Object.assign({}, DEFAULT.profile, S.profile);
 S.settings = Object.assign({}, DEFAULT.settings, S.settings);
 S.care = Object.assign({}, DEFAULT.care, S.care);
@@ -2414,7 +2415,10 @@ function init() {
   show(S.loggedIn ? "home" : "login");
   checkWake(true); /* passed while closed -> greet on open, noting missed */
 }
-init();
+/* init() is called at the very end of this file (v1.4.1): later modules
+   define consts (say120, V120, LICENSE_TEXT_110) that init/render paths use;
+   calling init here threw a TDZ ReferenceError and killed every handler
+   registered below this point (chat send, games, menu, brain). */
 
 /* ================= v1.1.0 module ================= */
 /* Standard English license text — same text as the LICENSE file (worker C). */
@@ -5316,7 +5320,7 @@ function restoreState134(state) {
   delete state.geminiKey; delete state.apiKey; delete state.gemini_api_key;
   if (state.settings) { delete state.settings.security;
     delete state.settings.apiKey; delete state.settings.geminiKey; }
-  const merged = Object.assign(structuredClone(DEFAULT), state);
+  const merged = Object.assign(cloneDefault140(DEFAULT), state);
   merged.profile = Object.assign({}, DEFAULT.profile, state.profile);
   merged.settings = Object.assign({}, DEFAULT.settings, state.settings);
   localStorage.setItem(KEY, JSON.stringify(merged));
@@ -5581,3 +5585,6 @@ function openBackupImport135() {
 window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
   languageGate110, openBackupImport135, clampFloat135,
 });
+
+/* v1.4.1: init last, after every module/const is defined */
+init();

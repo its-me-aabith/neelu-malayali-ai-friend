@@ -440,3 +440,9 @@ body.kb-open #bottomNav{display:none!important}
 .skin-pinkbow{filter:hue-rotate(-18deg) saturate(1.5) brightness(1.08);outline:3px solid #ff7a9e}
 .skin-star{filter:brightness(1.15) saturate(1.4);outline:3px solid gold}
 .skin-golden{filter:sepia(.5) saturate(1.6) brightness(1.1);outline:3px solid #d4af37}
+
+/* v1.4.1 regression UI guards */
+#floatAvatar{max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);box-sizing:border-box}
+#app{padding-bottom:calc(164px + env(safe-area-inset-bottom))}
+#toast{visibility:visible;opacity:1}
+#toast.hidden{visibility:hidden;opacity:0}
