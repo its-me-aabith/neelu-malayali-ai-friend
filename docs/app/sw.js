@@ -1,8 +1,8 @@
 "use strict";
-/* NEELU web app service worker (v1.4.1) — Created by Aabith.
+/* NEELU web app service worker (v1.4.2) — Created by Aabith.
    Caches the app shell so Add to Home Screen / PWA opens offline.
    API calls (Gemini etc.) are never cached. */
-const CACHE = "neelu-app-v1.4.1";
+const CACHE = "neelu-app-v1.4.2";
 const SHELL = ["./", "index.html", "style.css", "web.css", "app.js", "web.js",
   "avatar.js", "manifest.webmanifest", "icon.svg"];
 self.addEventListener("install", (e) => {

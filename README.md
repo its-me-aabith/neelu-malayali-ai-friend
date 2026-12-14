@@ -1,5 +1,5 @@
 # NEELU — Malayali AI Friend
-Created by Aabith · Version 1.4.1
+Created by Aabith · Version 1.4.2
 
 ## Run cheyyan (simple steps)
 

@@ -4,7 +4,7 @@
    localStorage "zella-site-lang". First Version only: 28 live V1
    features in 7 category tabs + 1 Coming Soon tab. */
 /* === UPDATE AFTER APK BUILD: version + size strings live HERE === */
-const APK_VERSION = "v1.4.1";
+const APK_VERSION = "v1.4.2";
 const APK_SIZE = "1.9 MB";
 /* Existing download mechanism kept: direct GitHub Release asset. */
 const APK_URL = ""; /* APK download removed v1.4.0 */

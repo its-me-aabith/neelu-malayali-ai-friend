@@ -38,7 +38,7 @@ function applyGraphics(level) {
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const KEY = "zella2_state";
-const APP_VERSION = "1.4.1";
+const APP_VERSION = "1.4.2";
 const avatarSrc = () => window.ZELLA_AVATAR || "zella-avatar.jpg";
 const LEVELS = [
   { lv: 1, name: "New", xp: 0 }, { lv: 2, name: "Friend", xp: 150 },
@@ -303,7 +303,7 @@ clearChat:["Clear Chat","Clear Chat","ചാറ്റ് മായ്ക്ക�
 clearAllData:["Clear All Data","Clear All Data","എല്ലാ ഡാറ്റയും മായ്ക്കൂ","सारा डेटा साफ़ करें","எல்லா தரவையும் அழி"],
 dataNote:["Profile, chat and memory stay only on this device.","Profile, chat, memory ellaam ee device-il mathram.","പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ എല്ലാം ഈ ഉപകരണത്തിൽ മാത്രം.","प्रोफ़ाइल, चैट और यादें केवल इस डिवाइस पर रहती हैं।","சுயவிவரம், சாட், நினைவு எல்லாம் இந்த சாதனத்தில் மட்டுமே."],
 aboutTitle:["Info / Credits / About","Info / Credits / About","വിവരങ്ങൾ / ക്രെഡിറ്റ്സ് / കുറിച്ച്","जानकारी / क्रेडिट / बारे में","தகவல் / கிரெடிட்ஸ் / பற்றி"],
-aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.1 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.1 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.4.1 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.4.1 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.4.1 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
+aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.2 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.2 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.4.2 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.4.2 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.4.2 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
 followCreator:["Follow Creator","Follow Creator","സ്രഷ്ടാവിനെ ഫോളോ ചെയ്യൂ","निर्माता को फॉलो करें","உருவாக்கியவரைப் பின்தொடர்"],
 viewLicense:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
 creatorLine:["Creator @its.me_aabith_","Creator @its.me_aabith_","സ്രഷ്ടാവ് @its.me_aabith_","निर्माता @its.me_aabith_","உருவாக்கியவர் @its.me_aabith_"],
@@ -342,7 +342,7 @@ careSaySleep:["I slept a little, now I have good energy.","Kurachu urangi, ippo 
 careSayBath:["I had a bath, now I am clean.","Kulichu, ippo nalla clean aayi.","കുളിച്ചു, ഇപ്പോൾ നല്ല വൃത്തിയായി.","नहा लिया, अब साफ़ हूँ।","குளித்தேன், இப்போது சுத்தமாக இருக்கிறேன்."],
 careSayPlay:["I loved playing. Thank you.","Kalichathu valare ishtam aayi. Nanni.","കളിച്ചത് വളരെ ഇഷ്ടമായി. നന്ദി.","खेलना बहुत पसंद आया। धन्यवाद।","விளையாடியது மிகவும் பிடித்தது. நன்றி."],
 careSayTalk:["I love talking with you.","Ninnodu samsaarikkunnathu enikku valare ishtam aanu.","നിങ്ങളോട് സംസാരിക്കുന്നത് എനിക്ക് വളരെ ഇഷ്ടമാണ്.","आपसे बात करना मुझे बहुत पसंद है।","உங்களுடன் பேசுவது எனக்கு மிகவும் பிடிக்கும்."],
-cooldown:["Cooldown is on — try again after a little while. Mission count will not increase.","Cooldown undu — kurachu kazhinju veendum cheyyam. Mission count koodilla.","കൂൾഡൗൺ ഉണ്ട് — കുറച്ച് കഴിഞ്ഞ് വീണ്ടും ചെയ്യാം. മിഷൻ എണ്ണം കൂടില്ല.","कूलडाउन है — थोड़ी देर बाद फिर करें। मिशन संख्या नहीं बढ़ेगी।","கூல்டவுன் உள்ளது — சிறிது நேரம் கழித்து மீண்டும் செய். பணி எண்ணிக்கை கூடாது."],
+cooldown:["Just done — wait a little, then try again. Nothing changed now.","Ippo cheythathe ullu — kurachu kazhinju veendum cheyyam. Ippo onnum maarilla.","ഇപ്പോൾ ചെയ്തതേയുള്ളൂ — കുറച്ച് കഴിഞ്ഞ് വീണ്ടും ചെയ്യാം. ഇപ്പോൾ ഒന്നും മാറില്ല.","अभी किया है — थोड़ी देर बाद फिर करें। अभी कुछ नहीं बदला।","இப்போதுதான் செய்தேன் — சிறிது நேரம் கழித்து மீண்டும் செய். இப்போது எதுவும் மாறாது."],
 hintWait:["First take care of Neelu, or wait a little. Then I will give a small clue.","Aadyam Neelu-vine care cheythu nokku, allenkil kurachu wait cheyyu. Appol cheriya clue tharam.","ആദ്യം നീലുവിനെ പരിചരിച്ച് നോക്കൂ, അല്ലെങ്കിൽ കുറച്ച് കാത്തിരിക്കൂ. അപ്പോൾ ചെറിയ സൂചന തരാം.","पहले नीलू की देखभाल करो, या थोड़ा रुको। फिर छोटा संकेत दूँगी।","முதலில் நீலுவைப் பராமரித்துப் பார், அல்லது சிறிது காத்திரு. அப்போது சிறு குறிப்பு தருவேன்."],
 clueHunger:["Something is missing... my tummy is saying so.","Enikku entho kuravundu... vayaru parayunnundu.","എനിക്ക് എന്തോ കുറവുണ്ട്... വയർ പറയുന്നുണ്ട്.","कुछ कमी है... पेट कह रहा है।","ஏதோ குறைவு உள்ளது... வயிறு சொல்கிறது."],
 clueHappiness:["My mind feels a little dull... if someone were with me.","Manassu kurachu dull aanu... aarelum koode undayirunnenkil.","മനസ്സ് കുറച്ച് മങ്ങിയതാണ്... ആരെങ്കിലും കൂടെ ഉണ്ടായിരുന്നെങ്കിൽ.","मन थोड़ा उदास है... कोई साथ होता तो।","மனம் சிறிது சோர்வாக உள்ளது... யாராவது உடன் இருந்தால்."],
@@ -1049,7 +1049,8 @@ function renderXP() {
   const pct = next ? Math.round((S.xp - l.xp) / (next.xp - l.xp) * 100) : 100;
   $("#levelBadge").textContent = "Lv." + l.lv;
   $("#xpFill").style.width = pct + "%";
-  $("#xpText").textContent = S.xp + " XP · " + pct + "%" + (next ? " · next " + next.xp : " · MAX");
+  $("#xpText").textContent = S.xp + " XP · Lv." + l.lv + " " + pct + "%" +
+    (next ? " · next Lv." + next.lv + " at " + next.xp + " XP" : " · MAX");
   $("#homeLevel").textContent = "Lv." + l.lv + " " + l.name;
   $("#homeXpFill").style.width = pct + "%";
   $("#homeTasks").textContent = t("tasksDoneN", { n: S.tasksDone });
@@ -1878,18 +1879,20 @@ async function sendMessageBase110(text, speakReply = true, displayText = null) {
     } catch { reply = variedFallback110(); }
   }
   const wait = Math.max(0, 900 - (Date.now() - started));
-  setTimeout(() => {
-    typing.remove();
-    const replyText = reply && typeof reply === "object" ? reply.text : reply;
-    pushMsg("zella", replyText);
-    if (reply && typeof reply === "object" && reply.langSwitch) renderLangChips110(reply.langSwitch);
-    if (speakReply) speak(replyText, () => { if (liveLoop) startListening(true); });
-    else if (liveLoop) startListening(true);
-  }, wait);
+  await new Promise((r) => setTimeout(r, wait));
+  typing.remove();
+  const replyText = reply && typeof reply === "object" ? reply.text : reply;
+  pushMsg("zella", replyText);
+  if (reply && typeof reply === "object" && reply.langSwitch) renderLangChips110(reply.langSwitch);
+  if (speakReply) speak(replyText, () => { if (liveLoop) startListening(true); });
+  else if (liveLoop) startListening(true);
 }
 $("#sendBtn").onclick = () => { const v = $("#msgInput").value; $("#msgInput").value = ""; sendMessage(v); };
 $("#msgInput").addEventListener("keydown", (e) => { if (e.key === "Enter") $("#sendBtn").click(); });
-$$(".chip").forEach((c) => c.onclick = () => sendMessage(c.textContent));
+$$(".chip").forEach((c) => c.onclick = () => {
+  const label = (c.dataset.chip ? t(c.dataset.chip) : c.textContent || "").trim();
+  if (label) sendMessage(label);
+});
 
 /* attach + image tab */
 let pendingImage = "";
@@ -2381,9 +2384,9 @@ $("#wakeCancelBtn").onclick = () => {
 };
 $("#wakeSetBtn").onclick = () => {
   const v = $("#wakeTimeInput").value;
-  if (!v) { toast(t("wakeAskTime")); return; }
+  if (!v) { toast(t("wakeAskTime")); const ws = $("#wakeStatus"); if (ws) ws.textContent = t("wakeAskTime"); return; }
   const [h, mi] = v.split(":").map(Number);
-  if (!Number.isInteger(h) || !Number.isInteger(mi) || h < 0 || h > 23 || mi < 0 || mi > 59) { toast(t("wakeAskTime")); return; }
+  if (!Number.isInteger(h) || !Number.isInteger(mi) || h < 0 || h > 23 || mi < 0 || mi > 59) { toast(t("wakeAskTime")); const ws = $("#wakeStatus"); if (ws) ws.textContent = t("wakeAskTime"); return; }
   const when = new Date(); when.setHours(h, mi, 0, 0);
   if (when.getTime() <= Date.now()) when.setDate(when.getDate() + 1);
   toast(setWake(when.getTime()));
@@ -2408,7 +2411,7 @@ function init() {
   show(S.loggedIn ? "home" : "login");
   checkWake(true); /* passed while closed -> greet on open, noting missed */
 }
-/* init() is called at the very end of this file (v1.4.1): later modules
+/* init() is called at the very end of this file (v1.4.2): later modules
    define consts (say120, V120, LICENSE_TEXT_110) that init/render paths use;
    calling init here threw a TDZ ReferenceError and killed every handler
    registered below this point (chat send, games, menu, brain). */
@@ -3003,6 +3006,7 @@ function compareVersion110(a, b) {
 async function checkUpdate110(outEl) {
   const out = outEl || $("#updateOut");
   if (out) out.textContent = "...";
+  toast(say120("Checking for update...", "Update undo nokkunnu..."));
   try {
     const r = await fetch("https://api.github.com/repos/its-me-aabith/neelu-malayali-ai-friend/releases/latest",
       { headers: { Accept: "application/vnd.github+json" } });
@@ -3010,9 +3014,10 @@ async function checkUpdate110(outEl) {
     const d = await r.json();
     const latest = String(d.tag_name || "").replace(/^v/i, "");
     if (latest && compareVersion110(latest, APP_VERSION) > 0) {
-      if (out) out.textContent = t("updateNew", { v: latest }) + " " + say120("Refresh this page to get it.","Page refresh cheythaal kittum.");
-    } else if (out) out.textContent = t("updateLatest", { v: APP_VERSION });
-  } catch { if (out) out.textContent = t("updateOffline"); }
+      const msg = t("updateNew", { v: latest }) + " " + say120("Refresh this page to get it.","Page refresh cheythaal kittum.");
+      if (out) out.textContent = msg; toast(msg);
+    } else { const msg = t("updateLatest", { v: APP_VERSION }); if (out) out.textContent = msg; toast(msg); }
+  } catch { if (out) out.textContent = t("updateOffline"); toast(t("updateOffline")); }
 }
 
 /* ---------- backup / restore ---------- */
@@ -3909,6 +3914,7 @@ function bindMsgActions120() {
     let startX = null, longTimer = null;
     el.addEventListener("pointerdown", (e) => {
       startX = e.clientX; el._sy140 = e.clientY; el.style.transition="none";
+      try { el.setPointerCapture(e.pointerId); } catch {}
       longTimer = setTimeout(() => openReactionPicker120(+el.dataset.mi), 600);
     });
     el.addEventListener("pointermove", (e) => {
@@ -3922,7 +3928,7 @@ function bindMsgActions120() {
       clearTimeout(longTimer);
       const dx = startX === null ? 0 : e.clientX - startX;
       el.style.transition="transform .2s"; el.style.transform = ""; startX = null;
-      if (dx > 60) {
+      if (dx > 48) {
         const m = activeChat().msgs[+el.dataset.mi];
         if (m && m.text) setQuote120(m.text);
       }
@@ -3995,13 +4001,18 @@ function renderChatList() {
     save(); renderChatList(); renderMessages();
   });
 }
+let sendQueue140 = Promise.resolve();
 async function sendMessage(text, speakReply = true, displayText = null, meta = null) {
-  const v = V120(); v.lastActive = Date.now();
-  const m = Object.assign({}, meta || {});
-  if (quote120 && !m.quote) m.quote = quote120;
-  setQuote120(null);
-  window.__zellaMsgMeta120 = m;
-  return sendMessageBase110(text, speakReply, displayText);
+  const run = async () => {
+    const v = V120(); v.lastActive = Date.now();
+    const m = Object.assign({}, meta || {});
+    if (quote120 && !m.quote) m.quote = quote120;
+    setQuote120(null);
+    window.__zellaMsgMeta120 = m;
+    return sendMessageBase110(text, speakReply, displayText);
+  };
+  sendQueue140 = sendQueue140.then(run, run);
+  return sendQueue140;
 }
 /* ---------- Calculator (safe parser, no eval) ---------- */
 function evalExpr110(expr) {
@@ -4424,6 +4435,7 @@ function startGame(kind) {
   const level = gameLevel120();
   const win = (name, msg) => {
     if (area.dataset.won) return; area.dataset.won = "1";
+    ["#guessMsg", "#npMsg"].forEach((s) => { const m = $(s); if (m) m.textContent = ""; });
     area.innerHTML += `<p><b>${esc(msg || t("won"))}</b>
       <button class="btn soft" id="gameAgain120">${esc(t("newGame"))}</button></p>`;
     $("#gameAgain120").onclick = () => startGame(kind);
@@ -4495,7 +4507,9 @@ function startGame(kind) {
       o: ["orange", "ocean"], u: ["umbrella"], m: ["movie", "mango", "music"], s: ["song", "star", "school"],
       t: ["teacher", "train"], r: ["rain", "river"], n: ["night", "note"], l: ["love", "light"],
       c: ["cinema", "coffee"], d: ["dream", "dance"], g: ["game", "garden"], h: ["home", "happy"],
-      k: ["katha", "kochi"], p: ["paattu", "prem"], v: ["vellam", "village"], y: ["yathra"] };
+      k: ["katha", "kochi"], p: ["paattu", "prem"], v: ["vellam", "village"], y: ["yathra"],
+      b: ["banana", "book"], f: ["friend", "flower"], j: ["joy", "journey"], w: ["water", "window"],
+      z: ["zoo"], q: ["queen"], x: ["xmas"] };
     let current = pick(["movie", "katha", "paattu", "sneham", "kochi"]);
     let score = 0; const used = new Set([current]);
     const draw = (msg) => {
@@ -4511,9 +4525,10 @@ function startGame(kind) {
         if (!w || w.length < 3 || w[0] !== current.slice(-1)) { draw(say120("That word must start with " + current.slice(-1).toUpperCase() + ".", "Aa vakku " + current.slice(-1).toUpperCase() + " kondu thudanganam.")); return; }
         if (used.has(w)) { draw(say120("Already used. Try another word.", "Athu already use cheythu. Vere vakku try cheyyu.")); return; }
         used.add(w); score++;
-        if (score >= target) { area.innerHTML = `<p><b>Neelu: ${esc(w)}</b></p>`; win("wordchain"); return; }
+        if (score >= target) { area.innerHTML = `<p><b>${esc(say120("You: " + w + " — you win!", "Nee: " + w + " — nee jayichu!"))}</b></p>`; win("wordchain"); return; }
         const nexts = (bank[w.slice(-1)] || []).filter((n) => !used.has(n));
-        current = nexts.length ? pick(nexts) : w;
+        const anyNext = Object.values(bank).flat().filter((n) => !used.has(n) && n !== w);
+        current = nexts.length ? pick(nexts) : pick(anyNext);
         used.add(current);
         draw(say120("Good! My turn.", "Kollam! Ente turn."));
       };
@@ -4783,6 +4798,8 @@ function applyLanguage() {
   if (old) old.remove();
   buildLiveSettings120();
   renderSettingsCats120(); renderMessages(); renderChatList(); updateLiveInfo120();
+  updateVoiceWarning();
+  $$(".app-version").forEach((el) => el.textContent = "v" + APP_VERSION);
 }
 /* ---------- v1.2.0 init ---------- */
 function init120() {
@@ -5638,5 +5655,5 @@ window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
 document.addEventListener("pointerdown",(e)=>{ if(e.target.closest && e.target.closest("#floatAvatar,#voiceAvatar")){ if(speaking) window.__avatarStop140=Date.now(); stopSpeaking140(); } },true);
 document.addEventListener("input",(e)=>{ if(e.target && e.target.id==="msgInput" && speaking) stopSpeaking140(); });
 
-/* v1.4.1: init last, after every module/const is defined */
+/* v1.4.2: init last, after every module/const is defined */
 init();

@@ -446,3 +446,14 @@ body.kb-open #bottomNav{display:none!important}
 #app{padding-bottom:calc(164px + env(safe-area-inset-bottom))}
 #toast{visibility:visible;opacity:1}
 #toast.hidden{visibility:hidden;opacity:0}
+
+/* v1.4.2 overlap guards */
+#floatAvatar{animation:none!important}
+#toast{top:calc(86px + env(safe-area-inset-top))}
+.screen{padding-bottom:calc(2rem + env(safe-area-inset-bottom))}
+#screen-profile .set-card,#screen-offline .card{scroll-margin-bottom:180px}
+@media(max-width:560px){#floatAvatar{width:40px;height:40px}}
+html[data-theme="bright"]{--text:#160a12;--muted:#4a3542;--card:rgba(255,255,255,.92);--glass:rgba(255,255,255,.94);--border:rgba(180,40,90,.35)}
+html[data-theme="bright"] #topbar,html[data-theme="bright"] .chat-head{background:rgba(255,255,255,.96);color:#160a12}
+html[data-theme="bright"] .logo{background:linear-gradient(90deg,#c2185b,#7a3cff);-webkit-background-clip:text;background-clip:text}
+html[data-theme="bright"] .muted{color:#4a3542}
