@@ -1280,7 +1280,7 @@ function careAction(kind) {
   decayCare();
   const c = CARE[kind], now = Date.now();
   const cooled = now - (S.cooldowns[kind] || 0) < 5 * 60 * 1000;
-  if (cooled) { toast(t("cooldown")); renderMeters(); return; }
+  if (cooled) { toast(t("cooldown")); renderMeters(); return false; }
   S.care[c.meter] = Math.min(100, S.care[c.meter] + c.amt);
   if (kind === "food") S.care.happiness = Math.min(100, S.care.happiness + 8);
   S.counts[kind] = (S.counts[kind] || 0) + 1;
@@ -1365,6 +1365,7 @@ function renderGameChancesBase110() {
   }).join(" · ");
 }
 function gameWinBase110(name) {
+  if(S.daily.date!==effToday())S.daily={date:effToday(),counts:{food:0,water:0,play:0,talk:0},claimed:[]};
   S.gamesWon++; S.counts.play++;
   if (S.daily.counts.play !== undefined) S.daily.counts.play++;
   if (!S.playSet140 || S.playSet140.date !== effToday()) S.playSet140 = { date: effToday(), won: [] };
@@ -1733,7 +1734,7 @@ async function handleCommandBase110(raw) {
   if (/creator|undakkiyath|srishtichath/.test(m)) return "Enne undakkiyathu Aabith aanu. Aabith aanu ente creator, eppozhum.";
   if (/bored|maduthu/.test(m)) return "Bored aano? Offline mode-il oru game kalikkam, allenkil joke parayam.";
   if (/tired|kshenam|thalarnnu/.test(m)) return "Kshenam aano? Kurachu vellam kudichu rest edukku. Njan ivide undu.";
-  if (/give food|food (tharu|kodukku|please)|vishakkunnu|feed me/.test(m)) { careAction("food"); return "Food kazhichu, nanni."; }
+  if (/give food|food (tharu|kodukku|please)|vishakkunnu|feed me/.test(m)) { return careAction("food")===false ? say120("I just ate. Give me a little time.","Ippo kazhichathe ullu. Kurachu kazhinju thaa.") : "Food kazhichu, nanni."; }
   return null;
 }
 async function weatherText(city) {
@@ -4693,7 +4694,7 @@ function applyFloat120() {
   const el = els[0]; if (!el) return;
   el.classList.toggle("float-mini", !!V120().floatCollapsed);
 }
-function explainScreen110() {
+function explainScreen110() { if(window.__avatarStop140 && Date.now()-window.__avatarStop140<800) return;
   decayCare();
   const low = METERS.map(([k]) => [k, S.care[k]]).sort((a, b) => a[1] - b[1])[0];
   let msg;
@@ -5317,7 +5318,7 @@ function sanitizeState140(state) {
     place: cleanStr(state.profile?.place, 60), age: cleanStr(state.profile?.age, 10), hobby: cleanStr(state.profile?.hobby, 80) };
   out.xp = cleanNum(state.xp, 0, 100000, 0);
   out.skin = ["classic","pinkbow","star","golden"].includes(state.skin) ? state.skin : "classic";
-  out.theme = state.theme === "light" ? "light" : "dark";
+  out.theme = ["bright","light"].includes(state.theme) ? "bright" : "dark";
   out.chatColour = /^#[0-9a-fA-F]{6}$/.test(state.chatColour||"") ? state.chatColour : "#E75480";
   const imgOk = (v) => typeof v === "string" && /^data:image\/(png|jpeg|jpg|webp);base64,[A-Za-z0-9+/=]+$/.test(v) && v.length < 3000000 ? v : "";
   out.customAvatar = imgOk(state.customAvatar);
@@ -5342,7 +5343,22 @@ function sanitizeState140(state) {
   out.facts = {};
   if (state.facts && typeof state.facts === "object") for (const k of Object.keys(state.facts).slice(0,100))
     if (/^[a-zA-Z0-9_ -]{1,40}$/.test(k)) out.facts[k] = cleanStr(state.facts[k], 300);
-  out.reminders = Array.isArray(state.reminders) ? state.reminders.slice(0,50).map(r=>({text:cleanStr(r?.text,200),time:cleanStr(r?.time,40)})) : [];
+  out.reminders = Array.isArray(state.reminders) ? state.reminders.slice(0,50).map(r=>({text:cleanStr(r?.text,200),time:cleanNum(r?.time,0,4102444800000,0),done:!!r?.done})).filter(r=>r.time>Date.now()) : [];
+  out.counts = {}; for (const k of ["food","water","sleep","bath","play","talk"]) out.counts[k]=cleanNum(state.counts?.[k],0,100000,0);
+  out.missionsClaimed = Array.isArray(state.missionsClaimed)?state.missionsClaimed.filter(x=>/^m[1-7]$/.test(x)).slice(0,7):[];
+  out.daily = { date: effToday(), counts:{food:0,water:0,play:0,talk:0}, claimed: [] };
+  if (state.daily && state.daily.date===effToday()) { for(const k of ["food","water","play","talk"]) out.daily.counts[k]=cleanNum(state.daily.counts?.[k],0,1000,0);
+    out.daily.claimed=Array.isArray(state.daily.claimed)?state.daily.claimed.filter(x=>/^d[1-4]$/.test(x)):[]; }
+  out.xpDay = { date: effToday(), chat:0, care:0, game:0, msgs:[] };
+  if (state.xpDay && state.xpDay.date===effToday()) { for(const k of ["chat","care","game"]) out.xpDay[k]=cleanNum(state.xpDay[k],0,100,0); }
+  out.playSet140 = (state.playSet140 && state.playSet140.date===effToday())
+    ? {date:effToday(), won:Array.isArray(state.playSet140.won)?state.playSet140.won.filter(x=>["memory","guess","reaction","wordchain","movieguess","numpuzzle"].includes(x)):[], paid:!!state.playSet140.paid}
+    : {date:effToday(),won:[]};
+  out.lastSeenDate = effToday();
+  const v = state.v120 || {};
+  out.v120 = { brain: Array.isArray(v.brain)?v.brain.slice(0,200).map(f=>({id:cleanNum(f?.id,0,Number.MAX_SAFE_INTEGER,Date.now()),key:cleanStr(f?.key,60),value:cleanStr(f?.value,500),pin:!!f?.pin,at:cleanNum(f?.at,0,4102444800000,Date.now())})).filter(f=>f.key&&f.value):[],
+    diary: {}, friendshipStart: cleanStr(v.friendshipStart,20)||effToday(), factsMigrated: true };
+  if (v.diary && typeof v.diary==="object") for(const k of Object.keys(v.diary).slice(0,365)) if(/^\d{4}-\d{2}-\d{2}$/.test(k)) out.v120.diary[k]=cleanStr(v.diary[k],2000);
   out.loggedIn = !!state.loggedIn; out.tutorialDone = !!state.tutorialDone;
   out.gamesWon = cleanNum(state.gamesWon,0,100000,0); out.tasksDone = cleanNum(state.tasksDone,0,100000,0);
   return out;
@@ -5614,5 +5630,5 @@ window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
 });
 
 /* v1.4.0 voice interrupt: tap avatar / typing stops Neelu speaking */
-document.addEventListener("pointerdown",(e)=>{ if(e.target.closest && e.target.closest("#floatAvatar,#voiceAvatar")) stopSpeaking140(); },true);
+document.addEventListener("pointerdown",(e)=>{ if(e.target.closest && e.target.closest("#floatAvatar,#voiceAvatar")){ if(speaking) window.__avatarStop140=Date.now(); stopSpeaking140(); } },true);
 document.addEventListener("input",(e)=>{ if(e.target && e.target.id==="msgInput" && speaking) stopSpeaking140(); });
