@@ -1,5 +1,5 @@
 "use strict";
-/* NEELU web mode (v1.3.5) — Created by Aabith.
+/* NEELU web mode (v1.4.0) — Created by Aabith.
    Loaded before app.js in docs/app/ only (never in the Android APK).
    - window.ZELLA_WEB routes Android-only features to an honest popup
      with the Android download instead of dead/fake behaviour.
@@ -8,11 +8,11 @@
      ("zella_gemini_key"), so it carries over on the same domain, and
      is sent only to Google Gemini (app.js geminiDirect132).
    - Keyboard-inset tracking for the fixed chat composer
-     (shared v1.3.5 chat layout in app.js/style.css + web.css). */
+     (shared v1.4.0 chat layout in app.js/style.css + web.css). */
 window.ZELLA_WEB = true;
 /* Same APK URL as the main site (docs/script.js APK_URL). */
 window.ZELLA_APK_URL =
-  "https://github.com/its-me-aabith/neelu-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
+  "";
 
 (function () {
   var APK_URL = window.ZELLA_APK_URL;
@@ -22,8 +22,8 @@ window.ZELLA_APK_URL =
   /* ---------- web-only strings: English / Manglish / Malayalam ---------- */
   var WEB_I18N = {
     en: {
-      limitTitle: "Download the Android version for more features",
-      download: "Download Android App",
+      limitTitle: "Android app coming soon",
+      download: "Android App — Coming Soon",
       close: "Close",
       feature: {
         overlay: "Floating Neelu over other apps works only in the Android app. In the browser she floats inside this page only.",
@@ -46,8 +46,8 @@ window.ZELLA_APK_URL =
       keyDone: "Done",
     },
     manglish: {
-      limitTitle: "More features-inu Android version download cheyyu",
-      download: "Android App Download Cheyyu",
+      limitTitle: "Android app coming soon",
+      download: "Android App — Coming Soon",
       close: "Close",
       feature: {
         overlay: "Mattu apps-inte mukalil floating Neelu Android app-il mathrame pattullu. Browser-il ee page-inte ullil mathram float cheyyum.",
@@ -370,7 +370,7 @@ window.ZELLA_APK_URL =
   /* ---------- chat keyboard safety ----------
      Fixed composer, independent #messages scroll and the down-arrow
      (#scrollBottomBtn, shown only when scrolled up) are the shared
-     v1.3.5 implementation in app.js/style.css. Web adds the
+     v1.4.0 implementation in app.js/style.css. Web adds the
      visual-viewport keyboard inset for browsers where 100dvh does
      not shrink with the on-screen keyboard (web.css uses --web-kb). */
   function initKeyboardInset() {

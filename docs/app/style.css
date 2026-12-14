@@ -383,7 +383,7 @@ body.chat-open #app{flex:1 1 auto;min-height:0;width:100%;padding:.5rem 1rem 0}
 #scrollBottomBtn .ic{margin:0}
 #scrollBottomBtn .ic svg{width:24px;height:24px}
 
-/* ================= v1.3.5 =================
+/* ================= v1.4.0 =================
    Chat overlap root cause: #messages is a flex column; its children
    (.msg/.typing) had the default flex-shrink:1, so once messages filled
    the column they were squeezed below their content height and bubbles,
@@ -422,10 +422,21 @@ body.kb-open #toast{bottom:calc(16px + var(--kb-inset,0px) + env(safe-area-inset
 .game-row .btn{flex:1 1 30%;white-space:normal}
 @media(max-width:560px){.game-row .btn{flex:1 1 45%}}
 
-/* ================= v1.3.5 — Neelu fixes ================= */
+/* ================= v1.4.0 — Neelu fixes ================= */
 /* toast (incl. +XP) at top: never over the typing box or bottom nav */
 #toast{top:calc(74px + env(safe-area-inset-top));bottom:auto}
 body.kb-open #toast{top:calc(14px + env(safe-area-inset-top));bottom:auto}
 /* floating avatar hides while drawer/modal open: no content overlap */
 body.overlay-open #floatAvatar,body.overlay-open #floatBubble,
 body.overlay-open #floatTip{display:none!important}
+
+/* v1.4.0 UI fixes */
+#toast{z-index:120;pointer-events:none}
+#floatAvatar{width:44px;height:44px;opacity:.92}
+.msg{transition:transform .2s;touch-action:pan-y}
+#quoteBar{position:relative;z-index:5;margin:.4rem 0}
+body.kb-open #bottomNav{display:none!important}
+.composer{position:relative;z-index:6}
+.skin-pinkbow{filter:hue-rotate(-18deg) saturate(1.5) brightness(1.08);outline:3px solid #ff7a9e}
+.skin-star{filter:brightness(1.15) saturate(1.4);outline:3px solid gold}
+.skin-golden{filter:sepia(.5) saturate(1.6) brightness(1.1);outline:3px solid #d4af37}

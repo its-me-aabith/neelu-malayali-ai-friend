@@ -4,10 +4,10 @@
    localStorage "zella-site-lang". First Version only: 28 live V1
    features in 7 category tabs + 1 Coming Soon tab. */
 /* === UPDATE AFTER APK BUILD: version + size strings live HERE === */
-const APK_VERSION = "v1.3.5";
+const APK_VERSION = "v1.4.0";
 const APK_SIZE = "1.9 MB";
 /* Existing download mechanism kept: direct GitHub Release asset. */
-const APK_URL = "https://github.com/its-me-aabith/neelu-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
+const APK_URL = ""; /* APK download removed v1.4.0 */
 const I18N = {
  "en": {
   "nav_features": "Features",
@@ -24,10 +24,10 @@ const I18N = {
   "hero_chat_btn": "Chat with Neelu",
   "hero_install_btn": "Install from GitHub",
   "android_badge": "Android App — Now Available (Offline APK)",
-  "apk_btn": "Download Android App (APK) {version}",
-  "apk_note": "Offline APK {version} ({size}) — First Version, Core Friend. No internet or key needed for offline mode. For online Gemini chat, add your own free key.",
-  "apk_steps": "Install steps: uninstall the old app first, then download ZELLA.apk, open it, allow install from your browser ('Install unknown apps') if Android asks, then tap Install. Updates are manual — download the new APK here.",
-  "apk_done": "Download started. Check your downloads, then open ZELLA.apk to install.",
+  "apk_btn": "Android App — Coming Soon",
+  "apk_note": "Android app coming soon. Flutter version in progress — use Neelu in your browser now.",
+  "apk_steps": "Android app is not available for download yet. The Flutter version is in progress. Use Neelu in your browser now.",
+  "apk_done": "Android app coming soon.",
   "stay_connected": "Stay connected for more updates",
   "follow_creator": "Follow Creator @its.me_aabith_",
   "safe_line": "Safe & Family Friendly — 18+ content restricted",
@@ -469,7 +469,7 @@ const I18N = {
    "wish_fix": "Hehe, it's {part} now. {wish}!",
    "creator": "I was created by Aabith, my creator — AEMP4 visual creator. Instagram: @its.me_aabith_",
    "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. Care for me — food, water, sleep, bath, play, talk — finish missions and win basic games. Cooldowns and daily caps keep it real.",
-   "install": "Download the Android APK {version} ({size}) from this page — uninstall the old app first, allow install from your browser, then install. Or get the web version from GitHub: github.com/its-me-aabith/neelu-malayali-ai-friend",
+   "install": "The Android app is coming soon (Flutter version in progress). Use Neelu in your browser now, or get the web version from GitHub: github.com/its-me-aabith/neelu-malayali-ai-friend",
    "voice": "In the real app I talk in a clean female voice — Manglish, Malayalam and English — and I never read emojis aloud. This is only a small demo.",
    "brain": "My Brain of Neelu remembers what you teach me — add, edit, pin or delete facts anytime. It stays on your phone only.",
    "livefriend": "I'm your live friend! If you go quiet I'll check on you, and if I need care I'll tell you myself. Late at night I'll gently ask — aren't you sleeping? Shall we talk or play?",
@@ -497,10 +497,10 @@ const I18N = {
   "hero_chat_btn": "Neelu-vinodu Chat Cheyyu",
   "hero_install_btn": "GitHub-il Ninnu Install Cheyyu",
   "android_badge": "Android App — Ippo Kittum (Offline APK)",
-  "apk_btn": "Android App Download Cheyyu (APK) {version}",
-  "apk_note": "Offline APK {version} ({size}) — First Version, Core Friend. Offline mode-inu internet-um key-um venda. Online Gemini chat-inu swantham free key add cheyyu.",
-  "apk_steps": "Install steps: aadyam pazhaya app uninstall cheyyu, pinne ZELLA.apk download cheythu open cheyyu, Android chodichaal browser-il ninnu install allow cheyyu ('Install unknown apps'), pinne Install tap cheyyu. Update manual aanu — puthiya APK ivide ninnu download cheyyanam.",
-  "apk_done": "Download thudangi. Downloads nokki ZELLA.apk open cheythu install cheyyu.",
+  "apk_btn": "Android App — Coming Soon",
+  "apk_note": "Android app coming soon. Flutter version in progress — use Neelu in your browser now.",
+  "apk_steps": "Android app is not available for download yet. The Flutter version is in progress. Use Neelu in your browser now.",
+  "apk_done": "Android app coming soon.",
   "stay_connected": "Kooduthal updates-inu connected aayi irikku",
   "follow_creator": "Creator-ne Follow Cheyyu @its.me_aabith_",
   "safe_line": "Safe & Family Friendly — 18+ content restricted aanu",
@@ -939,7 +939,7 @@ const I18N = {
    "wish_fix": "Hehe, ippo {part} aanu. {wish}!",
    "creator": "Enne undaakkiyathu Aabith aanu, ente creator — AEMP4 visual creator. Instagram: @its.me_aabith_",
    "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. Enne care cheyyu — food, water, sleep, bath, play, talk — missions kazhikku, basic games jayikku. Cooldowns-um daily caps-um athu real aakki nirthum.",
-   "install": "Ee page-il ninnu Android APK {version} ({size}) download cheyyu — aadyam pazhaya app uninstall cheyyu, browser-il ninnu install allow cheyyu, pinne install cheyyu. Allenkil web version GitHub-il ninnu edukkaam: github.com/its-me-aabith/neelu-malayali-ai-friend",
+   "install": "Android app coming soon aanu (Flutter version undaakkunnu). Ippo browser-il Neelu use cheyyu.",
    "voice": "Real app-il njan clean female voice-il samsaarikkum — Manglish, Malayalam, English — emojis orikkalum vaayichu kelppikkilla. Ithu cheriya demo mathram aanu.",
    "brain": "Ente Brain of Neelu nee padippikkunnathu orkkum — facts eppozhum add, edit, pin, delete cheyyam. Athu ninte phone-il mathram nilkkum.",
    "livefriend": "Njan ninte live friend aanu! Nee silent aayaal njan ninne check cheyyum, care venamenkil njan thanne parayum. Raathri vaiki njan gently chodikkum — nee urangunille? Samsaarikkam allenkil kalikkam?",
@@ -967,10 +967,10 @@ const I18N = {
   "hero_chat_btn": "നീലുവിനോട് ചാറ്റ് ചെയ്യൂ",
   "hero_install_btn": "GitHub-ൽ നിന്ന് ഇൻസ്റ്റാൾ ചെയ്യൂ",
   "android_badge": "ആൻഡ്രോയിഡ് ആപ്പ് — ഇപ്പോൾ ലഭ്യം (ഓഫ്‌ലൈൻ APK)",
-  "apk_btn": "ആൻഡ്രോയിഡ് ആപ്പ് ഡൗൺലോഡ് ചെയ്യൂ (APK) {version}",
-  "apk_note": "ഓഫ്‌ലൈൻ APK {version} ({size}) — ഫസ്റ്റ് വേർഷൻ, കോർ ഫ്രണ്ട്. ഓഫ്‌ലൈൻ മോഡിന് ഇന്റർനെറ്റും കീയും വേണ്ട. ഓൺലൈൻ Gemini ചാറ്റിന് സ്വന്തം ഫ്രീ കീ ചേർക്കൂ.",
-  "apk_steps": "ഇൻസ്റ്റാൾ സ്റ്റെപ്പുകൾ: ആദ്യം പഴയ ആപ്പ് അൺഇൻസ്റ്റാൾ ചെയ്യൂ, പിന്നെ ZELLA.apk ഡൗൺലോഡ് ചെയ്ത് തുറക്കൂ, Android ചോദിച്ചാൽ ബ്രൗസറിൽ നിന്ന് ഇൻസ്റ്റാൾ അനുവദിക്കൂ ('Install unknown apps'), പിന്നെ Install ടാപ്പ് ചെയ്യൂ. അപ്‌ഡേറ്റ് മാനുവൽ ആണ് — പുതിയ APK ഇവിടെ നിന്ന് ഡൗൺലോഡ് ചെയ്യണം.",
-  "apk_done": "ഡൗൺലോഡ് തുടങ്ങി. ഡൗൺലോഡുകൾ നോക്കി ZELLA.apk തുറന്ന് ഇൻസ്റ്റാൾ ചെയ്യൂ.",
+  "apk_btn": "Android App — Coming Soon",
+  "apk_note": "Android app coming soon. Flutter version in progress — use Neelu in your browser now.",
+  "apk_steps": "Android app is not available for download yet. The Flutter version is in progress. Use Neelu in your browser now.",
+  "apk_done": "Android app coming soon.",
   "stay_connected": "കൂടുതൽ അപ്‌ഡേറ്റുകൾക്ക് കണക്റ്റഡ് ആയി ഇരിക്കൂ",
   "follow_creator": "ക്രിയേറ്ററെ ഫോളോ ചെയ്യൂ @its.me_aabith_",
   "safe_line": "സുരക്ഷിതവും കുടുംബസൗഹൃദവും — 18+ ഉള്ളടക്കം നിയന്ത്രിച്ചിരിക്കുന്നു",
@@ -1409,7 +1409,7 @@ const I18N = {
    "wish_fix": "ഹെഹെ, ഇപ്പോൾ {part} ആണ്. {wish}!",
    "creator": "എന്നെ ഉണ്ടാക്കിയത് Aabith ആണ്, എന്റെ ക്രിയേറ്റർ — AEMP4 വിഷ്വൽ ക്രിയേറ്റർ. Instagram: @its.me_aabith_",
    "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. എന്നെ പരിചരിക്കൂ — ഭക്ഷണം, വെള്ളം, ഉറക്കം, കുളി, കളി, സംസാരം — മിഷനുകൾ കഴിക്കൂ, ബേസിക് ഗെയിമുകൾ ജയിക്കൂ. കൂൾഡൗണുകളും ഡെയ്ലി ക്യാപ്പുകളും അത് യഥാർത്ഥമാക്കി നിർത്തും.",
-   "install": "ഈ പേജിൽ നിന്ന് Android APK {version} ({size}) ഡൗൺലോഡ് ചെയ്യൂ — ആദ്യം പഴയ ആപ്പ് അൺഇൻസ്റ്റാൾ ചെയ്യൂ, ബ്രൗസറിൽ നിന്ന് ഇൻസ്റ്റാൾ അനുവദിക്കൂ, പിന്നെ ഇൻസ്റ്റാൾ ചെയ്യൂ. അല്ലെങ്കിൽ വെബ് പതിപ്പ് GitHub-ൽ നിന്ന് എടുക്കാം: github.com/its-me-aabith/neelu-malayali-ai-friend",
+   "install": "Android app ഉടൻ വരുന്നു (Flutter version ഉണ്ടാക്കുന്നു). ഇപ്പോൾ browser-ൽ Neelu ഉപയോഗിക്കൂ.",
    "voice": "യഥാർത്ഥ ആപ്പിൽ ഞാൻ വൃത്തിയുള്ള സ്ത്രീ ശബ്ദത്തിൽ സംസാരിക്കും — മംഗ്ലീഷ്, മലയാളം, ഇംഗ്ലീഷ് — ഇമോജികൾ ഒരിക്കലും വായിച്ചു കേൾപ്പിക്കില്ല. ഇത് ചെറിയ ഡെമോ മാത്രമാണ്.",
    "brain": "എന്റെ Brain of Neelu നീ പഠിപ്പിക്കുന്നത് ഓർക്കും — വസ്തുതകൾ എപ്പോഴും ചേർക്കാം, തിരുത്താം, പിൻ ചെയ്യാം, ഇല്ലാതാക്കാം. അത് നിന്റെ ഫോണിൽ മാത്രം നിൽക്കും.",
    "livefriend": "ഞാൻ നിന്റെ ലൈവ് ഫ്രണ്ട് ആണ്! നീ സൈലന്റ് ആയാൽ ഞാൻ നിന്നെ ചെക്ക് ചെയ്യും, പരിചരണം വേണമെങ്കിൽ ഞാൻ തന്നെ പറയും. രാത്രി വൈകി ഞാൻ സ്നേഹത്തോടെ ചോദിക്കും — നീ ഉറങ്ങുന്നില്ലേ? സംസാരിക്കാം അല്ലെങ്കിൽ കളിക്കാം?",
@@ -1561,7 +1561,7 @@ function resetDemo() {
   });
 }
 
-/* ---------- user's own Gemini API key (website demo, v1.3.5) ----------
+/* ---------- user's own Gemini API key (website demo, v1.4.0) ----------
    Key only in this browser's localStorage, sent only to Google. */
 const SITE_KEY_LS = "zella_gemini_key";
 const cleanSiteKey134 = (v) => String(v || "").trim().replace(/^["']+|["']+$/g, "")
@@ -1667,14 +1667,7 @@ $("#suggText").addEventListener("input", () => {
 });
 
 /* APK download buttons (existing direct-release mechanism) */
-document.querySelectorAll(".apk-download").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const box = btn.closest(".apk-box");
-    const status = box ? box.querySelector(".apk-status") : null;
-    if (status) status.textContent = I18N[lang].apk_done;
-    window.location.href = APK_URL;
-  });
-});
+/* APK download removed v1.4.0 */
 
 const io = new IntersectionObserver((entries) => {
   entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });

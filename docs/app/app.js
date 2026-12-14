@@ -33,12 +33,12 @@ function applyGraphics(level) {
 })();
 
 /* NEELU rebuild — Created by Aabith. All personal state in localStorage.
-   Web copy (docs/app/, v1.3.5): same UI as the Android app; window.ZELLA_WEB
+   Web copy (docs/app/, v1.4.0): same UI as the Android app; window.ZELLA_WEB
    (set by web.js) routes Android-only features to the download popup. */
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const KEY = "zella2_state";
-const APP_VERSION = "1.3.5";
+const APP_VERSION = "1.4.0";
 const avatarSrc = () => window.ZELLA_AVATAR || "zella-avatar.jpg";
 const LEVELS = [
   { lv: 1, name: "New", xp: 0 }, { lv: 2, name: "Friend", xp: 150 },
@@ -155,6 +155,8 @@ if (!S.gameWins || typeof S.gameWins !== "object") S.gameWins = {};
 try { const _l = localStorage.getItem("zella_lang"); if (_l && !S.settings.lang) S.settings.lang = _l; } catch {}
 /* v1.3.1 migration: face recognition removed - purge any saved face/voice identity data so login can never be blocked by it. Fingerprint/PIN (Android) is the only lock. */
 delete S.faceDesc; delete S.voiceReg; delete S.settings.security;
+/* v1.4.0: clean old Zella-branded history text */
+try{(S.chats||[]).forEach(c=>{(c.msgs||[]).forEach(m=>{if(m.text)m.text=String(m.text).replace(/I am Zella/g,"I am Neelu").replace(/Njan Zella aanu/g,"Njan Neelu aanu");});});}catch(e){}
 /* ---------- i18n: English / Manglish (default) / Malayalam / Hindi / Tamil ----------
    Order in every entry: [en, manglish, ml, hi, ta]. UI text, chat replies and
    voice all follow S.settings.lang (saved in localStorage). */
@@ -270,7 +272,7 @@ apiKeyShow:["Show","Kaanikku","കാണിക്കൂ","दिखाएँ","�
 apiKeyHide:["Hide","Maraykku","മറയ്ക്കൂ","छिपाएँ","மறை"],
 apiKeySaved:["Key saved on this device only.","Key ee device-il mathram save aayi.","കീ ഈ ഉപകരണത്തിൽ മാത്രം സേവ് ചെയ്തു.","कुंजी केवल इस डिवाइस पर सेव है।","விசை இந்த சாதனத்தில் மட்டும் சேமிக்கப்பட்டது."],
 apiKeyNotSaved:["No key saved. Offline mode only.","Key save cheythittilla. Offline mode mathram.","കീ സേവ് ചെയ്തിട്ടില്ല. ഓഫ്‌ലൈൻ മോഡ് മാത്രം.","कोई कुंजी सेव नहीं। केवल ऑफ़लाइन मोड।","விசை சேமிக்கப்படவில்லை. ஆஃப்லைன் முறை மட்டும்."],
-apiKeyHelp:["Free key: aistudio.google.com/apikey — sign in, Create API key, copy and paste here. The key stays only on your phone/browser, is never in backup files, and is sent only to Google Gemini.","Free key: aistudio.google.com/apikey — sign in cheythu Create API key amarthi copy cheythu ivide paste cheyyu. Key ninte phone/browser-il mathram, backup file-il varilla, Google Gemini-kku mathram pokum.","സൗജന്യ കീ: aistudio.google.com/apikey — സൈൻ ഇൻ ചെയ്ത് Create API key അമർത്തി കോപ്പി ചെയ്ത് ഇവിടെ ഒട്ടിക്കൂ. കീ നിങ്ങളുടെ ഫോൺ/ബ്രൗസറിൽ മാത്രം, ബാക്കപ്പിൽ വരില്ല, Google Gemini-ക്ക് മാത്രം പോകും.","मुफ़्त कुंजी: aistudio.google.com/apikey — साइन इन करके Create API key दबाएँ, कॉपी करके यहाँ चिपकाएँ। कुंजी केवल आपके फ़ोन/ब्राउज़र में रहती है।","இலவச விசை: aistudio.google.com/apikey — உள்நுழைந்து Create API key அழுத்தி நகலெடுத்து இங்கே ஒட்டவும். விசை உங்கள் தொலைபேசி/உலாவியில் மட்டும் இருக்கும்."],
+apiKeyHelp:["Free key: aistudio.google.com/apikey — sign in, Create API key, copy and paste here. The key stays only on your phone/browser (not encrypted — anyone with your unlocked device could see it), is never in backup files, and is sent only to Google Gemini.","Free key: aistudio.google.com/apikey — sign in cheythu Create API key amarthi copy cheythu ivide paste cheyyu. Key ninte phone/browser-il mathram, backup file-il varilla, Google Gemini-kku mathram pokum.","സൗജന്യ കീ: aistudio.google.com/apikey — സൈൻ ഇൻ ചെയ്ത് Create API key അമർത്തി കോപ്പി ചെയ്ത് ഇവിടെ ഒട്ടിക്കൂ. കീ നിങ്ങളുടെ ഫോൺ/ബ്രൗസറിൽ മാത്രം, ബാക്കപ്പിൽ വരില്ല, Google Gemini-ക്ക് മാത്രം പോകും.","मुफ़्त कुंजी: aistudio.google.com/apikey — साइन इन करके Create API key दबाएँ, कॉपी करके यहाँ चिपकाएँ। कुंजी केवल आपके फ़ोन/ब्राउज़र में रहती है।","இலவச விசை: aistudio.google.com/apikey — உள்நுழைந்து Create API key அழுத்தி நகலெடுத்து இங்கே ஒட்டவும். விசை உங்கள் தொலைபேசி/உலாவியில் மட்டும் இருக்கும்."],
 apiKeyEmpty:["Paste a key first.","Aadyam key paste cheyyu.","ആദ്യം കീ ഒട്ടിക്കൂ.","पहले कुंजी चिपकाएँ।","முதலில் விசையை ஒட்டவும்."],
 apiKeyRemoved:["Key removed.","Key remove cheythu.","കീ നീക്കി.","कुंजी हटाई गई।","விசை நீக்கப்பட்டது."],
 apiKeyTesting:["Testing key...","Key test cheyyunnu...","കീ പരിശോധിക്കുന്നു...","कुंजी जाँच रहे हैं...","விசையைச் சோதிக்கிறது..."],
@@ -300,7 +302,7 @@ clearChat:["Clear Chat","Clear Chat","ചാറ്റ് മായ്ക്ക�
 clearAllData:["Clear All Data","Clear All Data","എല്ലാ ഡാറ്റയും മായ്ക്കൂ","सारा डेटा साफ़ करें","எல்லா தரவையும் அழி"],
 dataNote:["Profile, chat and memory stay only on this device.","Profile, chat, memory ellaam ee device-il mathram.","പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ എല്ലാം ഈ ഉപകരണത്തിൽ മാത്രം.","प्रोफ़ाइल, चैट और यादें केवल इस डिवाइस पर रहती हैं।","சுயவிவரம், சாட், நினைவு எல்லாம் இந்த சாதனத்தில் மட்டுமே."],
 aboutTitle:["Info / Credits / About","Info / Credits / About","വിവരങ്ങൾ / ക്രെഡിറ്റ്സ് / കുറിച്ച്","जानकारी / क्रेडिट / बारे में","தகவல் / கிரெடிட்ஸ் / பற்றி"],
-aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.3.5 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.3.5 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.5 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.5 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.5 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
+aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.0 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.0 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.4.0 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.4.0 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.4.0 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
 followCreator:["Follow Creator","Follow Creator","സ്രഷ്ടാവിനെ ഫോളോ ചെയ്യൂ","निर्माता को फॉलो करें","உருவாக்கியவரைப் பின்தொடர்"],
 viewLicense:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
 creatorLine:["Creator @its.me_aabith_","Creator @its.me_aabith_","സ്രഷ്ടാവ് @its.me_aabith_","निर्माता @its.me_aabith_","உருவாக்கியவர் @its.me_aabith_"],
@@ -375,7 +377,7 @@ reactionEarly:["Clicked too early! Try again","Nerathe click cheythu! Veendum tr
 reactionWin:[" — You won!"," — Jayichu!"," — ജയിച്ചു!"," — जीत गए!"," — வென்றுவிட்டீர்கள்!"],
 reactionNeed:[" — needs under 500ms, try again"," — 500ms-inu thazhe venam, veendum try cheyyu"," — 500ms-ന് താഴെ വേണം, വീണ്ടും ശ്രമിക്കൂ"," — 500ms से कम चाहिए, फिर कोशिश करो"," — 500ms-க்குக் கீழ் வேண்டும், மீண்டும் முயற்சி செய்"],
 skinNeed:["{name} needs {xp} XP. Now {now} XP","{name} inu {xp} XP venam. Ippo {now} XP","{name}-ന് {xp} XP വേണം. ഇപ്പോൾ {now} XP","{name} के लिए {xp} XP चाहिए। अभी {now} XP","{name}-க்கு {xp} XP வேண்டும். இப்போது {now} XP"],
-skinSelected:["{name} skin selected","{name} skin select cheythu","{name} സ്കിൻ തിരഞ്ഞെടുത്തു","{name} स्किन चुनी","{name} ஸ்கின் தேர்ந்தெடுக்கப்பட்டது"],
+skinSelected:["{name} look selected","{name} look select cheythu","{name} സ്കിൻ തിരഞ്ഞെടുത്തു","{name} स्किन चुनी","{name} ஸ்கின் தேர்ந்தெடுக்கப்பட்டது"],
 profileSaved:["Profile saved","Profile save cheythu","പ്രൊഫൈൽ സേവ് ചെയ്തു","प्रोफ़ाइल सेव हुई","சுயவிவரம் சேமிக்கப்பட்டது"],
 phone10:["Phone must be 10 digits","Phone 10 digit venam","ഫോണിന് 10 അക്കം വേണം","फ़ोन 10 अंकों का होना चाहिए","தொலைபேசி 10 இலக்கங்கள் வேண்டும்"],
 logoutDone:["Logged out","Logout cheythu","ലോഗൗട്ട് ചെയ്തു","लॉगआउट हुआ","வெளியேறினீர்கள்"],
@@ -447,7 +449,7 @@ versionLabel:["Version","Version","പതിപ്പ്","संस्करण
 checkUpdate:["Check for Update","Update undo nokku","അപ്‌ഡേറ്റ് ഉണ്ടോ നോക്കൂ","अपडेट देखें","புதுப்பிப்பு பார்"],
 updateLatest:["You are on the latest version ({v}).","Nee latest version-il aanu ({v}).","നിങ്ങൾ ഏറ്റവും പുതിയ പതിപ്പിലാണ് ({v}).","आप नवीनतम संस्करण पर हैं ({v})।","நீங்கள் சமீபத்திய பதிப்பில் உள்ளீர்கள் ({v})."],
 updateNew:["New version {v} is available.","Puthiya version {v} undu.","പുതിയ പതിപ്പ് {v} ലഭ്യമാണ്.","नया संस्करण {v} उपलब्ध है।","புதிய பதிப்பு {v} உள்ளது."],
-updateDownload:["Download Update","Update download cheyyu","അപ്‌ഡേറ്റ് ഡൗൺലോഡ് ചെയ്യൂ","अपडेट डाउनलोड करें","புதுப்பிப்பைப் பதிவிறக்கு"],
+updateDownload:["Refresh","Refresh cheyyu","അപ്‌ഡേറ്റ് ഡൗൺലോഡ് ചെയ്യൂ","अपडेट डाउनलोड करें","புதுப்பிப்பைப் பதிவிறக்கு"],
 updateOffline:["Could not check for updates. Check your internet and try again.","Update nokkan pattiyilla. Internet check cheythu veendum try cheyyu.","അപ്‌ഡേറ്റ് നോക്കാൻ കഴിഞ്ഞില്ല. ഇന്റർനെറ്റ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കൂ.","अपडेट नहीं देख पाए। इंटरनेट जाँचकर फिर कोशिश करें।","புதுப்பிப்பைப் பார்க்க முடியவில்லை. இணையத்தைச் சரிபார்த்து மீண்டும் முயலுங்கள்."],
 backupTitle:["Backup & Restore","Backup & Restore","ബാക്കപ്പും പുനഃസ്ഥാപനവും","बैकअप और रिस्टोर","காப்புப்பிரதி & மீட்பு"],
 backupExport:["Export Backup","Backup export cheyyu","ബാക്കപ്പ് എക്സ്പോർട്ട് ചെയ്യൂ","बैकअप निर्यात करें","காப்புப்பிரதி ஏற்றுமதி"],
@@ -521,7 +523,7 @@ function t(key, vars) {
   return fillName(s);
 }
 
-/* ---------- v1.3.5 chat scroll: messages scroll alone, composer fixed ----------
+/* ---------- v1.4.0 chat scroll: messages scroll alone, composer fixed ----------
    The composer is a flex:none row in the 100dvh chat column (style.css
    body.chat-open), so it never moves when messages scroll. It rides above
    the keyboard because Android adjustResize / dvh shrink the column.
@@ -993,14 +995,18 @@ function updateVoiceWarning() {
 }
 if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = updateVoiceWarning;
 let speaking = false;
+let speakGen140=0;
+function stopSpeaking140(){ speakGen140++; speaking=false; try{speechSynthesis.cancel();}catch(e){} setVoiceUI(""); }
+window.stopSpeaking140=stopSpeaking140;
+function shortForSpeech140(text){ const t=String(text||"").trim(); const parts=t.match(/[^.!?]+[.!?]+/g)||[t]; let out=parts.slice(0,2).join(" ").trim(); if(out.length>220) out=out.slice(0,220).trim(); return out||t.slice(0,220); }
 function speak(text, onDone, force) {
-  /* Manglish is spoken via Malayalam script; other languages as written. */
-  const clean = lang() === "manglish" ? manglishToMalayalam(text) : cleanForSpeech(text);
+  const gen=++speakGen140;
+  const shortText=shortForSpeech140(text);
+  const clean = lang() === "manglish" ? manglishToMalayalam(shortText) : cleanForSpeech(shortText);
   if ((!force && !S.settings.voiceOn) || !clean || !("speechSynthesis" in window)) { onDone && onDone(); return; }
   if (!updateVoiceWarning()) {
-    /* no fake English fallback for Malayalam/Hindi/Tamil/Manglish */
     if (!voiceWarned) { voiceWarned = true; toast(t("voiceNone", { voice: LANG_META[lang()].voiceName })); }
-    onDone && onDone(); return;
+    /* still try device default voice instead of staying silent */
   }
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(clean);
@@ -1010,7 +1016,7 @@ function speak(text, onDone, force) {
   u.rate = Number(S.settings.speed) || 1;
   speaking = true; setVoiceUI(t("speaking"));
   let done = false;
-  u.onend = u.onerror = () => { if (done) return; done = true; speaking = false; setVoiceUI(""); onDone && onDone(); };
+  u.onend = u.onerror = () => { if (done || gen!==speakGen140) return; done = true; speaking = false; setVoiceUI(""); onDone && onDone(); }; setTimeout(()=>{if(!done&&gen===speakGen140){done=true;speaking=false;setVoiceUI("");try{speechSynthesis.cancel();}catch(e){} onDone&&onDone();}},20000);
   speechSynthesis.speak(u);
 }
 let geminiLabel = "Online";
@@ -1023,6 +1029,8 @@ function setVoiceUI(status) {
 /* ---------- XP / levels (hard rules) ---------- */
 function levelOf(xp = S.xp) { let cur = LEVELS[0]; for (const l of LEVELS) if (xp >= l.xp) cur = l; return cur; }
 function addXP(amount, category) {
+  if (S.xpDay.date !== effToday()) S.xpDay = { date: effToday(), chat: 0, care: 0, game: 0, msgs: [] };
+  if (S.daily.date !== effToday()) S.daily = { date: effToday(), counts: { food: 0, water: 0, play: 0, talk: 0 }, claimed: [] };
   const caps = { chat: 10, care: 30, game: 45 };
   if (category && caps[category] !== undefined) {
     if (S.xpDay[category] >= caps[category]) return 0;
@@ -1264,7 +1272,7 @@ const CARE = {
   water: { meter: "hunger", amt: 12, say: "careSayWater", xp: 2 },
   sleep: { meter: "energy", amt: 45, say: "careSaySleep", xp: 4 },
   bath: { meter: "cleanliness", amt: 50, say: "careSayBath", xp: 4 },
-  play: { meter: "happiness", amt: 35, say: "careSayPlay", xp: 4 },
+  play: { meter: "happiness", amt: 35, say: "careSayPlay", xp: 0 },
   talk: { meter: "happiness", amt: 18, say: "careSayTalk", xp: 2 },
 };
 $$(".care").forEach((b) => b.onclick = () => careAction(b.dataset.care));
@@ -1280,6 +1288,7 @@ function careAction(kind) {
   S.cooldowns[kind] = now; hintReady = true; addXP(c.xp, "care");
   save(); renderMeters(); renderMissions(); speak(t(c.say));
   if (kind === "talk") show("chat");
+  if (kind === "play") { toast(say120("Win every game once to get XP.","Ella games-um one time jayichaal XP kittum.")); const ga=$("#gameArea"); if(ga) ga.scrollIntoView({behavior:"smooth"}); }
 }
 let hintReady = false, hintTimerStart = 0;
 $("#hintBtn").onclick = () => {
@@ -1352,23 +1361,23 @@ function renderGameChancesBase110() {
   const el = $("#gameChances"); if (!el) return;
   el.textContent = ["memory", "guess", "reaction"].map((n) => {
     const left = Math.max(0, 3 - gameWinsToday(n));
-    return t("gameChances", { name: gameLabel134(n), left });
+    return say120("Win every game once to get XP.","Ella games-um one time jayichaal XP kittum.");
   }).join(" · ");
 }
 function gameWinBase110(name) {
   S.gamesWon++; S.counts.play++;
   if (S.daily.counts.play !== undefined) S.daily.counts.play++;
-  const wins = gameWinsToday(name);
-  const xpTable = [15, 10, 5];
-  if (wins < 3) {
-    S.gameWins[name] = { date: effToday(), count: wins + 1 };
-    addXP(xpTable[wins], "game");
-    toast(say134("Game XP: +" + xpTable[wins] + ". " + (2 - wins) + " XP chances left today.",
-      "Game XP: +" + xpTable[wins] + ". Innu " + (2 - wins) + " XP chances baaki undu.",
-      "ഗെയിം XP: +" + xpTable[wins] + ". ഇന്ന് " + (2 - wins) + " XP അവസരങ്ങൾ ബാക്കിയുണ്ട്."));
-  } else toast(say134("Today's XP chances for this game are over. Play again tomorrow.",
-      "Innu ee game-inu XP chances kazhinju. Naale veendum kalikkam.",
-      "ഇന്ന് ഈ ഗെയിമിന് XP അവസരങ്ങൾ കഴിഞ്ഞു. നാളെ വീണ്ടും കളിക്കാം."));
+  if (!S.playSet140 || S.playSet140.date !== effToday()) S.playSet140 = { date: effToday(), won: [] };
+  if (!S.playSet140.won.includes(name)) S.playSet140.won.push(name);
+  const total = 6, got = S.playSet140.won.length;
+  if (got >= total && !S.playSet140.paid) {
+    S.playSet140.paid = true;
+    const paid = addXP(30, "game");
+    toast(say120("All games won once! +" + paid + " XP", "Ella games-um jayichu! +" + paid + " XP"));
+  } else {
+    toast(say120("Good! " + got + "/" + total + " games. Win all once for XP.",
+      "Kollam! " + got + "/" + total + " games. Ellaam jayichaal XP kittum."));
+  }
   save(); renderXP(); renderMissions(); renderGameChances(); speak(t("gameWonSay"));
 }
 $$(".game-open").forEach((b) => b.onclick = () => startGame(b.dataset.game));
@@ -1393,7 +1402,7 @@ function startGameBase110(kind) {
         } else setTimeout(() => {
           [a, b].forEach((c) => { c.textContent = "?"; c.classList.remove("open"); });
           open = []; lock = false;
-        }, 750);
+        }, 1100);
       }
     });
   }
@@ -1625,6 +1634,7 @@ function autoFillProfile(m) {
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 async function handleCommandBase110(raw) {
+  { const _dr=dateReply140(String(raw||"").toLowerCase()); if(_dr && /(date|ethu day|innathe)/.test(String(raw).toLowerCase())) return _dr; }
   const m = normalizeTranscript(raw);
   const wakeCmd = parseWakeCommand(raw) || parseWakeCommand(m);
   if (wakeCmd) {
@@ -1691,7 +1701,7 @@ async function handleCommandBase110(raw) {
   if (/fan off/.test(m)) { S.home.fan = false; save(); return "Fan off aakki."; }
   if (/(time|samayam) entha/.test(m) || /what.*time|समय|நேரம்|സമയം/.test(String(raw).toLowerCase())) return t("timeNow", { time: nowTime() });
   if (/email/.test(m) && /(draft|ezhuthu|make|undakku)/.test(m)) { openEmailDraft(); return t("draftOpened"); }
-  if (/email|inbox/.test(m)) { openEmail(); return t("inboxOpened"); }
+  if (/email|inbox/.test(m)) { return say120("Email is coming soon. I can make a draft for you.","Email coming soon aanu. Draft undaakkan paranjaal undaakkam."); }
   if (/reminder/.test(m)) { openReminders(); return t("remindersOpened"); }
   if ((x = m.match(/weather(?: in| at)? ([a-z ]+)?/)) && /weather|kaalavastha/.test(m)) {
     const city = (x[1] || S.profile.place || "Kozhikode").trim();
@@ -1723,7 +1733,7 @@ async function handleCommandBase110(raw) {
   if (/creator|undakkiyath|srishtichath/.test(m)) return "Enne undakkiyathu Aabith aanu. Aabith aanu ente creator, eppozhum.";
   if (/bored|maduthu/.test(m)) return "Bored aano? Offline mode-il oru game kalikkam, allenkil joke parayam.";
   if (/tired|kshenam|thalarnnu/.test(m)) return "Kshenam aano? Kurachu vellam kudichu rest edukku. Njan ivide undu.";
-  if (/food (tharu|kodukku)|vishakkunnu/.test(m)) { careAction("food"); return "Food kazhichu, nanni."; }
+  if (/give food|food (tharu|kodukku|please)|vishakkunnu|feed me/.test(m)) { careAction("food"); return "Food kazhichu, nanni."; }
   return null;
 }
 async function weatherText(city) {
@@ -1749,7 +1759,7 @@ async function wikiText(topic) {
   } catch { return t("wikiNet"); }
 }
 
-/* ---------- Gemini status + user's own API key (v1.3.5) ----------
+/* ---------- Gemini status + user's own API key (v1.4.0) ----------
    Key lives ONLY in this device/browser localStorage under its own
    entry (not in state S, so backup export never contains it) and is
    sent only to Google Gemini. Never log or display the full key. */
@@ -1892,7 +1902,7 @@ function onAttach(file, input) {
     setTimeout(() => { const r = t("attachHonest"); pushMsg("zella", r); speak(r); }, 600);
   });
   else if (/\.txt$/i.test(file.name) && file.size < 200000) {
-    file.text().then((txt) => {
+    if (file.size > 5000000) { toast(t("restoreBad")); return; } file.text().then((txt) => {
       pushMsg("user", "File: " + file.name);
       setTimeout(() => pushMsg("zella", txt.slice(0, 600) || t("fileHonest", { name: file.name })), 500);
     }).catch(() => toast(t("fileHonest", { name: file.name })));
@@ -1990,7 +2000,7 @@ function startListening(autoSend) {
     if (autoSend) sendMessage(text);
   });
 }
-$("#micBtn").onclick = () => {
+$("#micBtn").onclick = () => { stopSpeaking140();
   /* chat mic records a voice message inside the chat (speech-to-text bubble + reply) */
   const btn = $("#micBtn"); btn.classList.add("recording"); toast(t("listening"));
   listenOnce((text) => {
@@ -2001,17 +2011,17 @@ $("#micBtn").onclick = () => {
     onInterim: (shown) => { $("#msgInput").value = shown; } });
 };
 $("#liveVoiceBtn").onclick = () => { show("voice"); if (!liveLoop) $("#liveBtn").click(); };
-$("#voiceMic").onclick = () => startListening(false);
+$("#voiceMic").onclick = () => { stopSpeaking140(); startListening(false); };
 $("#voiceSend").onclick = () => { const v = $("#voiceText").value; $("#voiceText").value = ""; show("chat"); sendMessage(v); };
 function syncLiveBtn() { $("#liveBtn").innerHTML = icon(liveLoop ? "stop" : "repeat") + t(liveLoop ? "liveStop" : "liveLoop"); }
 $("#liveBtn").onclick = () => {
   liveLoop = !liveLoop; syncLiveBtn();
   if (liveLoop) { speak(t("liveStarted"), () => liveLoop && startListening(true)); }
-  else { speechSynthesis.cancel(); recognizer && recognizer.stop(); }
+  else { stopSpeaking140(); try{recognizer && recognizer.stop();}catch(e){} }
 };
 $("#stopVoiceBtn").onclick = () => {
-  liveLoop = false; syncLiveBtn();
-  speechSynthesis.cancel(); recognizer && recognizer.stop(); setVoiceUI("");
+  liveLoop = false; syncLiveBtn(); stopSpeaking140();
+  try{recognizer && recognizer.stop();}catch(e){}
 };
 function syncVoiceControls() {
   $("#voiceSelect").value = S.settings.voice; $("#setVoiceSelect").value = S.settings.voice;
@@ -2070,42 +2080,7 @@ $("#geminiTestBtn").onclick = async () => {
 };
 
 /* call / video mock */
-function callScreen(video) {
-  const started = Date.now();
-  openModal(video ? "Video Call" : "Voice Call", `<div style="text-align:center">
-    <div class="call-stage">
-      <img class="avatar-lg skin-avatar" src="${avatarSrc()}" alt="Neelu">
-      ${video ? `<video class="call-pip" id="callVideo" autoplay playsinline muted></video>` : ""}
-    </div>
-    <h3>Neelu</h3><p class="muted" id="callTime">00:00</p>
-    <p id="callCaption" class="call-caption muted">...</p>
-    <div class="row"><button class="btn primary" id="callTalk">${icon("mic")}${t("listen")}</button>
-    <button class="btn soft danger" id="callEnd">End Call</button></div></div>`);
-  applySkin();
-  const tick = setInterval(() => {
-    const el = $("#callTime"); if (!el) { clearInterval(tick); return; }
-    const sec = Math.floor((Date.now() - started) / 1000);
-    el.textContent = String(Math.floor(sec / 60)).padStart(2, "0") + ":" + String(sec % 60).padStart(2, "0");
-  }, 500);
-  if (video && navigator.mediaDevices) {
-    navigator.mediaDevices.getUserMedia({ video: true })
-      .then((st) => { camStream = st; const v = $("#callVideo"); if (v) v.srcObject = st; })
-      .catch(() => { const c = $("#callCaption"); if (c) c.textContent = t("nativeUnavailable"); });
-  }
-  const greet = brain().hi; $("#callCaption").textContent = "Neelu: " + greet; speak(greet);
-  $("#callTalk").onclick = () => listenOnce(async (text) => {
-    if (!text) return;
-    $("#callCaption").textContent = userName() + ": " + text;
-    let reply = await handleCommand(text);
-    if (reply && typeof reply === "object") reply = reply.text;
-    if (!reply) reply = variedFallback110();
-    const cap = $("#callCaption"); if (cap) cap.textContent = "Neelu: " + reply;
-    speak(reply);
-  }, null, { continuous: true, maxMs: 15000 });
-  $("#callEnd").onclick = () => { clearInterval(tick); speechSynthesis.cancel(); closeModal(); toast(t("callEnded")); };
-}
-$("#callBtn").onclick = () => callScreen(false);
-$("#videoBtn").onclick = () => callScreen(true);
+/* Call and Video Call removed in v1.4.0 */
 
 /* floating avatar: drag + tap greet */
 (function () {
@@ -2728,12 +2703,8 @@ window.onFingerprintSuccess = function () {
   const el = $("#fingerprintToggle"); if (el) el.checked = true;
 };
 window.onFingerprintFail = function () {
-  S.loggedIn = false; S.settings.fingerprint = false; save(); show("login");
-  const fpEl = $("#fingerprintToggle"); if (fpEl) fpEl.checked = false;
-  const msg = "Nee " + loginName110() + " allalo, nee aara?";
-  openModal(msg, `<p style="color:#d32f2f;font-weight:700">${esc(msg)}</p>
-     <button class="btn primary" onclick="closeModal()">${esc(t("close"))}</button>`);
-  speak(msg);
+  const msg = say120("Fingerprint did not match. Try again or use PIN.","Fingerprint match aayilla. Veendum try cheyyu, allenkil PIN use cheyyu.");
+  toast(msg);
 };
 window.onFloatingChanged = function (on) {
   S.settings.overlay = !!on; save();
@@ -3033,10 +3004,7 @@ async function checkUpdate110(outEl) {
     const d = await r.json();
     const latest = String(d.tag_name || "").replace(/^v/i, "");
     if (latest && compareVersion110(latest, APP_VERSION) > 0) {
-      const asset = (d.assets || []).find((a) => /\.apk$/i.test(a.name)) || (d.assets || [])[0];
-      const url = (asset && asset.browser_download_url) || d.html_url;
-      if (out) out.innerHTML = esc(t("updateNew", { v: latest })) +
-        ` <a class="btn primary small-btn" href="${esc(url)}" target="_blank" rel="noopener">${esc(t("updateDownload"))}</a>`;
+      if (out) out.textContent = t("updateNew", { v: latest }) + " " + say120("Refresh this page to get it.","Page refresh cheythaal kittum.");
     } else if (out) out.textContent = t("updateLatest", { v: APP_VERSION });
   } catch { if (out) out.textContent = t("updateOffline"); }
 }
@@ -3260,7 +3228,7 @@ const FEATURE_LEVEL_120 = { brain: 2, reactions: 2, roleplay: 2, floatingSpeech:
   health: 3, musicLibrary: 3, personality: 4, liveFull: 4 };
 const UNLOCKS_120 = {
   1: "Chat, care, basic games, Commands, app controls",
-  2: "Brain of Neelu, emoji reactions",
+  2: "Memory, emoji reactions",
   3: "Floating avatar speech, care alerts",
   4: "Personality sliders, full Live Neelu",
 };
@@ -3892,7 +3860,7 @@ function renderMessages() {
     <div class="msg ${m.role}" data-mi="${i}">
       ${m.quote ? `<span class="msg-quote">${esc(m.quote)}</span>` : ""}
       ${m.voice ? `<span class="msg-voice">${icon("mic")}${esc(t("voiceMessage"))}</span>` : ""}
-      ${m.img ? `<img src="${m.img}" alt="">` : `<span class="msg-text">${esc(m.text)}</span>`}
+      ${m.img && /^data:image\//.test(m.img) ? `<img src="${esc(m.img)}" alt="">` : `<span class="msg-text">${esc(m.text)}</span>`}
       ${m.reactions && m.reactions.length ? `<span class="msg-reactions">${m.reactions.map((r) => `<span>${esc(r)}</span>`).join("")}</span>` : ""}
       ${m.role === "zella" && m.text ? `<span class="msg-actions">
         <button class="msg-copy" data-mi="${i}">${icon("file")}${esc(t("copyWord"))}</button>
@@ -3934,19 +3902,20 @@ function bindMsgActions120() {
   $$("#messages .msg").forEach((el) => {
     let startX = null, longTimer = null;
     el.addEventListener("pointerdown", (e) => {
-      startX = e.clientX;
+      startX = e.clientX; el._sy140 = e.clientY; el.style.transition="none";
       longTimer = setTimeout(() => openReactionPicker120(+el.dataset.mi), 600);
     });
     el.addEventListener("pointermove", (e) => {
       if (startX === null) return;
       const dx = e.clientX - startX;
+      if (Math.abs(e.clientY - (el._sy140||e.clientY)) > Math.abs(dx)) { el.style.transform=""; return; }
       if (Math.abs(dx) > 12) clearTimeout(longTimer);
       el.style.transform = dx > 0 ? `translateX(${Math.min(dx, 70)}px)` : "";
     });
     const end = (e) => {
       clearTimeout(longTimer);
       const dx = startX === null ? 0 : e.clientX - startX;
-      el.style.transform = ""; startX = null;
+      el.style.transition="transform .2s"; el.style.transform = ""; startX = null;
       if (dx > 60) {
         const m = activeChat().msgs[+el.dataset.mi];
         if (m && m.text) setQuote120(m.text);
@@ -4128,6 +4097,7 @@ function languageGate110(raw) {
   const ask = SWITCH_ASK_110[det.lang];
   return { text: ask.q, langSwitch: det.lang };
 }
+function dateReply140(m){ if(/(date|day|divasam|innu ethu|today)/.test(m)){ const d=new Date(); return say120("Today is "+d.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"})+".","Innu "+d.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"})+" aanu."); } return null; }
 function variedFallback110() {
   const b = BRAIN2_110[lang()] || BRAIN2_110.manglish;
   fallbackIdx110 = (fallbackIdx110 + 1 + (window.__retrySeed120 ? 1 : 0)) % b.fallbacks.length;
@@ -4432,13 +4402,16 @@ async function handleCommand(raw) {
 /* ---------- Games: levels + 3 new games, shared XP caps ---------- */
 const GAME_NAMES_120 = ["memory", "guess", "reaction", "wordchain", "movieguess", "numpuzzle"];
 function renderGameChances() {
-  if (!window.__v120ready) { renderGameChancesBase110(); return; }
   const el = $("#gameChances"); if (!el) return;
-  el.textContent = GAME_NAMES_120.map((n) =>
-    t("gameChances", { name: gameLabel134(n), left: Math.max(0, 3 - gameWinsToday(n)) })).join(" · ");
+  const won = (S.playSet140 && S.playSet140.date === effToday()) ? S.playSet140.won.length : 0;
+  el.textContent = say120("Win every game once to get XP. " + won + "/6 done.",
+    "Ella games-um one time jayichaal XP kittum. " + won + "/6 aayi.");
+  const note = $("#gameLevelNote");
+  if (note) note.textContent = say120("Games get harder as Neelu levels up. Now: " + gameLevelWord134(gameLevel120()) + ".",
+    "Neelu level up aavumbol games-um hard aavum. Ippo: " + gameLevelWord134(gameLevel120()) + ".");
 }
 function gameWin(name) { gameWinBase110(name); renderGameChances(); }
-const gameLevel120 = () => (V120().gameLevel || $("#gameLevelSelect")?.value || "medium");
+const gameLevel120 = () => ["easy","medium","hard","hard"][levelOf().lv-1] || "easy";
 function startGame(kind) {
   const area = $("#gameArea"); if (!area) return;
   delete area.dataset.won; renderGameChances();
@@ -4468,7 +4441,7 @@ function startGame(kind) {
         } else setTimeout(() => {
           [a, b].forEach((c) => { c.textContent = "?"; c.classList.remove("open"); });
           open = []; lock = false;
-        }, 750);
+        }, 1100);
       }
     });
     return;
@@ -4482,8 +4455,9 @@ function startGame(kind) {
       <button class="btn primary" id="guessBtn">${t("check")}</button></div><p id="guessMsg"></p>`;
     $("#guessBtn").onclick = () => {
       if (done) return;
-      const val = +$("#guessIn").value; tries++;
-      if (!val) { $("#guessMsg").textContent = t("enterNumber"); return; }
+      const val = +$("#guessIn").value;
+      if (!val || val < 1 || val > max) { $("#guessMsg").textContent = say120("Type a number from 1 to " + max + ".", "1 muthal " + max + " vare number adikku."); return; }
+      tries++;
       if (val === target) { done = true; win("guess", t("correctTries", { n: tries })); }
       else $("#guessMsg").textContent = val < target ? t("higher") : t("lower");
     };
@@ -4491,7 +4465,7 @@ function startGame(kind) {
   }
   if (kind === "reaction") {
     const need = { easy: 650, medium: 500, hard: 380 }[level];
-    area.innerHTML = `<div id="reactionBox">${t("reactionReady")} (${gameLevelWord134(level)}: &lt; ${need} ms)</div>`;
+    area.innerHTML = `<div id="reactionBox">${say120("Ready? Tap when it turns green, as fast as you can!","Ready aano? Screen green aakumbol vegam tap cheyyu!")}</div>`;
     const box = $("#reactionBox"); let state = "idle", start = 0, timer;
     box.onclick = () => {
       if (state === "idle") {
@@ -4504,7 +4478,7 @@ function startGame(kind) {
         const ms = Math.round(performance.now() - start); state = "idle"; box.style.background = "#888";
         box.textContent = ms + " ms";
         if (ms < need) win("reaction", ms + " ms — " + t("won"));
-        else box.textContent += t("reactionNeed");
+        else box.textContent = say120("Too slow. Try again, faster!","Kurachu slow aayi. Veendum try cheyyu, vegam!");
       }
     };
     return;
@@ -4528,7 +4502,7 @@ function startGame(kind) {
         <button class="btn primary" id="wcBtn">${t("check")}</button></div>`;
       $("#wcBtn").onclick = () => {
         const w = $("#wcIn").value.trim().toLowerCase().replace(/[^a-z]/g, "");
-        if (!w || w[0] !== current.slice(-1)) { draw(say120("That word must start with " + current.slice(-1).toUpperCase() + ".", "Aa vakku " + current.slice(-1).toUpperCase() + " kondu thudanganam.")); return; }
+        if (!w || w.length < 3 || w[0] !== current.slice(-1)) { draw(say120("That word must start with " + current.slice(-1).toUpperCase() + ".", "Aa vakku " + current.slice(-1).toUpperCase() + " kondu thudanganam.")); return; }
         if (used.has(w)) { draw(say120("Already used. Try another word.", "Athu already use cheythu. Vere vakku try cheyyu.")); return; }
         used.add(w); score++;
         if (score >= target) { area.innerHTML = `<p><b>Neelu: ${esc(w)}</b></p>`; win("wordchain"); return; }
@@ -4548,6 +4522,10 @@ function startGame(kind) {
       { title: "manjummel boys", clues: ["Friendship-um survival-um.", "Oru guha-yil pettupoya koottukar.", "Theatre-il kaanenda cinema."] },
       { title: "kumbalangi nights", clues: ["Family-um emotion-um.", "Sreenath Bhasi, Soubin, Fahadh.", "Kumbalangi enna sthalam."] },
       { title: "aavesham", clues: ["Full energy, comedy.", "Fahadh-inte mass performance.", "Ranga annan!"] },
+      { title: "drishyam", clues: ["Family-um suspense-um.", "Georgekutty.", "Mohanlal mass cinema."] },
+      { title: "jailer", clues: ["Rajinikanth mass.", "Tiger Muthuvel Pandian.", "Full style cinema."] },
+      { title: "leo", clues: ["Vijay cinema.", "Coffee shop owner.", "Lokesh universe."] },
+      { title: "vikram", clues: ["Kamal Haasan.", "Agent cinema.", "Lokesh universe."] },
     ];
     const movie = pick(movies);
     const clueCount = { easy: 3, medium: 2, hard: 1 }[level];
@@ -4561,9 +4539,10 @@ function startGame(kind) {
         <button class="btn primary" id="mgBtn">${t("check")}</button>
         ${shown < 3 ? `<button class="btn soft" id="mgClue">Clue</button>` : ""}</div>`;
       $("#mgBtn").onclick = () => {
-        const guess = $("#mgIn").value.trim().toLowerCase().replace(/\s+/g, " ");
+        const norm = (x) => x.trim().toLowerCase().replace(/[^a-z0-9]/g, "");
+        const guess = norm($("#mgIn").value);
         tries++;
-        if (guess === movie.title || movie.title.includes(guess) && guess.length > 4) {
+        if (guess && guess === norm(movie.title)) {
           area.innerHTML = `<p><b>${esc(cap(movie.title))}</b></p>`; win("movieguess");
         } else draw(say120("Not that one. Try again.", "Athalla. Veendum try cheyyu."));
       };
@@ -4575,9 +4554,9 @@ function startGame(kind) {
   }
   if (kind === "numpuzzle") {
     const puzzles = {
-      easy: [[2, 4, 6, 8, 10], [5, 10, 15, 20, 25], [1, 3, 5, 7, 9]],
-      medium: [[3, 6, 12, 24, 48], [1, 4, 9, 16, 25], [2, 3, 5, 8, 13]],
-      hard: [[1, 8, 27, 64, 125], [2, 6, 12, 20, 30], [1, 2, 6, 24, 120]],
+      easy: [[2, 4, 6, 8, 10], [5, 10, 15, 20, 25], [1, 3, 5, 7, 9], [10, 20, 30, 40, 50], [3, 5, 7, 9, 11], [100, 90, 80, 70, 60]],
+      medium: [[3, 6, 12, 24, 48], [1, 4, 9, 16, 25], [2, 3, 5, 8, 13], [2, 5, 10, 17, 26], [64, 32, 16, 8, 4], [1, 3, 6, 10, 15]],
+      hard: [[1, 8, 27, 64, 125], [2, 6, 12, 20, 30], [1, 2, 6, 24, 120], [3, 9, 27, 81, 243], [2, 3, 7, 25, 121]],
     }[level];
     const seq = pick(puzzles), answer = seq[4];
     area.innerHTML = `<p class="muted">${esc(say120("Number Puzzle (" + gameLevelWord134(level) + "): what comes next?",
@@ -4729,7 +4708,7 @@ function explainScreen110() {
     msg = help + " " + mood120().label + ".";
   }
   if (levelOf().lv < FEATURE_LEVEL_120.floatingSpeech)
-    msg += " " + say120("(Floating speech unlocks at Lv.3.)", "(Floating speech Lv.3-il unlock aavum.)");
+    msg += " " + say120("(Neelu will talk more as she levels up.)", "(Floating speech Lv.3-il unlock aavum.)");
   floatBubble120(msg, true);
 }
 /* ---------- Commands panel (v1.2 additions) ---------- */
@@ -4889,7 +4868,7 @@ window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
   FEATURE_LEVEL_120, UNLOCKS_120, wordOfDay120, expenseSummary120,
 });
 /*BACKUP-CRYPTO-START*/
-/* Password backup crypto (v1.3.5): PBKDF2-HMAC-SHA256 + AES-256-GCM.
+/* Password backup crypto (v1.4.0): PBKDF2-HMAC-SHA256 + AES-256-GCM.
    Uses WebCrypto subtle where available (https web/PWA). Android WebView
    loads file:///android_asset/, where subtle may be missing, so a pure-JS
    implementation of the same format is included as fallback — a backup
@@ -5104,7 +5083,7 @@ async function encryptBackup134(plainText, password, forceFallback) {
     const key = z134Pbkdf2(password, salt, Z134_ITER, 32);
     cipher = z134AesGcm(key, iv, data, aad, false);
   }
-  return { app: "NEELU", format: "zella-backup", version: "1.3.5",
+  return { app: "NEELU", format: "zella-backup", version: "1.4.0",
     encrypted: true, alg: "AES-256-GCM", kdf: "PBKDF2-HMAC-SHA256",
     iterations: Z134_ITER, salt: saltB64, iv: ivB64,
     exportedAt: new Date().toISOString(), data: z134B64(cipher) };
@@ -5130,7 +5109,7 @@ async function decryptBackup134(file, password, forceFallback) {
 }
 /*BACKUP-CRYPTO-END*/
 
-/* ================= v1.3.5 module =================
+/* ================= v1.4.0 module =================
    Chat overlap fix is in style.css (#messages children never shrink).
    Here: floating avatar position/bubble, keyboard handling, Online Mode
    API prompt, wake popup close/auto-hide, password backup, PWA register.
@@ -5311,8 +5290,8 @@ function openBackupExport134() {
   $("#backupDoExport134").onclick = async () => {
     const pw = $("#backupPw134").value, pw2 = $("#backupPw2_134").value;
     const err = $("#backupPwErr134"), btn = $("#backupDoExport134");
-    if (!pw || pw.length < 4) { err.textContent = say134(
-      "Password must be at least 4 characters.", "Password kuranjathu 4 characters venam.",
+    if (!pw || pw.length < 8) { err.textContent = say134(
+      "Password must be at least 8 characters.", "Password kuranjathu 8 characters venam.",
       "പാസ്‌വേഡിന് കുറഞ്ഞത് 4 അക്ഷരങ്ങൾ വേണം."); return; }
     if (pw !== pw2) { err.textContent = say134(
       "Passwords do not match.", "Passwords match aakunnilla.", "പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല."); return; }
@@ -5330,23 +5309,54 @@ function openBackupExport134() {
   };
   setTimeout(() => { const i = $("#backupPw134"); if (i) i.focus(); }, 80);
 }
+function sanitizeState140(state) {
+  const cleanStr = (v, n) => typeof v === "string" ? v.slice(0, n || 500) : "";
+  const cleanNum = (v, lo, hi, d) => { const n = Number(v); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d; };
+  const out = structuredClone(DEFAULT);
+  out.profile = { name: cleanStr(state.profile?.name, 60), phone: cleanStr(state.profile?.phone, 15).replace(/[^0-9+]/g, ""),
+    place: cleanStr(state.profile?.place, 60), age: cleanStr(state.profile?.age, 10), hobby: cleanStr(state.profile?.hobby, 80) };
+  out.xp = cleanNum(state.xp, 0, 100000, 0);
+  out.skin = ["classic","pinkbow","star","golden"].includes(state.skin) ? state.skin : "classic";
+  out.theme = state.theme === "light" ? "light" : "dark";
+  out.chatColour = /^#[0-9a-fA-F]{6}$/.test(state.chatColour||"") ? state.chatColour : "#E75480";
+  const imgOk = (v) => typeof v === "string" && /^data:image\/(png|jpeg|jpg|webp);base64,[A-Za-z0-9+/=]+$/.test(v) && v.length < 3000000 ? v : "";
+  out.customAvatar = imgOk(state.customAvatar);
+  out.wallpaper = { data: imgOk(state.wallpaper?.data), blur: cleanNum(state.wallpaper?.blur,0,30,0), opacity: cleanNum(state.wallpaper?.opacity,0,100,100) };
+  const st = state.settings || {};
+  out.settings = { click: !!st.click, float: st.float !== false, musicVol: cleanNum(st.musicVol,0,100,40),
+    voice: ["auto","soft","bright","calm"].includes(st.voice)?st.voice:"auto", speed: cleanNum(st.speed,0.5,2,1),
+    voiceOn: st.voiceOn !== false, lang: ["en","manglish","ml"].includes(st.lang)?st.lang:"manglish",
+    fontSize: ["small","normal","large"].includes(st.fontSize)?st.fontSize:"normal",
+    fingerprint: S.settings.fingerprint, nativeWake: !!st.nativeWake, overlay: !!st.overlay };
+  out.care = { hunger: cleanNum(state.care?.hunger,0,100,70), happiness: cleanNum(state.care?.happiness,0,100,70),
+    energy: cleanNum(state.care?.energy,0,100,80), cleanliness: cleanNum(state.care?.cleanliness,0,100,80), last: Date.now() };
+  out.chats = Array.isArray(state.chats) ? state.chats.slice(0,50).map(c => ({
+    id: cleanNum(c?.id,0,Number.MAX_SAFE_INTEGER,Date.now()), title: cleanStr(c?.title,80) || "New Chat",
+    msgs: Array.isArray(c?.msgs) ? c.msgs.slice(-500).map(m => ({
+      role: m?.role === "user" ? "user" : "zella", text: cleanStr(m?.text,4000),
+      img: imgOk(m?.img), time: cleanStr(m?.time,20),
+      quote: cleanStr(m?.quote,200) || undefined,
+      reactions: Array.isArray(m?.reactions) ? m.reactions.filter(r=>["❤️","😂","😮","😢","👍","🔥"].includes(r)).slice(0,6) : undefined
+    })) : [] })) : [];
+  out.activeChat = out.chats[0]?.id || null;
+  out.facts = {};
+  if (state.facts && typeof state.facts === "object") for (const k of Object.keys(state.facts).slice(0,100))
+    if (/^[a-zA-Z0-9_ -]{1,40}$/.test(k)) out.facts[k] = cleanStr(state.facts[k], 300);
+  out.reminders = Array.isArray(state.reminders) ? state.reminders.slice(0,50).map(r=>({text:cleanStr(r?.text,200),time:cleanStr(r?.time,40)})) : [];
+  out.loggedIn = !!state.loggedIn; out.tutorialDone = !!state.tutorialDone;
+  out.gamesWon = cleanNum(state.gamesWon,0,100000,0); out.tasksDone = cleanNum(state.tasksDone,0,100000,0);
+  return out;
+}
 function restoreState134(state) {
-  if (!state || typeof state !== "object" || !state.profile || !state.settings)
-    throw new Error("bad-backup");
-  delete state.faceDesc; delete state.voiceReg;
-  delete state.geminiKey; delete state.apiKey; delete state.gemini_api_key;
-  if (state.settings) { delete state.settings.security;
-    delete state.settings.apiKey; delete state.settings.geminiKey; }
-  const merged = Object.assign(structuredClone(DEFAULT), state);
-  merged.profile = Object.assign({}, DEFAULT.profile, state.profile);
-  merged.settings = Object.assign({}, DEFAULT.settings, state.settings);
+  if (!state || typeof state !== "object" || Array.isArray(state)) throw new Error("bad-backup");
+  const merged = sanitizeState140(state);
   localStorage.setItem(KEY, JSON.stringify(merged));
   toast(t("restoreDone"));
   setTimeout(() => location.reload(), 900);
 }
 function openBackupImport134(file) {
   if (!file) return;
-  file.text().then((txt) => {
+  if (file.size > 5000000) { toast(t("restoreBad")); return; } file.text().then((txt) => {
     let d;
     try { d = JSON.parse(txt); } catch { toast(t("restoreBad")); return; }
     if (!d || d.app !== "NEELU" && d.app !== "ZELLA") { toast(t("restoreBad")); return; }
@@ -5416,7 +5426,7 @@ window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
   encryptBackup134, decryptBackup134, openOnlineMode134, applyFloatPos134,
 });
 
-/* ================= v1.3.5 module — Neelu rename fixes =================
+/* ================= v1.4.0 module — Neelu rename fixes =================
    1) Floating avatar stays fully inside the app column (never half-clipped
       at the screen edge) and hides while drawer/modal is open.
    2) Toast (incl. +XP) sits at the top, never over the typing box.
@@ -5547,7 +5557,7 @@ function openBackupImport135() {
     const file = fileIn.files && fileIn.files[0];
     if (!file) { state.textContent = say135("No file chosen yet.",
       "File onnum select cheythittilla.", "ഫയൽ ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല."); return; }
-    file.text().then((txt) => {
+    if (file.size > 5000000) { toast(t("restoreBad")); return; } file.text().then((txt) => {
       let d;
       try { d = JSON.parse(txt); } catch { err.textContent = t("restoreBad"); return; }
       if (!d || (d.app !== "NEELU" && d.app !== "ZELLA")) {
@@ -5602,3 +5612,7 @@ function openBackupImport135() {
 window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
   languageGate110, openBackupImport135, clampFloat135,
 });
+
+/* v1.4.0 voice interrupt: tap avatar / typing stops Neelu speaking */
+document.addEventListener("pointerdown",(e)=>{ if(e.target.closest && e.target.closest("#floatAvatar,#voiceAvatar")) stopSpeaking140(); },true);
+document.addEventListener("input",(e)=>{ if(e.target && e.target.id==="msgInput" && speaking) stopSpeaking140(); });
