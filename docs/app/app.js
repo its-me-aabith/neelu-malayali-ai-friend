@@ -3027,7 +3027,7 @@ async function checkUpdate110(outEl) {
   const out = outEl || $("#updateOut");
   if (out) out.textContent = "...";
   try {
-    const r = await fetch("https://api.github.com/repos/its-me-aabith/zella-malayali-ai-friend/releases/latest",
+    const r = await fetch("https://api.github.com/repos/its-me-aabith/neelu-malayali-ai-friend/releases/latest",
       { headers: { Accept: "application/vnd.github+json" } });
     if (!r.ok) throw new Error("http " + r.status);
     const d = await r.json();
@@ -3107,7 +3107,7 @@ function sendFeedback110() {
     "", text, "",
     errors ? "Recent error log:\n" + errors : "Recent error log: none",
   ].join("\n");
-  const url = "https://github.com/its-me-aabith/zella-malayali-ai-friend/issues/new?title=" +
+  const url = "https://github.com/its-me-aabith/neelu-malayali-ai-friend/issues/new?title=" +
     encodeURIComponent("[NEELU " + type + "] " + text.slice(0, 60)) +
     "&body=" + encodeURIComponent(body);
   window.open(url, "_blank"); /* no native openUrl in AndroidBridge; honest web open */

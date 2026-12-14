@@ -12,7 +12,7 @@
 window.ZELLA_WEB = true;
 /* Same APK URL as the main site (docs/script.js APK_URL). */
 window.ZELLA_APK_URL =
-  "https://github.com/its-me-aabith/zella-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
+  "https://github.com/its-me-aabith/neelu-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
 
 (function () {
   var APK_URL = window.ZELLA_APK_URL;

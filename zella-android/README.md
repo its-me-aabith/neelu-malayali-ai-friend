@@ -3,7 +3,7 @@
 Created by Aabith. Version 1.0 · package `com.aabith.zella` · min Android 8.0 (API 26).
 
 Direct APK download from the website — no Play Store:
-https://its-me-aabith.github.io/zella-malayali-ai-friend/
+https://its-me-aabith.github.io/neelu-malayali-ai-friend/
 
 ## What works offline in the APK
 Login, home, care game (food/water/sleep/bath/play/talk), XP/levels, skins,

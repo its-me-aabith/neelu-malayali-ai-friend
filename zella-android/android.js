@@ -6,7 +6,7 @@
 (function () {
   "use strict";
   window.ZELLA_ANDROID = true;
-  var WEBSITE = "https://its-me-aabith.github.io/zella-malayali-ai-friend/";
+  var WEBSITE = "https://its-me-aabith.github.io/neelu-malayali-ai-friend/";
 
   /* ---------- /api/* offline shim ---------- */
   var realFetch = window.fetch ? window.fetch.bind(window) : null;
@@ -349,7 +349,7 @@
         var body = "Rating: " + (rating ? rating + "/5" : "not given") +
           "\n\nFeedback:\n" + (text || "(no text)") +
           "\n\nSent from ZELLA Android app v1.0 (offline APK). Created by Aabith.";
-        var url = "https://github.com/its-me-aabith/zella-malayali-ai-friend/issues/new?title=" +
+        var url = "https://github.com/its-me-aabith/neelu-malayali-ai-friend/issues/new?title=" +
           encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
         window.open(url, "_blank");
       };

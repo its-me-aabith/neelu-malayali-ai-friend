@@ -7,7 +7,7 @@
 const APK_VERSION = "v1.3.5";
 const APK_SIZE = "1.9 MB";
 /* Existing download mechanism kept: direct GitHub Release asset. */
-const APK_URL = "https://github.com/its-me-aabith/zella-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
+const APK_URL = "https://github.com/its-me-aabith/neelu-malayali-ai-friend/releases/download/v1.0.4/ZELLA.apk";
 const I18N = {
  "en": {
   "nav_features": "Features",
@@ -133,7 +133,7 @@ const I18N = {
   "steps": [
    [
     "Open the GitHub repo",
-    "github.com/its-me-aabith/zella-malayali-ai-friend"
+    "github.com/its-me-aabith/neelu-malayali-ai-friend"
    ],
    [
     "Download Neelu",
@@ -469,7 +469,7 @@ const I18N = {
    "wish_fix": "Hehe, it's {part} now. {wish}!",
    "creator": "I was created by Aabith, my creator — AEMP4 visual creator. Instagram: @its.me_aabith_",
    "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. Care for me — food, water, sleep, bath, play, talk — finish missions and win basic games. Cooldowns and daily caps keep it real.",
-   "install": "Download the Android APK {version} ({size}) from this page — uninstall the old app first, allow install from your browser, then install. Or get the web version from GitHub: github.com/its-me-aabith/zella-malayali-ai-friend",
+   "install": "Download the Android APK {version} ({size}) from this page — uninstall the old app first, allow install from your browser, then install. Or get the web version from GitHub: github.com/its-me-aabith/neelu-malayali-ai-friend",
    "voice": "In the real app I talk in a clean female voice — Manglish, Malayalam and English — and I never read emojis aloud. This is only a small demo.",
    "brain": "My Brain of Neelu remembers what you teach me — add, edit, pin or delete facts anytime. It stays on your phone only.",
    "livefriend": "I'm your live friend! If you go quiet I'll check on you, and if I need care I'll tell you myself. Late at night I'll gently ask — aren't you sleeping? Shall we talk or play?",
@@ -603,7 +603,7 @@ const I18N = {
   "steps": [
    [
     "GitHub repo thurakku",
-    "github.com/its-me-aabith/zella-malayali-ai-friend"
+    "github.com/its-me-aabith/neelu-malayali-ai-friend"
    ],
    [
     "Neelu download cheyyu",
@@ -939,7 +939,7 @@ const I18N = {
    "wish_fix": "Hehe, ippo {part} aanu. {wish}!",
    "creator": "Enne undaakkiyathu Aabith aanu, ente creator — AEMP4 visual creator. Instagram: @its.me_aabith_",
    "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. Enne care cheyyu — food, water, sleep, bath, play, talk — missions kazhikku, basic games jayikku. Cooldowns-um daily caps-um athu real aakki nirthum.",
-   "install": "Ee page-il ninnu Android APK {version} ({size}) download cheyyu — aadyam pazhaya app uninstall cheyyu, browser-il ninnu install allow cheyyu, pinne install cheyyu. Allenkil web version GitHub-il ninnu edukkaam: github.com/its-me-aabith/zella-malayali-ai-friend",
+   "install": "Ee page-il ninnu Android APK {version} ({size}) download cheyyu — aadyam pazhaya app uninstall cheyyu, browser-il ninnu install allow cheyyu, pinne install cheyyu. Allenkil web version GitHub-il ninnu edukkaam: github.com/its-me-aabith/neelu-malayali-ai-friend",
    "voice": "Real app-il njan clean female voice-il samsaarikkum — Manglish, Malayalam, English — emojis orikkalum vaayichu kelppikkilla. Ithu cheriya demo mathram aanu.",
    "brain": "Ente Brain of Neelu nee padippikkunnathu orkkum — facts eppozhum add, edit, pin, delete cheyyam. Athu ninte phone-il mathram nilkkum.",
    "livefriend": "Njan ninte live friend aanu! Nee silent aayaal njan ninne check cheyyum, care venamenkil njan thanne parayum. Raathri vaiki njan gently chodikkum — nee urangunille? Samsaarikkam allenkil kalikkam?",
@@ -1073,7 +1073,7 @@ const I18N = {
   "steps": [
    [
     "GitHub റെപ്പോ തുറക്കൂ",
-    "github.com/its-me-aabith/zella-malayali-ai-friend"
+    "github.com/its-me-aabith/neelu-malayali-ai-friend"
    ],
    [
     "Neelu ഡൗൺലോഡ് ചെയ്യൂ",
@@ -1409,7 +1409,7 @@ const I18N = {
    "wish_fix": "ഹെഹെ, ഇപ്പോൾ {part} ആണ്. {wish}!",
    "creator": "എന്നെ ഉണ്ടാക്കിയത് Aabith ആണ്, എന്റെ ക്രിയേറ്റർ — AEMP4 വിഷ്വൽ ക്രിയേറ്റർ. Instagram: @its.me_aabith_",
    "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. എന്നെ പരിചരിക്കൂ — ഭക്ഷണം, വെള്ളം, ഉറക്കം, കുളി, കളി, സംസാരം — മിഷനുകൾ കഴിക്കൂ, ബേസിക് ഗെയിമുകൾ ജയിക്കൂ. കൂൾഡൗണുകളും ഡെയ്ലി ക്യാപ്പുകളും അത് യഥാർത്ഥമാക്കി നിർത്തും.",
-   "install": "ഈ പേജിൽ നിന്ന് Android APK {version} ({size}) ഡൗൺലോഡ് ചെയ്യൂ — ആദ്യം പഴയ ആപ്പ് അൺഇൻസ്റ്റാൾ ചെയ്യൂ, ബ്രൗസറിൽ നിന്ന് ഇൻസ്റ്റാൾ അനുവദിക്കൂ, പിന്നെ ഇൻസ്റ്റാൾ ചെയ്യൂ. അല്ലെങ്കിൽ വെബ് പതിപ്പ് GitHub-ൽ നിന്ന് എടുക്കാം: github.com/its-me-aabith/zella-malayali-ai-friend",
+   "install": "ഈ പേജിൽ നിന്ന് Android APK {version} ({size}) ഡൗൺലോഡ് ചെയ്യൂ — ആദ്യം പഴയ ആപ്പ് അൺഇൻസ്റ്റാൾ ചെയ്യൂ, ബ്രൗസറിൽ നിന്ന് ഇൻസ്റ്റാൾ അനുവദിക്കൂ, പിന്നെ ഇൻസ്റ്റാൾ ചെയ്യൂ. അല്ലെങ്കിൽ വെബ് പതിപ്പ് GitHub-ൽ നിന്ന് എടുക്കാം: github.com/its-me-aabith/neelu-malayali-ai-friend",
    "voice": "യഥാർത്ഥ ആപ്പിൽ ഞാൻ വൃത്തിയുള്ള സ്ത്രീ ശബ്ദത്തിൽ സംസാരിക്കും — മംഗ്ലീഷ്, മലയാളം, ഇംഗ്ലീഷ് — ഇമോജികൾ ഒരിക്കലും വായിച്ചു കേൾപ്പിക്കില്ല. ഇത് ചെറിയ ഡെമോ മാത്രമാണ്.",
    "brain": "എന്റെ Brain of Neelu നീ പഠിപ്പിക്കുന്നത് ഓർക്കും — വസ്തുതകൾ എപ്പോഴും ചേർക്കാം, തിരുത്താം, പിൻ ചെയ്യാം, ഇല്ലാതാക്കാം. അത് നിന്റെ ഫോണിൽ മാത്രം നിൽക്കും.",
    "livefriend": "ഞാൻ നിന്റെ ലൈവ് ഫ്രണ്ട് ആണ്! നീ സൈലന്റ് ആയാൽ ഞാൻ നിന്നെ ചെക്ക് ചെയ്യും, പരിചരണം വേണമെങ്കിൽ ഞാൻ തന്നെ പറയും. രാത്രി വൈകി ഞാൻ സ്നേഹത്തോടെ ചോദിക്കും — നീ ഉറങ്ങുന്നില്ലേ? സംസാരിക്കാം അല്ലെങ്കിൽ കളിക്കാം?",
@@ -1493,7 +1493,7 @@ function buildSuggestionUrl(name, suggestion) {
   const title = "Suggestion from " + who;
   const body = "Name: " + who + "\n\nSuggestion:\n" + text +
     "\n\n---\nSent from the NEELU website suggestions form.";
-  return "https://github.com/its-me-aabith/zella-malayali-ai-friend/issues/new?title=" +
+  return "https://github.com/its-me-aabith/neelu-malayali-ai-friend/issues/new?title=" +
     encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
 }
 if (typeof module !== "undefined" && module.exports)
