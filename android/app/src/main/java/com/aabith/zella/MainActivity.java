@@ -630,7 +630,7 @@ public class MainActivity extends FragmentActivity {
             runOnUiThread(() -> {
                 try {
                     startActivity(new Intent(Intent.ACTION_VIEW,
-                            Uri.parse("https://its-me-aabith.github.io/neelu-malayali-ai-friend/")));
+                            Uri.parse("https://www.instagram.com/its.me_aabith_")));
                 } catch (Exception ignored) { }
             });
         }

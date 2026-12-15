@@ -36,7 +36,7 @@ function applyGraphics(level) {
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const KEY = "zella2_state";
-const APP_VERSION = "1.3.5";
+const APP_VERSION = "1.5.0";
 const avatarSrc = () => window.ZELLA_AVATAR || (window.ZELLA_ANDROID ? "static/zella-avatar.jpg" : "/static/zella-avatar.jpg");
 const LEVELS = [
   { lv: 1, name: "New", xp: 0 }, { lv: 2, name: "Friend", xp: 150 },
@@ -299,11 +299,11 @@ clearChat:["Clear Chat","Clear Chat","ചാറ്റ് മായ്ക്ക�
 clearAllData:["Clear All Data","Clear All Data","എല്ലാ ഡാറ്റയും മായ്ക്കൂ","सारा डेटा साफ़ करें","எல்லா தரவையும் அழி"],
 dataNote:["Profile, chat and memory stay only on this device.","Profile, chat, memory ellaam ee device-il mathram.","പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ എല്ലാം ഈ ഉപകരണത്തിൽ മാത്രം.","प्रोफ़ाइल, चैट और यादें केवल इस डिवाइस पर रहती हैं।","சுயவிவரம், சாட், நினைவு எல்லாம் இந்த சாதனத்தில் மட்டுமே."],
 aboutTitle:["Info / Credits / About","Info / Credits / About","വിവരങ്ങൾ / ക്രെഡിറ്റ്സ് / കുറിച്ച്","जानकारी / क्रेडिट / बारे में","தகவல் / கிரெடிட்ஸ் / பற்றி"],
-aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.3.5 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.3.5 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.3.5 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.3.5 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.3.5 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
+aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.5.0 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.5.0 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.5.0 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.5.0 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.5.0 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
 followCreator:["Follow Creator","Follow Creator","സ്രഷ്ടാവിനെ ഫോളോ ചെയ്യൂ","निर्माता को फॉलो करें","உருவாக்கியவரைப் பின்தொடர்"],
 viewLicense:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
 creatorLine:["Creator @its.me_aabith_","Creator @its.me_aabith_","സ്രഷ്ടാവ് @its.me_aabith_","निर्माता @its.me_aabith_","உருவாக்கியவர் @its.me_aabith_"],
-licenseLine:['License: personal use is ok; do not rename / republish / sell; keep the "Created by Aabith" credit. Full text is in the LICENSE file.','License: personal use ok; rename / republish / sell cheyyan paadilla; "Created by Aabith" credit kalayaruthu. Full text LICENSE file-il undu.','ലൈസൻസ്: വ്യക്തിഗത ഉപയോഗം ആകാം; പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല; "Created by Aabith" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം LICENSE ഫയലിൽ ഉണ്ട്.','लाइसेंस: व्यक्तिगत उपयोग ठीक है; नाम बदलना / फिर प्रकाशित करना / बेचना मना है; "Created by Aabith" क्रेडिट न हटाएँ। पूरा पाठ LICENSE फ़ाइल में है।','உரிமம்: தனிப்பட்ட பயன்பாடு சரி; பெயர் மாற்ற / மீண்டும் வெளியிட / விற்கக் கூடாது; "Created by Aabith" கிரெடிட்டை நீக்காதீர்கள். முழு உரை LICENSE கோப்பில் உள்ளது.'],
+licenseLine:['License: personal use is ok; do not rename / republish / sell; keep the "Created by Aabith" credit. Full text is shown in the License section in this app.','License: personal use ok; rename / republish / sell cheyyan paadilla; "Created by Aabith" credit kalayaruthu. Full text LICENSE file-il undu.','ലൈസൻസ്: വ്യക്തിഗത ഉപയോഗം ആകാം; പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല; "Created by Aabith" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം LICENSE ഫയലിൽ ഉണ്ട്.','लाइसेंस: व्यक्तिगत उपयोग ठीक है; नाम बदलना / फिर प्रकाशित करना / बेचना मना है; "Created by Aabith" क्रेडिट न हटाएँ। पूरा पाठ LICENSE फ़ाइल में है।','உரிமம்: தனிப்பட்ட பயன்பாடு சரி; பெயர் மாற்ற / மீண்டும் வெளியிட / விற்கக் கூடாது; "Created by Aabith" கிரெடிட்டை நீக்காதீர்கள். முழு உரை LICENSE கோப்பில் உள்ளது.'],
 chipHi:["Hi","Hi","ഹായ്","हाय","ஹாய்"], chipJoke:["Tell a joke","Joke parayu","തമാശ പറയൂ","चुटकुला सुनाओ","ஜோக் சொல்"],
 chipSong:["Sing a song","Song parayu","പാട്ട് പാടൂ","गाना गाओ","பாட்டு பாடு"],
 chipMotivation:["Motivation","Motivation","പ്രചോദനം","प्रेरणा","ஊக்கம்"],
@@ -395,7 +395,7 @@ voiceMissing:["{voice} voice is not on this device. Install a {voice} ({code}) f
 voiceLabel:["Voice: {name} ({voice})","Voice: {name} (Malayalam)","ശബ്ദം: {name} ({voice})","आवाज़: {name} ({voice})","குரல்: {name} ({voice})"],
 voiceNone:["Voice: no {voice} voice","Voice: Malayalam voice illa","ശബ്ദം: {voice} ശബ്ദം ഇല്ല","आवाज़: {voice} आवाज़ नहीं","குரல்: {voice} குரல் இல்லை"],
 licenseTitle:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
-licenseBody:["NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. You may use NEELU for your own personal, non-commercial use. You may not rename, rebrand, republish, redistribute or sell it, and you must keep the \"Created by Aabith\" credit. Full text: LICENSE file in the app folder.","NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. Personal, non-commercial use ok aanu. Rename, rebrand, republish, redistribute, sell cheyyan paadilla. \"Created by Aabith\" credit kalayaruthu. Full text: app folder-ile LICENSE file.","NEELU — മലയാളി AI സുഹൃത്ത്. പകർപ്പവകാശം (c) 2026 ആബിത്. വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം ആകാം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. \"Created by Aabith\" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം: ആപ്പ് ഫോൾഡറിലെ LICENSE ഫയൽ.","NEELU — मलयाली AI मित्र। कॉपीराइट (c) 2026 आबिथ। व्यक्तिगत, गैर-व्यावसायिक उपयोग ठीक है। नाम बदलना, फिर प्रकाशित करना या बेचना मना है। \"Created by Aabith\" क्रेडिट न हटाएँ। पूरा पाठ: ऐप फ़ोल्डर में LICENSE फ़ाइल।","NEELU — மலையாளி AI நண்பர். பதிப்புரிமை (c) 2026 ஆபித். தனிப்பட்ட, வணிகமற்ற பயன்பாடு சரி. பெயர் மாற்ற, மீண்டும் வெளியிட, விற்கக் கூடாது. \"Created by Aabith\" கிரெடிட்டை நீக்காதீர்கள். முழு உரை: ஆப் கோப்புறையில் LICENSE கோப்பு."],
+licenseBody:["NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. You may use NEELU for your own personal, non-commercial use. You may not rename, rebrand, republish, redistribute or sell it, and you must keep the \"Created by Aabith\" credit. Full text is shown in the License section in this app.","NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. Personal, non-commercial use ok aanu. Rename, rebrand, republish, redistribute, sell cheyyan paadilla. \"Created by Aabith\" credit kalayaruthu. Full text: app folder-ile LICENSE file.","NEELU — മലയാളി AI സുഹൃത്ത്. പകർപ്പവകാശം (c) 2026 ആബിത്. വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം ആകാം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. \"Created by Aabith\" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം: ആപ്പ് ഫോൾഡറിലെ LICENSE ഫയൽ.","NEELU — मलयाली AI मित्र। कॉपीराइट (c) 2026 आबिथ। व्यक्तिगत, गैर-व्यावसायिक उपयोग ठीक है। नाम बदलना, फिर प्रकाशित करना या बेचना मना है। \"Created by Aabith\" क्रेडिट न हटाएँ। पूरा पाठ: ऐप फ़ोल्डर में LICENSE फ़ाइल।","NEELU — மலையாளி AI நண்பர். பதிப்புரிமை (c) 2026 ஆபித். தனிப்பட்ட, வணிகமற்ற பயன்பாடு சரி. பெயர் மாற்ற, மீண்டும் வெளியிட, விற்கக் கூடாது. \"Created by Aabith\" கிரெடிட்டை நீக்காதீர்கள். முழு உரை: ஆப் கோப்புறையில் LICENSE கோப்பு."],
 appOpened:["{name} opened.","{name} thurannu.","{name} തുറന്നു.","{name} खुला।","{name} திறக்கப்பட்டது."],
 popupBlocked:["Popup blocked. Allow popups in the browser.","Popup block aayi. Browser-il popup allow cheyyu.","പോപ്പ്അപ്പ് ബ്ലോക്ക് ആയി. ബ്രൗസറിൽ പോപ്പ്അപ്പ് അനുവദിക്കൂ.","पॉपअप ब्लॉक हुआ। ब्राउज़र में पॉपअप अनुमति दें।","பாப்அப் தடுக்கப்பட்டது. உலாவியில் பாப்அப்பை அனுமதிக்கவும்."],
 appClosed:["{name} closed.","{name} close cheythu.","{name} അടച്ചു.","{name} बंद हुआ।","{name} மூடப்பட்டது."],
@@ -462,8 +462,8 @@ suggestionWord:["Suggestion","Suggestion","നിർദ്ദേശം","सु�
 bugWord:["Bug report","Bug report","പിഴവ് റിപ്പോർട്ട്","बग रिपोर्ट","பிழை அறிக்கை"],
 feedbackMsg:["Your message","Ninte message","നിങ്ങളുടെ സന്ദേശം","आपका संदेश","உங்கள் செய்தி"],
 feedbackPh:["Write here...","Ivide ezhuthu...","ഇവിടെ എഴുതൂ...","यहाँ लिखें...","இங்கே எழுதுங்கள்..."],
-feedbackPublic:["This opens a public GitHub issue. Do not write your phone number or private details.","Ithu public GitHub issue aakum. Phone number-o private details-o ezhutharuthu.","ഇത് പൊതു GitHub ഇഷ്യൂ തുറക്കും. ഫോൺ നമ്പറോ സ്വകാര്യ വിവരങ്ങളോ എഴുതരുത്.","यह सार्वजनिक GitHub इश्यू खोलेगा। फ़ोन नंबर या निजी जानकारी न लिखें।","இது பொது GitHub இஷ்யூவைத் திறக்கும். தொலைபேசி எண் அல்லது தனிப்பட்ட விவரங்களை எழுதாதீர்கள்."],
-feedbackSend:["Send Feedback","Feedback ayakkuka","അഭിപ്രായം അയക്കൂ","प्रतिक्रिया भेजें","கருத்து அனுப்பு"],
+feedbackPublic:["Copy copies your feedback on this device — paste it to @its.me_aabith_ on Instagram. Nothing is posted from here.","Copy cheythaal feedback ee device-il copy aakum — Instagram-il @its.me_aabith_-inu paste cheythu ayakkam. Ivide ninnu onnum post aavilla.","Copy അമർത്തിയാൽ അഭിപ്രായം ഈ ഉപകരണത്തിൽ പകർത്തും — Instagram-ൽ @its.me_aabith_-ന് പേസ്റ്റ് ചെയ്ത് അയക്കാം. ഇവിടെ നിന്ന് ഒന്നും പോസ്റ്റ് ആവില്ല.","Copy से आपकी प्रतिक्रिया इस डिवाइस पर कॉपी होगी — Instagram पर @its.me_aabith_ को पेस्ट करके भेजें। यहाँ से कुछ पोस्ट नहीं होगा।","Copy அழுத்தினால் கருத்து இந்த சாதனத்தில் நகலாகும் — Instagram-இல் @its.me_aabith_-க்கு ஒட்டி அனுப்பவும். இங்கிருந்து எதுவும் பதிவாகாது."],
+feedbackSend:["Copy Feedback","Feedback Copy Cheyyu","അഭിപ്രായം പകർത്തൂ","प्रतिक्रिया कॉपी करें","கருத்தை நகலெடு"],
 feedbackEmpty:["Please write a message first.","Aadyam oru message ezhuthu.","ആദ്യം ഒരു സന്ദേശം എഴുതൂ.","पहले संदेश लिखें।","முதலில் செய்தி எழுதுங்கள்."],
 skip:["Skip","Skip","ഒഴിവാക്കൂ","छोड़ें","தவிர்"],
 next:["Next","Next","അടുത്തത്","आगे","அடுத்து"],
@@ -1082,6 +1082,7 @@ let currentScreen = "login";
 function showBase110(name) {
   currentScreen = name;
   document.body.classList.toggle("chat-open", name === "chat");
+  document.body.classList.toggle("profile-open", name === "profile");
   ["login", "home", "offline", "chat", "voice", "image", "profile"].forEach((s) =>
     $("#screen-" + s).classList.toggle("hidden", s !== name));
   const inApp = name !== "login";
@@ -1268,10 +1269,11 @@ const CARE = {
 };
 $$(".care").forEach((b) => b.onclick = () => careAction(b.dataset.care));
 function careAction(kind) {
-  decayCare();
   const c = CARE[kind], now = Date.now();
   const cooled = now - (S.cooldowns[kind] || 0) < 5 * 60 * 1000;
-  if (cooled) { toast(t("cooldown")); renderMeters(); return; }
+  if (cooled) { toast(t("cooldown")); renderMeters(); return false; } /* cooldown: meter/XP unchanged */
+  decayCare();
+  if (S.care[c.meter] >= 100) { toast(say120("Already full — no XP for this now.", "Already full aanu — ippo ithinu XP illa.")); renderMeters(); return false; }
   S.care[c.meter] = Math.min(100, S.care[c.meter] + c.amt);
   if (kind === "food") S.care.happiness = Math.min(100, S.care.happiness + 8);
   S.counts[kind] = (S.counts[kind] || 0) + 1;
@@ -1710,7 +1712,7 @@ async function handleCommandBase110(raw) {
   if (/creator|undakkiyath|srishtichath/.test(m)) return "Enne undakkiyathu Aabith aanu. Aabith aanu ente creator, eppozhum.";
   if (/bored|maduthu/.test(m)) return "Bored aano? Offline mode-il oru game kalikkam, allenkil joke parayam.";
   if (/tired|kshenam|thalarnnu/.test(m)) return "Kshenam aano? Kurachu vellam kudichu rest edukku. Njan ivide undu.";
-  if (/food (tharu|kodukku)|vishakkunnu/.test(m)) { careAction("food"); return "Food kazhichu, nanni."; }
+  if (/food (tharu|kodukku)|vishakkunnu/.test(m)) { return careAction("food")===false ? say120("I just ate. Give me a little time.","Ippo kazhichathe ullu. Kurachu kazhinju thaa.") : say120("Food eaten, thank you.","Food kazhichu, nanni."); }
   return null;
 }
 async function weatherText(city) {
@@ -1864,7 +1866,13 @@ async function sendMessageBase110(text, speakReply = true, displayText = null) {
 }
 $("#sendBtn").onclick = () => { const v = $("#msgInput").value; $("#msgInput").value = ""; sendMessage(v); };
 $("#msgInput").addEventListener("keydown", (e) => { if (e.key === "Enter") $("#sendBtn").click(); });
-$$(".chip").forEach((c) => c.onclick = () => sendMessage(c.textContent));
+$$(".chip").forEach((c) => c.onclick = () => {
+  if (c.disabled) return;
+  const label = (c.dataset.chip ? t(c.dataset.chip) : c.textContent || "").trim();
+  if (!label) return;
+  c.disabled = true; /* rapid taps: one bubble per tap, text snapshotted now */
+  Promise.resolve(sendMessage(label, true, label)).finally(() => { c.disabled = false; });
+});
 
 /* attach + image tab */
 let pendingImage = "";
@@ -2905,8 +2913,6 @@ const COMMANDS_110 = [
   { g: ["Music & Memory", "Music & Memory", "സംഗീതവും ഓർമ്മയും", "संगीत और यादें", "இசை & நினைவு"], items: [
     [["Play music", "Music idu", "സംഗീതം ഇടൂ", "संगीत बजाओ", "இசை போடு"],
      ["Music play", "Music play", "സംഗീതം ഇടൂ", "संगीत बजाओ", "இசை போடு"]],
-    [["Teach Neelu a fact", "Neelu-vine padippikku", "നീലുവിനെ പഠിപ്പിക്കൂ", "नीलू को सिखाओ", "நீலுவுக்குக் கற்றுக்கொடு"],
-     ["Padikku, ente favourite colour pink aanu", "Padikku, ente favourite colour pink aanu", "പഠിക്കൂ, എന്റെ favourite colour pink ആണ്", "Padikku, ente favourite colour pink aanu", "Padikku, ente favourite colour pink aanu"]],
     [["Ask what Neelu remembers", "Neelu orthathu chodikkuka", "നീലു ഓർത്തത് ചോദിക്കൂ", "नीलू को क्या याद है पूछो", "நீலுவுக்கு நினைவிருப்பதைக் கேள்"],
      ["Ente favourite colour entha?", "Ente favourite colour entha?", "എന്റെ favourite colour എന്താ?", "Ente favourite colour entha?", "Ente favourite colour entha?"]],
   ]},
@@ -2988,7 +2994,7 @@ function explainScreenBase110() {
   const tips = {
     hunger: { en: "I am hungry — Food in Offline Mode would help.", manglish: "Enikku vishakkunnu — Offline Mode-il Food thannaal nannayirikkum.", ml: "എനിക്ക് വിശക്കുന്നു — ഓഫ്‌ലൈൻ മോഡിൽ ഭക്ഷണം തന്നാൽ നന്നായിരിക്കും.", hi: "मुझे भूख लगी है — ऑफ़लाइन मोड में खाना मदद करेगा।", ta: "எனக்குப் பசிக்கிறது — ஆஃப்லைன் பயன்முறையில் உணவு உதவும்." },
     claim: { en: "A mission is ready to claim for XP in Offline Mode.", manglish: "Oru mission XP-kku claim cheyyan ready aanu Offline Mode-il.", ml: "ഒരു ദൗത്യം XP-യ്ക്ക് ക്ലെയിം ചെയ്യാൻ തയ്യാറാണ് ഓഫ്‌ലൈൻ മോഡിൽ.", hi: "एक मिशन XP के लिए क्लेम करने को तैयार है ऑफ़लाइन मोड में।", ta: "ஒரு பணி XP-க்கு கிளைம் செய்யத் தயார் ஆஃப்லைன் பயன்முறையில்." },
-    game: { en: "Games give XP three times a day each — Memory, Guess and Reaction in Offline Mode.", manglish: "Games daily 3 pravashyam veetham XP tharum — Memory, Guess, Reaction Offline Mode-il.", ml: "ഗെയിമുകൾ ദിവസവും 3 തവണ വീതം XP തരും — Memory, Guess, Reaction ഓഫ്‌ലൈൻ മോഡിൽ.", hi: "खेल रोज़ तीन बार XP देते हैं — Memory, Guess, Reaction ऑफ़लाइन मोड में।", ta: "விளையாட்டுகள் தினமும் மூன்று முறை XP தரும் — Memory, Guess, Reaction ஆஃப்லைன் பயன்முறையில்." },
+    game: { en: "Games give XP for your first 3 wins each day — games are in Offline Mode.", manglish: "Games daily aadyathe 3 jayangalukku XP tharum — games Offline Mode-il undu.", ml: "ഗെയിമുകൾ ദിവസവും ആദ്യത്തെ 3 ജയങ്ങൾക്ക് XP തരും — ഗെയിമുകൾ ഓഫ്‌ലൈൻ മോഡിൽ ഉണ്ട്.", hi: "खेल रोज़ पहली 3 जीत पर XP देते हैं — खेल ऑफ़लाइन मोड में हैं।", ta: "விளையாட்டுகள் தினமும் முதல் 3 வெற்றிகளுக்கு XP தரும் — விளையாட்டுகள் ஆஃப்லைன் பயன்முறையில் உள்ளன." },
   };
   const claimable = MISSIONS.some((mm) => mm.get() >= mm.target && !S.missionsClaimed.includes(mm.id)) ||
     DAILY.some((mm) => mm.get() >= mm.target && !S.daily.claimed.includes(mm.id));
@@ -3002,29 +3008,13 @@ function explainScreenBase110() {
   speak(msg);
 }
 
-/* ---------- update checker (GitHub releases) ---------- */
-function compareVersion110(a, b) {
-  const pa = String(a).replace(/^v/i, "").split(".").map(Number);
-  const pb = String(b).replace(/^v/i, "").split(".").map(Number);
-  for (let i = 0; i < 3; i++) { const d = (pa[i] || 0) - (pb[i] || 0); if (d) return d; }
-  return 0;
-}
-async function checkUpdate110(outEl) {
+/* ---------- update checker (v1.5.0: no external repo check) ---------- */
+function checkUpdate110(outEl) {
   const out = outEl || $("#updateOut");
-  if (out) out.textContent = "...";
-  try {
-    const r = await fetch("https://api.github.com/repos/its-me-aabith/neelu-malayali-ai-friend/releases/latest",
-      { headers: { Accept: "application/vnd.github+json" } });
-    if (!r.ok) throw new Error("http " + r.status);
-    const d = await r.json();
-    const latest = String(d.tag_name || "").replace(/^v/i, "");
-    if (latest && compareVersion110(latest, APP_VERSION) > 0) {
-      const asset = (d.assets || []).find((a) => /\.apk$/i.test(a.name)) || (d.assets || [])[0];
-      const url = (asset && asset.browser_download_url) || d.html_url;
-      if (out) out.innerHTML = esc(t("updateNew", { v: latest })) +
-        ` <a class="btn primary small-btn" href="${esc(url)}" target="_blank" rel="noopener">${esc(t("updateDownload"))}</a>`;
-    } else if (out) out.textContent = t("updateLatest", { v: APP_VERSION });
-  } catch { if (out) out.textContent = t("updateOffline"); }
+  const msg = t("updateLatest", { v: APP_VERSION }) + " " +
+    say120("Refresh this page to get the newest Neelu.", "Puthiya Neelu kittan page refresh cheyyu.");
+  if (out) out.textContent = msg;
+  toast(msg);
 }
 
 /* ---------- backup / restore ---------- */
@@ -3080,6 +3070,13 @@ function renderStars110() {
     S.feedbackRating = +b.dataset.star; save(); renderStars110();
   });
 }
+function copyFallback150(text, done) {
+  const ta = document.createElement("textarea");
+  ta.value = text; document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); done(); }
+  catch { toast(say120("Copy failed. Long-press the text to copy it.", "Copy pattiyilla. Text long-press cheythu copy cheyyu.")); }
+  ta.remove();
+}
 function sendFeedback110() {
   const text = $("#feedbackText").value.trim().slice(0, 500);
   if (!text) { toast(t("feedbackEmpty")); return; }
@@ -3093,10 +3090,12 @@ function sendFeedback110() {
     "", text, "",
     errors ? "Recent error log:\n" + errors : "Recent error log: none",
   ].join("\n");
-  const url = "https://github.com/its-me-aabith/neelu-malayali-ai-friend/issues/new?title=" +
-    encodeURIComponent("[NEELU " + type + "] " + text.slice(0, 60)) +
-    "&body=" + encodeURIComponent(body);
-  window.open(url, "_blank"); /* no native openUrl in AndroidBridge; honest web open */
+  const full = "[NEELU " + type + "] " + text.slice(0, 60) + "\n\n" + body;
+  const done150 = () => toast(say120("Copied. Paste it to @its.me_aabith_ on Instagram.",
+    "Copy cheythu. Instagram-il @its.me_aabith_-inu paste cheythu ayakkam."));
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(full).then(done150).catch(() => copyFallback150(full, done150));
+  } else copyFallback150(full, done150);
 }
 
 /* ---------- v1.1.0 bindings ---------- */
@@ -3214,7 +3213,7 @@ function init110() {
 init110();
 window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
   APP_VERSION, I18N, userName, detectLanguage110, brainReply110, variedFallback110,
-  evalExpr110, compareVersion110, appControl110,
+  evalExpr110, appControl110,
   youtubeSearch110, manglishToMalayalam, COMMANDS_110, LICENSE_TEXT_110,
   applyGraphics, currentGraphics, gfxDefault,
 });
@@ -3854,18 +3853,7 @@ function openNews120() {
   $("#newsMovie120").onclick = openNews120;
 }
 
-/* ---------- Chat UI: copy/retry, swipe-reply, reactions ---------- */
-let quote120 = null;
-function setQuote120(text) {
-  quote120 = text ? String(text).slice(0, 200) : null;
-  const bar = $("#quoteBar"); if (!bar) return;
-  bar.classList.toggle("hidden", !quote120);
-  bar.innerHTML = quote120 ? `<span>${icon("reply")}</span><span class="grow">${esc(quote120)}</span>
-    <button class="icon-btn" id="quoteClear120" aria-label="Cancel reply">${icon("x")}</button>` : "";
-  const clear = $("#quoteClear120");
-  if (clear) clear.onclick = () => setQuote120(null);
-  if (quote120) $("#msgInput").focus();
-}
+/* ---------- Chat UI: copy/retry, reactions (swipe-to-reply removed v1.5.0) ---------- */
 function renderMessages() {
   const c = activeChat();
   const box133 = $("#messages");
@@ -3873,7 +3861,6 @@ function renderMessages() {
   const stick133 = chatStickToBottom133 || chatAtBottom133();
   $("#messages").innerHTML = c.msgs.map((m, i) => `
     <div class="msg ${m.role}" data-mi="${i}">
-      ${m.quote ? `<span class="msg-quote">${esc(m.quote)}</span>` : ""}
       ${m.voice ? `<span class="msg-voice">${icon("mic")}${esc(t("voiceMessage"))}</span>` : ""}
       ${m.img ? `<img src="${m.img}" alt="">` : `<span class="msg-text">${esc(m.text)}</span>`}
       ${m.reactions && m.reactions.length ? `<span class="msg-reactions">${m.reactions.map((r) => `<span>${esc(r)}</span>`).join("")}</span>` : ""}
@@ -3915,28 +3902,14 @@ function bindMsgActions120() {
     m.text = reply; m.time = nowTime(); save(); renderMessages(); speak(reply);
   });
   $$("#messages .msg").forEach((el) => {
-    let startX = null, longTimer = null;
-    el.addEventListener("pointerdown", (e) => {
-      startX = e.clientX;
+    let longTimer = null;
+    el.addEventListener("pointerdown", () => {
       longTimer = setTimeout(() => openReactionPicker120(+el.dataset.mi), 600);
     });
-    el.addEventListener("pointermove", (e) => {
-      if (startX === null) return;
-      const dx = e.clientX - startX;
-      if (Math.abs(dx) > 12) clearTimeout(longTimer);
-      el.style.transform = dx > 0 ? `translateX(${Math.min(dx, 70)}px)` : "";
-    });
-    const end = (e) => {
-      clearTimeout(longTimer);
-      const dx = startX === null ? 0 : e.clientX - startX;
-      el.style.transform = ""; startX = null;
-      if (dx > 60) {
-        const m = activeChat().msgs[+el.dataset.mi];
-        if (m && m.text) setQuote120(m.text);
-      }
-    };
+    const end = () => clearTimeout(longTimer);
     el.addEventListener("pointerup", end);
     el.addEventListener("pointercancel", end);
+    el.addEventListener("pointerleave", end);
     el.addEventListener("contextmenu", (e) => {
       e.preventDefault(); openReactionPicker120(+el.dataset.mi);
     });
@@ -3959,7 +3932,6 @@ function pushMsg(role, text, img, meta) {
   const c = activeChat();
   const msg = { role, text, img: img || "", time: nowTime() };
   if (meta && meta.voice) msg.voice = true;
-  if (meta && meta.quote) msg.quote = meta.quote;
   if (role === "user") {
     window.__lastUserText120 = text;
     /* Neelu occasionally reacts by context (Lv.2+) */
@@ -4003,13 +3975,15 @@ function renderChatList() {
     save(); renderChatList(); renderMessages();
   });
 }
+let sendQueue150 = Promise.resolve();
 async function sendMessage(text, speakReply = true, displayText = null, meta = null) {
-  const v = V120(); v.lastActive = Date.now();
-  const m = Object.assign({}, meta || {});
-  if (quote120 && !m.quote) m.quote = quote120;
-  setQuote120(null);
-  window.__zellaMsgMeta120 = m;
-  return sendMessageBase110(text, speakReply, displayText);
+  const run = async () => {
+    const v = V120(); v.lastActive = Date.now();
+    window.__zellaMsgMeta120 = Object.assign({}, meta || {});
+    return sendMessageBase110(text, speakReply, displayText);
+  };
+  sendQueue150 = sendQueue150.then(run, run);
+  return sendQueue150;
 }
 /* ---------- Calculator (safe parser, no eval) ---------- */
 function evalExpr110(expr) {
@@ -4428,6 +4402,8 @@ function startGame(kind) {
   const level = gameLevel120();
   const win = (name, msg) => {
     if (area.dataset.won) return; area.dataset.won = "1";
+    ["#guessMsg", "#npMsg"].forEach((s) => { const m = $(s); if (m) m.textContent = ""; });
+    const rb150 = $("#reactionBox"); if (rb150 && name === "reaction") rb150.textContent = "";
     area.innerHTML += `<p><b>${esc(msg || t("won"))}</b>
       <button class="btn soft" id="gameAgain120">${esc(t("newGame"))}</button></p>`;
     $("#gameAgain120").onclick = () => startGame(kind);
@@ -4514,11 +4490,15 @@ function startGame(kind) {
         if (!w || w[0] !== current.slice(-1)) { draw(say120("That word must start with " + current.slice(-1).toUpperCase() + ".", "Aa vakku " + current.slice(-1).toUpperCase() + " kondu thudanganam.")); return; }
         if (used.has(w)) { draw(say120("Already used. Try another word.", "Athu already use cheythu. Vere vakku try cheyyu.")); return; }
         used.add(w); score++;
-        if (score >= target) { area.innerHTML = `<p><b>Neelu: ${esc(w)}</b></p>`; win("wordchain"); return; }
-        const nexts = (bank[w.slice(-1)] || []).filter((n) => !used.has(n));
-        current = nexts.length ? pick(nexts) : w;
+        if (score >= target) { area.innerHTML = `<p><b>${esc(say120("You: " + w + " — you win!", "Nee: " + w + " — nee jayichu!"))}</b></p>`; win("wordchain"); return; }
+        const nexts = (bank[w.slice(-1)] || []).filter((n) => !used.has(n) && n !== w);
+        if (!nexts.length) { /* Neelu has no word: user wins, no echo of own word */
+          area.innerHTML = `<p><b>${esc(say120("You: " + w + " — I have no word. You win!", "Nee: " + w + " — enikku vakku illa. Nee jayichu!"))}</b></p>`;
+          win("wordchain"); return;
+        }
+        current = pick(nexts);
         used.add(current);
-        draw(say120("Good! My turn.", "Kollam! Ente turn."));
+        draw(say120("You: " + w + ". Good! My turn.", "Nee: " + w + ". Kollam! Ente turn."));
       };
     };
     draw("");

@@ -304,10 +304,6 @@ input[type="range"]::-webkit-slider-thumb{background:#e75480}
 .composer .icon-btn{flex:none}
 #msgInput{min-width:0}
 .msg{overflow-wrap:anywhere}
-#quoteBar{display:flex;gap:.5rem;align-items:center;background:var(--card);border:1px solid var(--border);border-left:4px solid var(--primary);
-  border-radius:14px;padding:.5rem .8rem;margin:.4rem 0;font-size:.88rem;position:sticky;bottom:calc(152px + env(safe-area-inset-bottom));z-index:6}
-#quoteBar .grow{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-.msg-quote{display:block;font-size:.8rem;opacity:.85;border-left:3px solid currentColor;padding-left:.5rem;margin-bottom:.35rem;white-space:pre-wrap}
 .msg-voice{display:inline-flex;align-items:center;gap:.25rem;font-size:.72rem;font-weight:700;opacity:.85;margin-right:.4rem;vertical-align:2px}
 .msg-voice .ic svg{width:14px;height:14px}
 .msg-actions{display:flex;gap:.35rem;margin-top:.4rem}
@@ -355,7 +351,7 @@ html[data-theme="bright"] #floatBubble{background:#fff}
 
 /* ================= v1.3.3 chat: fixed composer + scroll-to-bottom =================
    Chat is a full-height (100dvh) flex column: head + chips fixed at top,
-   #messages is the only scrolling area, attach/quote bars and the composer
+   #messages is the only scrolling area, attach bar and the composer
    are flex:none rows pinned at the bottom above the bottom nav. The
    composer therefore cannot move when messages scroll; when the keyboard
    opens, adjustResize/dvh shrink the column so it stays visible above the
@@ -370,8 +366,7 @@ body.chat-open #app{flex:1 1 auto;min-height:0;width:100%;padding:.5rem 1rem 0}
 #screen-chat #messages{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;
   overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
   padding:.6rem .15rem 1.25rem}
-#screen-chat #attachBar,#screen-chat #quoteBar{flex:none;position:static}
-#screen-chat .composer{flex:none;position:relative;bottom:auto;margin:.35rem 0 0}
+#screen-chat #attachBar,#screen-chat #screen-chat .composer{flex:none;position:relative;bottom:auto;margin:.35rem 0 0}
 /* down-arrow: shown by app.js only while scrolled up from the latest message */
 #scrollBottomBtn{position:absolute;right:.35rem;z-index:7;width:44px;height:44px;
   bottom:calc(166px + env(safe-area-inset-bottom));
@@ -429,3 +424,6 @@ body.kb-open #toast{top:calc(14px + env(safe-area-inset-top));bottom:auto}
 /* floating avatar hides while drawer/modal open: no content overlap */
 body.overlay-open #floatAvatar,body.overlay-open #floatBubble,
 body.overlay-open #floatTip{display:none!important}
+
+/* v1.5.0: floating avatar must not cover Settings labels */
+body.profile-open #floatAvatar,body.profile-open #floatBubble,body.profile-open #floatTip{display:none!important}

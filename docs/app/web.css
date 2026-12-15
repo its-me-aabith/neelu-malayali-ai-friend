@@ -43,3 +43,9 @@ body.chat-open #webLimitPopup{bottom:calc(176px + env(safe-area-inset-bottom) + 
 #webLimitPopup .row{flex-wrap:wrap}
 #webLimitPopup .btn{flex:1 1 140px}
 body.kb-open #webLimitPopup{bottom:calc(16px + var(--kb-inset,0px))}
+
+/* v1.5.1: keyboard open (either class) -> composer sits just above
+   keyboard, no 96px float over messages, bottom nav hidden */
+body.chat-open.kb-open #screen-chat,body.chat-open.web-kb-open #screen-chat{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+body.chat-open.kb-open #screen-chat .composer,body.chat-open.web-kb-open #screen-chat .composer{bottom:calc(10px + env(safe-area-inset-bottom))}
+body.kb-open #bottomNav{display:none!important}

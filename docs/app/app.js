@@ -38,7 +38,7 @@ function applyGraphics(level) {
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const KEY = "zella2_state";
-const APP_VERSION = "1.4.2";
+const APP_VERSION = "1.5.1";
 const avatarSrc = () => window.ZELLA_AVATAR || "zella-avatar.jpg";
 const LEVELS = [
   { lv: 1, name: "New", xp: 0 }, { lv: 2, name: "Friend", xp: 150 },
@@ -303,11 +303,11 @@ clearChat:["Clear Chat","Clear Chat","ചാറ്റ് മായ്ക്ക�
 clearAllData:["Clear All Data","Clear All Data","എല്ലാ ഡാറ്റയും മായ്ക്കൂ","सारा डेटा साफ़ करें","எல்லா தரவையும் அழி"],
 dataNote:["Profile, chat and memory stay only on this device.","Profile, chat, memory ellaam ee device-il mathram.","പ്രൊഫൈൽ, ചാറ്റ്, ഓർമ്മ എല്ലാം ഈ ഉപകരണത്തിൽ മാത്രം.","प्रोफ़ाइल, चैट और यादें केवल इस डिवाइस पर रहती हैं।","சுயவிவரம், சாட், நினைவு எல்லாம் இந்த சாதனத்தில் மட்டுமே."],
 aboutTitle:["Info / Credits / About","Info / Credits / About","വിവരങ്ങൾ / ക്രെഡിറ്റ്സ് / കുറിച്ച്","जानकारी / क्रेडिट / बारे में","தகவல் / கிரெடிட்ஸ் / பற்றி"],
-aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.2 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.4.2 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.4.2 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.4.2 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.4.2 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
+aboutText:["NEELU — Malayali AI Friend · Created by Aabith · Version 1.5.1 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — Malayali AI Friend · Created by Aabith · Version 1.5.1 First Version · Core Friend: care, levels, chat, Brain memory, voice, floating avatar, app controls, weather, reminders.","NEELU — മലയാളി AI സുഹൃത്ത് · ആബിത് സൃഷ്ടിച്ചത് · പതിപ്പ് 1.5.1 · ഓഫ്‌ലൈൻ + ഓൺലൈൻ, പരിചരണ ദൗത്യങ്ങൾ, ഗെയിമുകൾ, ലൈവ് വോയ്‌സ്, ആപ്പ് നിയന്ത്രണം, ഇമെയിൽ ഡ്രാഫ്റ്റ്, കാലാവസ്ഥ, ഓർമ്മപ്പെടുത്തലുകൾ, ഓർമ്മ.","NEELU — मलयाली AI मित्र · आबिथ द्वारा बनाया गया · संस्करण 1.5.1 · ऑफ़लाइन + ऑनलाइन, देखभाल मिशन, खेल, लाइव आवाज़, ऐप नियंत्रण, ईमेल ड्राफ्ट, मौसम, रिमाइंडर, यादें।","NEELU — மலையாளி AI நண்பர் · ஆபித் உருவாக்கியது · பதிப்பு 1.5.1 · ஆஃப்லைன் + ஆன்லைன், பராமரிப்பு பணிகள், விளையாட்டுகள், நேரடி குரல், ஆப் கட்டுப்பாடு, மின்னஞ்சல் வரைவு, வானிலை, நினைவூட்டல்கள், நினைவு."],
 followCreator:["Follow Creator","Follow Creator","സ്രഷ്ടാവിനെ ഫോളോ ചെയ്യൂ","निर्माता को फॉलो करें","உருவாக்கியவரைப் பின்தொடர்"],
 viewLicense:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
 creatorLine:["Creator @its.me_aabith_","Creator @its.me_aabith_","സ്രഷ്ടാവ് @its.me_aabith_","निर्माता @its.me_aabith_","உருவாக்கியவர் @its.me_aabith_"],
-licenseLine:['License: personal use is ok; do not rename / republish / sell; keep the "Created by Aabith" credit. Full text is in the LICENSE file.','License: personal use ok; rename / republish / sell cheyyan paadilla; "Created by Aabith" credit kalayaruthu. Full text LICENSE file-il undu.','ലൈസൻസ്: വ്യക്തിഗത ഉപയോഗം ആകാം; പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല; "Created by Aabith" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം LICENSE ഫയലിൽ ഉണ്ട്.','लाइसेंस: व्यक्तिगत उपयोग ठीक है; नाम बदलना / फिर प्रकाशित करना / बेचना मना है; "Created by Aabith" क्रेडिट न हटाएँ। पूरा पाठ LICENSE फ़ाइल में है।','உரிமம்: தனிப்பட்ட பயன்பாடு சரி; பெயர் மாற்ற / மீண்டும் வெளியிட / விற்கக் கூடாது; "Created by Aabith" கிரெடிட்டை நீக்காதீர்கள். முழு உரை LICENSE கோப்பில் உள்ளது.'],
+licenseLine:['License: personal use is ok; do not rename / republish / sell; keep the "Created by Aabith" credit. Full text is shown in the License section in this app.','License: personal use ok; rename / republish / sell cheyyan paadilla; "Created by Aabith" credit kalayaruthu. Full text LICENSE file-il undu.','ലൈസൻസ്: വ്യക്തിഗത ഉപയോഗം ആകാം; പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല; "Created by Aabith" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം LICENSE ഫയലിൽ ഉണ്ട്.','लाइसेंस: व्यक्तिगत उपयोग ठीक है; नाम बदलना / फिर प्रकाशित करना / बेचना मना है; "Created by Aabith" क्रेडिट न हटाएँ। पूरा पाठ LICENSE फ़ाइल में है।','உரிமம்: தனிப்பட்ட பயன்பாடு சரி; பெயர் மாற்ற / மீண்டும் வெளியிட / விற்கக் கூடாது; "Created by Aabith" கிரெடிட்டை நீக்காதீர்கள். முழு உரை LICENSE கோப்பில் உள்ளது.'],
 chipHi:["Hi","Hi","ഹായ്","हाय","ஹாய்"], chipJoke:["Tell a joke","Joke parayu","തമാശ പറയൂ","चुटकुला सुनाओ","ஜோக் சொல்"],
 chipSong:["Sing a song","Song parayu","പാട്ട് പാടൂ","गाना गाओ","பாட்டு பாடு"],
 chipMotivation:["Motivation","Motivation","പ്രചോദനം","प्रेरणा","ஊக்கம்"],
@@ -399,7 +399,7 @@ voiceMissing:["{voice} voice is not on this device. Install a {voice} ({code}) f
 voiceLabel:["Voice: {name} ({voice})","Voice: {name} (Malayalam)","ശബ്ദം: {name} ({voice})","आवाज़: {name} ({voice})","குரல்: {name} ({voice})"],
 voiceNone:["Voice: no {voice} voice","Voice: Malayalam voice illa","ശബ്ദം: {voice} ശബ്ദം ഇല്ല","आवाज़: {voice} आवाज़ नहीं","குரல்: {voice} குரல் இல்லை"],
 licenseTitle:["License","License","ലൈസൻസ്","लाइसेंस","உரிமம்"],
-licenseBody:["NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. You may use NEELU for your own personal, non-commercial use. You may not rename, rebrand, republish, redistribute or sell it, and you must keep the \"Created by Aabith\" credit. Full text: LICENSE file in the app folder.","NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. Personal, non-commercial use ok aanu. Rename, rebrand, republish, redistribute, sell cheyyan paadilla. \"Created by Aabith\" credit kalayaruthu. Full text: app folder-ile LICENSE file.","NEELU — മലയാളി AI സുഹൃത്ത്. പകർപ്പവകാശം (c) 2026 ആബിത്. വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം ആകാം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. \"Created by Aabith\" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം: ആപ്പ് ഫോൾഡറിലെ LICENSE ഫയൽ.","NEELU — मलयाली AI मित्र। कॉपीराइट (c) 2026 आबिथ। व्यक्तिगत, गैर-व्यावसायिक उपयोग ठीक है। नाम बदलना, फिर प्रकाशित करना या बेचना मना है। \"Created by Aabith\" क्रेडिट न हटाएँ। पूरा पाठ: ऐप फ़ोल्डर में LICENSE फ़ाइल।","NEELU — மலையாளி AI நண்பர். பதிப்புரிமை (c) 2026 ஆபித். தனிப்பட்ட, வணிகமற்ற பயன்பாடு சரி. பெயர் மாற்ற, மீண்டும் வெளியிட, விற்கக் கூடாது. \"Created by Aabith\" கிரெடிட்டை நீக்காதீர்கள். முழு உரை: ஆப் கோப்புறையில் LICENSE கோப்பு."],
+licenseBody:["NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. You may use NEELU for your own personal, non-commercial use. You may not rename, rebrand, republish, redistribute or sell it, and you must keep the \"Created by Aabith\" credit. Full text is shown in the License section in this app.","NEELU — Malayali AI Friend. Copyright (c) 2026 Aabith. Personal, non-commercial use ok aanu. Rename, rebrand, republish, redistribute, sell cheyyan paadilla. \"Created by Aabith\" credit kalayaruthu. Full text: app folder-ile LICENSE file.","NEELU — മലയാളി AI സുഹൃത്ത്. പകർപ്പവകാശം (c) 2026 ആബിത്. വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം ആകാം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. \"Created by Aabith\" ക്രെഡിറ്റ് നീക്കരുത്. മുഴുവൻ വാചകം: ആപ്പ് ഫോൾഡറിലെ LICENSE ഫയൽ.","NEELU — मलयाली AI मित्र। कॉपीराइट (c) 2026 आबिथ। व्यक्तिगत, गैर-व्यावसायिक उपयोग ठीक है। नाम बदलना, फिर प्रकाशित करना या बेचना मना है। \"Created by Aabith\" क्रेडिट न हटाएँ। पूरा पाठ: ऐप फ़ोल्डर में LICENSE फ़ाइल।","NEELU — மலையாளி AI நண்பர். பதிப்புரிமை (c) 2026 ஆபித். தனிப்பட்ட, வணிகமற்ற பயன்பாடு சரி. பெயர் மாற்ற, மீண்டும் வெளியிட, விற்கக் கூடாது. \"Created by Aabith\" கிரெடிட்டை நீக்காதீர்கள். முழு உரை: ஆப் கோப்புறையில் LICENSE கோப்பு."],
 appOpened:["{name} opened.","{name} thurannu.","{name} തുറന്നു.","{name} खुला।","{name} திறக்கப்பட்டது."],
 popupBlocked:["Popup blocked. Allow popups in the browser.","Popup block aayi. Browser-il popup allow cheyyu.","പോപ്പ്അപ്പ് ബ്ലോക്ക് ആയി. ബ്രൗസറിൽ പോപ്പ്അപ്പ് അനുവദിക്കൂ.","पॉपअप ब्लॉक हुआ। ब्राउज़र में पॉपअप अनुमति दें।","பாப்அப் தடுக்கப்பட்டது. உலாவியில் பாப்அப்பை அனுமதிக்கவும்."],
 appClosed:["{name} closed.","{name} close cheythu.","{name} അടച്ചു.","{name} बंद हुआ।","{name} மூடப்பட்டது."],
@@ -466,8 +466,8 @@ suggestionWord:["Suggestion","Suggestion","നിർദ്ദേശം","सु�
 bugWord:["Bug report","Bug report","പിഴവ് റിപ്പോർട്ട്","बग रिपोर्ट","பிழை அறிக்கை"],
 feedbackMsg:["Your message","Ninte message","നിങ്ങളുടെ സന്ദേശം","आपका संदेश","உங்கள் செய்தி"],
 feedbackPh:["Write here...","Ivide ezhuthu...","ഇവിടെ എഴുതൂ...","यहाँ लिखें...","இங்கே எழுதுங்கள்..."],
-feedbackPublic:["This opens a public GitHub issue. Do not write your phone number or private details.","Ithu public GitHub issue aakum. Phone number-o private details-o ezhutharuthu.","ഇത് പൊതു GitHub ഇഷ്യൂ തുറക്കും. ഫോൺ നമ്പറോ സ്വകാര്യ വിവരങ്ങളോ എഴുതരുത്.","यह सार्वजनिक GitHub इश्यू खोलेगा। फ़ोन नंबर या निजी जानकारी न लिखें।","இது பொது GitHub இஷ்யூவைத் திறக்கும். தொலைபேசி எண் அல்லது தனிப்பட்ட விவரங்களை எழுதாதீர்கள்."],
-feedbackSend:["Send Feedback","Feedback ayakkuka","അഭിപ്രായം അയക്കൂ","प्रतिक्रिया भेजें","கருத்து அனுப்பு"],
+feedbackPublic:["Copy copies your feedback on this device — paste it to @its.me_aabith_ on Instagram. Nothing is posted from here.","Copy cheythaal feedback ee device-il copy aakum — Instagram-il @its.me_aabith_-inu paste cheythu ayakkam. Ivide ninnu onnum post aavilla.","Copy അമർത്തിയാൽ അഭിപ്രായം ഈ ഉപകരണത്തിൽ പകർത്തും — Instagram-ൽ @its.me_aabith_-ന് പേസ്റ്റ് ചെയ്ത് അയക്കാം. ഇവിടെ നിന്ന് ഒന്നും പോസ്റ്റ് ആവില്ല.","Copy से आपकी प्रतिक्रिया इस डिवाइस पर कॉपी होगी — Instagram पर @its.me_aabith_ को पेस्ट करके भेजें। यहाँ से कुछ पोस्ट नहीं होगा।","Copy அழுத்தினால் கருத்து இந்த சாதனத்தில் நகலாகும் — Instagram-இல் @its.me_aabith_-க்கு ஒட்டி அனுப்பவும். இங்கிருந்து எதுவும் பதிவாகாது."],
+feedbackSend:["Copy Feedback","Feedback Copy Cheyyu","അഭിപ്രായം പകർത്തൂ","प्रतिक्रिया कॉपी करें","கருத்தை நகலெடு"],
 feedbackEmpty:["Please write a message first.","Aadyam oru message ezhuthu.","ആദ്യം ഒരു സന്ദേശം എഴുതൂ.","पहले संदेश लिखें।","முதலில் செய்தி எழுதுங்கள்."],
 skip:["Skip","Skip","ഒഴിവാക്കൂ","छोड़ें","தவிர்"],
 next:["Next","Next","അടുത്തത്","आगे","அடுத்து"],
@@ -1093,6 +1093,7 @@ let currentScreen = "login";
 function showBase110(name) {
   currentScreen = name;
   document.body.classList.toggle("chat-open", name === "chat");
+  document.body.classList.toggle("profile-open", name === "profile");
   ["login", "home", "offline", "chat", "voice", "image", "profile"].forEach((s) =>
     $("#screen-" + s).classList.toggle("hidden", s !== name));
   const inApp = name !== "login";
@@ -1279,10 +1280,11 @@ const CARE = {
 };
 $$(".care").forEach((b) => b.onclick = () => careAction(b.dataset.care));
 function careAction(kind) {
-  decayCare();
   const c = CARE[kind], now = Date.now();
   const cooled = now - (S.cooldowns[kind] || 0) < 5 * 60 * 1000;
-  if (cooled) { toast(t("cooldown")); renderMeters(); return false; }
+  if (cooled) { toast(t("cooldown")); renderMeters(); return false; } /* cooldown: meter/XP unchanged */
+  decayCare();
+  if (S.care[c.meter] >= 100) { toast(say120("Already full — no XP for this now.", "Already full aanu — ippo ithinu XP illa.")); renderMeters(); return false; }
   S.care[c.meter] = Math.min(100, S.care[c.meter] + c.amt);
   if (kind === "food") S.care.happiness = Math.min(100, S.care.happiness + 8);
   S.counts[kind] = (S.counts[kind] || 0) + 1;
@@ -1290,7 +1292,7 @@ function careAction(kind) {
   S.cooldowns[kind] = now; hintReady = true; addXP(c.xp, "care");
   save(); renderMeters(); renderMissions(); speak(t(c.say));
   if (kind === "talk") show("chat");
-  if (kind === "play") { toast(say120("Win every game once to get XP.","Ella games-um one time jayichaal XP kittum.")); const ga=$("#gameArea"); if(ga) ga.scrollIntoView({behavior:"smooth"}); }
+  if (kind === "play") { const won150=(S.playSet140&&S.playSet140.date===effToday())?S.playSet140.won.length:0; toast(say120("Play alone gives no XP. Win all 6 games once today for XP — "+won150+"/6 done.","Play mathram XP tharilla. Innu 6 games-um one time jayichaal XP kittum — "+won150+"/6 aayi.")); const ga=$("#gameArea"); if(ga) ga.scrollIntoView({behavior:"smooth"}); }
 }
 let hintReady = false, hintTimerStart = 0;
 $("#hintBtn").onclick = () => {
@@ -1736,7 +1738,7 @@ async function handleCommandBase110(raw) {
   if (/creator|undakkiyath|srishtichath/.test(m)) return "Enne undakkiyathu Aabith aanu. Aabith aanu ente creator, eppozhum.";
   if (/bored|maduthu/.test(m)) return "Bored aano? Offline mode-il oru game kalikkam, allenkil joke parayam.";
   if (/tired|kshenam|thalarnnu/.test(m)) return "Kshenam aano? Kurachu vellam kudichu rest edukku. Njan ivide undu.";
-  if (/give food|food (tharu|kodukku|please)|vishakkunnu|feed me/.test(m)) { return careAction("food")===false ? say120("I just ate. Give me a little time.","Ippo kazhichathe ullu. Kurachu kazhinju thaa.") : "Food kazhichu, nanni."; }
+  if (/give food|food (tharu|kodukku|please)|vishakkunnu|feed me/.test(m)) { return careAction("food")===false ? say120("I just ate. Give me a little time.","Ippo kazhichathe ullu. Kurachu kazhinju thaa.") : say120("Food eaten, thank you.","Food kazhichu, nanni."); }
   return null;
 }
 async function weatherText(city) {
@@ -1890,8 +1892,11 @@ async function sendMessageBase110(text, speakReply = true, displayText = null) {
 $("#sendBtn").onclick = () => { const v = $("#msgInput").value; $("#msgInput").value = ""; sendMessage(v); };
 $("#msgInput").addEventListener("keydown", (e) => { if (e.key === "Enter") $("#sendBtn").click(); });
 $$(".chip").forEach((c) => c.onclick = () => {
+  if (c.disabled) return;
   const label = (c.dataset.chip ? t(c.dataset.chip) : c.textContent || "").trim();
-  if (label) sendMessage(label);
+  if (!label) return;
+  c.disabled = true; /* rapid taps: one bubble per tap, text snapshotted now */
+  Promise.resolve(sendMessage(label, true, label)).finally(() => { c.disabled = false; });
 });
 
 /* attach + image tab */
@@ -2899,8 +2904,6 @@ const COMMANDS_110 = [
   { g: ["Music & Memory", "Music & Memory", "സംഗീതവും ഓർമ്മയും", "संगीत और यादें", "இசை & நினைவு"], items: [
     [["Play music", "Music idu", "സംഗീതം ഇടൂ", "संगीत बजाओ", "இசை போடு"],
      ["Music play", "Music play", "സംഗീതം ഇടൂ", "संगीत बजाओ", "இசை போடு"]],
-    [["Teach Neelu a fact", "Neelu-vine padippikku", "നീലുവിനെ പഠിപ്പിക്കൂ", "नीलू को सिखाओ", "நீலுவுக்குக் கற்றுக்கொடு"],
-     ["Padikku, ente favourite colour pink aanu", "Padikku, ente favourite colour pink aanu", "പഠിക്കൂ, എന്റെ favourite colour pink ആണ്", "Padikku, ente favourite colour pink aanu", "Padikku, ente favourite colour pink aanu"]],
     [["Ask what Neelu remembers", "Neelu orthathu chodikkuka", "നീലു ഓർത്തത് ചോദിക്കൂ", "नीलू को क्या याद है पूछो", "நீலுவுக்கு நினைவிருப்பதைக் கேள்"],
      ["Ente favourite colour entha?", "Ente favourite colour entha?", "എന്റെ favourite colour എന്താ?", "Ente favourite colour entha?", "Ente favourite colour entha?"]],
   ]},
@@ -2982,7 +2985,7 @@ function explainScreenBase110() {
   const tips = {
     hunger: { en: "I am hungry — Food in Offline Mode would help.", manglish: "Enikku vishakkunnu — Offline Mode-il Food thannaal nannayirikkum.", ml: "എനിക്ക് വിശക്കുന്നു — ഓഫ്‌ലൈൻ മോഡിൽ ഭക്ഷണം തന്നാൽ നന്നായിരിക്കും.", hi: "मुझे भूख लगी है — ऑफ़लाइन मोड में खाना मदद करेगा।", ta: "எனக்குப் பசிக்கிறது — ஆஃப்லைன் பயன்முறையில் உணவு உதவும்." },
     claim: { en: "A mission is ready to claim for XP in Offline Mode.", manglish: "Oru mission XP-kku claim cheyyan ready aanu Offline Mode-il.", ml: "ഒരു ദൗത്യം XP-യ്ക്ക് ക്ലെയിം ചെയ്യാൻ തയ്യാറാണ് ഓഫ്‌ലൈൻ മോഡിൽ.", hi: "एक मिशन XP के लिए क्लेम करने को तैयार है ऑफ़लाइन मोड में।", ta: "ஒரு பணி XP-க்கு கிளைம் செய்யத் தயார் ஆஃப்லைன் பயன்முறையில்." },
-    game: { en: "Games give XP three times a day each — Memory, Guess and Reaction in Offline Mode.", manglish: "Games daily 3 pravashyam veetham XP tharum — Memory, Guess, Reaction Offline Mode-il.", ml: "ഗെയിമുകൾ ദിവസവും 3 തവണ വീതം XP തരും — Memory, Guess, Reaction ഓഫ്‌ലൈൻ മോഡിൽ.", hi: "खेल रोज़ तीन बार XP देते हैं — Memory, Guess, Reaction ऑफ़लाइन मोड में।", ta: "விளையாட்டுகள் தினமும் மூன்று முறை XP தரும் — Memory, Guess, Reaction ஆஃப்லைன் பயன்முறையில்." },
+    game: { en: "Win all 6 games once today to get XP — games are in Offline Mode.", manglish: "Innu 6 games-um one time jayichaal XP kittum — games Offline Mode-il undu.", ml: "ഇന്ന് 6 ഗെയിമുകളും ഒരു തവണ ജയിച്ചാൽ XP കിട്ടും — ഗെയിമുകൾ ഓഫ്‌ലൈൻ മോഡിൽ ഉണ്ട്.", hi: "आज सभी 6 खेल एक बार जीतने पर XP मिलेगा — खेल ऑफ़लाइन मोड में हैं।", ta: "இன்று 6 விளையாட்டுகளையும் ஒரு முறை வென்றால் XP கிடைக்கும் — விளையாட்டுகள் ஆஃப்லைன் பயன்முறையில் உள்ளன." },
   };
   const claimable = MISSIONS.some((mm) => mm.get() >= mm.target && !S.missionsClaimed.includes(mm.id)) ||
     DAILY.some((mm) => mm.get() >= mm.target && !S.daily.claimed.includes(mm.id));
@@ -2996,28 +2999,13 @@ function explainScreenBase110() {
   speak(msg);
 }
 
-/* ---------- update checker (GitHub releases) ---------- */
-function compareVersion110(a, b) {
-  const pa = String(a).replace(/^v/i, "").split(".").map(Number);
-  const pb = String(b).replace(/^v/i, "").split(".").map(Number);
-  for (let i = 0; i < 3; i++) { const d = (pa[i] || 0) - (pb[i] || 0); if (d) return d; }
-  return 0;
-}
-async function checkUpdate110(outEl) {
+/* ---------- update checker (v1.5.0: no external repo check) ---------- */
+function checkUpdate110(outEl) {
   const out = outEl || $("#updateOut");
-  if (out) out.textContent = "...";
-  toast(say120("Checking for update...", "Update undo nokkunnu..."));
-  try {
-    const r = await fetch("https://api.github.com/repos/its-me-aabith/neelu-malayali-ai-friend/releases/latest",
-      { headers: { Accept: "application/vnd.github+json" } });
-    if (!r.ok) throw new Error("http " + r.status);
-    const d = await r.json();
-    const latest = String(d.tag_name || "").replace(/^v/i, "");
-    if (latest && compareVersion110(latest, APP_VERSION) > 0) {
-      const msg = t("updateNew", { v: latest }) + " " + say120("Refresh this page to get it.","Page refresh cheythaal kittum.");
-      if (out) out.textContent = msg; toast(msg);
-    } else { const msg = t("updateLatest", { v: APP_VERSION }); if (out) out.textContent = msg; toast(msg); }
-  } catch { if (out) out.textContent = t("updateOffline"); toast(t("updateOffline")); }
+  const msg = t("updateLatest", { v: APP_VERSION }) + " " +
+    say120("Refresh this page to get the newest Neelu.", "Puthiya Neelu kittan page refresh cheyyu.");
+  if (out) out.textContent = msg;
+  toast(msg);
 }
 
 /* ---------- backup / restore ---------- */
@@ -3073,6 +3061,13 @@ function renderStars110() {
     S.feedbackRating = +b.dataset.star; save(); renderStars110();
   });
 }
+function copyFallback150(text, done) {
+  const ta = document.createElement("textarea");
+  ta.value = text; document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); done(); }
+  catch { toast(say120("Copy failed. Long-press the text to copy it.", "Copy pattiyilla. Text long-press cheythu copy cheyyu.")); }
+  ta.remove();
+}
 function sendFeedback110() {
   const text = $("#feedbackText").value.trim().slice(0, 500);
   if (!text) { toast(t("feedbackEmpty")); return; }
@@ -3086,10 +3081,12 @@ function sendFeedback110() {
     "", text, "",
     errors ? "Recent error log:\n" + errors : "Recent error log: none",
   ].join("\n");
-  const url = "https://github.com/its-me-aabith/neelu-malayali-ai-friend/issues/new?title=" +
-    encodeURIComponent("[NEELU " + type + "] " + text.slice(0, 60)) +
-    "&body=" + encodeURIComponent(body);
-  window.open(url, "_blank"); /* no native openUrl in AndroidBridge; honest web open */
+  const full = "[NEELU " + type + "] " + text.slice(0, 60) + "\n\n" + body;
+  const done150 = () => toast(say120("Copied. Paste it to @its.me_aabith_ on Instagram.",
+    "Copy cheythu. Instagram-il @its.me_aabith_-inu paste cheythu ayakkam."));
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(full).then(done150).catch(() => copyFallback150(full, done150));
+  } else copyFallback150(full, done150);
 }
 
 /* ---------- v1.1.0 bindings ---------- */
@@ -3210,7 +3207,7 @@ function init110() {
 init110();
 window.ZELLA_TEST = Object.assign(window.ZELLA_TEST || {}, {
   APP_VERSION, I18N, userName, detectLanguage110, brainReply110, variedFallback110,
-  evalExpr110, compareVersion110, appControl110,
+  evalExpr110, appControl110,
   youtubeSearch110, manglishToMalayalam, COMMANDS_110, LICENSE_TEXT_110,
   applyGraphics, currentGraphics, gfxDefault,
 });
@@ -3850,18 +3847,7 @@ function openNews120() {
   $("#newsMovie120").onclick = openNews120;
 }
 
-/* ---------- Chat UI: copy/retry, swipe-reply, reactions ---------- */
-let quote120 = null;
-function setQuote120(text) {
-  quote120 = text ? String(text).slice(0, 200) : null;
-  const bar = $("#quoteBar"); if (!bar) return;
-  bar.classList.toggle("hidden", !quote120);
-  bar.innerHTML = quote120 ? `<span>${icon("reply")}</span><span class="grow">${esc(quote120)}</span>
-    <button class="icon-btn" id="quoteClear120" aria-label="Cancel reply">${icon("x")}</button>` : "";
-  const clear = $("#quoteClear120");
-  if (clear) clear.onclick = () => setQuote120(null);
-  if (quote120) $("#msgInput").focus();
-}
+/* ---------- Chat UI: copy/retry, reactions (swipe-to-reply removed v1.5.0) ---------- */
 function renderMessages() {
   const c = activeChat();
   const box133 = $("#messages");
@@ -3869,7 +3855,6 @@ function renderMessages() {
   const stick133 = chatStickToBottom133 || chatAtBottom133();
   $("#messages").innerHTML = c.msgs.map((m, i) => `
     <div class="msg ${m.role}" data-mi="${i}">
-      ${m.quote ? `<span class="msg-quote">${esc(m.quote)}</span>` : ""}
       ${m.voice ? `<span class="msg-voice">${icon("mic")}${esc(t("voiceMessage"))}</span>` : ""}
       ${m.img && /^data:image\//.test(m.img) ? `<img src="${esc(m.img)}" alt="">` : `<span class="msg-text">${esc(m.text)}</span>`}
       ${m.reactions && m.reactions.length ? `<span class="msg-reactions">${m.reactions.map((r) => `<span>${esc(r)}</span>`).join("")}</span>` : ""}
@@ -3911,30 +3896,14 @@ function bindMsgActions120() {
     m.text = reply; m.time = nowTime(); save(); renderMessages(); speak(reply);
   });
   $$("#messages .msg").forEach((el) => {
-    let startX = null, longTimer = null;
-    el.addEventListener("pointerdown", (e) => {
-      startX = e.clientX; el._sy140 = e.clientY; el.style.transition="none";
-      try { el.setPointerCapture(e.pointerId); } catch {}
+    let longTimer = null;
+    el.addEventListener("pointerdown", () => {
       longTimer = setTimeout(() => openReactionPicker120(+el.dataset.mi), 600);
     });
-    el.addEventListener("pointermove", (e) => {
-      if (startX === null) return;
-      const dx = e.clientX - startX;
-      if (Math.abs(e.clientY - (el._sy140||e.clientY)) > Math.abs(dx)) { el.style.transform=""; return; }
-      if (Math.abs(dx) > 12) clearTimeout(longTimer);
-      el.style.transform = dx > 0 ? `translateX(${Math.min(dx, 70)}px)` : "";
-    });
-    const end = (e) => {
-      clearTimeout(longTimer);
-      const dx = startX === null ? 0 : e.clientX - startX;
-      el.style.transition="transform .2s"; el.style.transform = ""; startX = null;
-      if (dx > 48) {
-        const m = activeChat().msgs[+el.dataset.mi];
-        if (m && m.text) setQuote120(m.text);
-      }
-    };
+    const end = () => clearTimeout(longTimer);
     el.addEventListener("pointerup", end);
     el.addEventListener("pointercancel", end);
+    el.addEventListener("pointerleave", end);
     el.addEventListener("contextmenu", (e) => {
       e.preventDefault(); openReactionPicker120(+el.dataset.mi);
     });
@@ -3957,7 +3926,6 @@ function pushMsg(role, text, img, meta) {
   const c = activeChat();
   const msg = { role, text, img: img || "", time: nowTime() };
   if (meta && meta.voice) msg.voice = true;
-  if (meta && meta.quote) msg.quote = meta.quote;
   if (role === "user") {
     window.__lastUserText120 = text;
     /* Neelu occasionally reacts by context (Lv.2+) */
@@ -4006,8 +3974,6 @@ async function sendMessage(text, speakReply = true, displayText = null, meta = n
   const run = async () => {
     const v = V120(); v.lastActive = Date.now();
     const m = Object.assign({}, meta || {});
-    if (quote120 && !m.quote) m.quote = quote120;
-    setQuote120(null);
     window.__zellaMsgMeta120 = m;
     return sendMessageBase110(text, speakReply, displayText);
   };
@@ -4436,6 +4402,7 @@ function startGame(kind) {
   const win = (name, msg) => {
     if (area.dataset.won) return; area.dataset.won = "1";
     ["#guessMsg", "#npMsg"].forEach((s) => { const m = $(s); if (m) m.textContent = ""; });
+    const rb150 = $("#reactionBox"); if (rb150 && name === "reaction") rb150.textContent = "";
     area.innerHTML += `<p><b>${esc(msg || t("won"))}</b>
       <button class="btn soft" id="gameAgain120">${esc(t("newGame"))}</button></p>`;
     $("#gameAgain120").onclick = () => startGame(kind);
@@ -4522,15 +4489,20 @@ function startGame(kind) {
         <button class="btn primary" id="wcBtn">${t("check")}</button></div>`;
       $("#wcBtn").onclick = () => {
         const w = $("#wcIn").value.trim().toLowerCase().replace(/[^a-z]/g, "");
+        const WC_WORDS = new Set(("apple amma achan adventure elephant evening ice india orange ocean umbrella movie mango music song star school teacher train rain river night note love light cinema coffee dream dance game garden home happy katha kochi paattu prem vellam village yathra banana book friend flower joy journey water window zoo queen xmas sneham premam malayalam kerala nadu veedu chaya dosa idli biryani sadya onam vishu christmas eid ramadan temple church mosque beach mountain forest river lake sea sky sun moon earth wind fire rain cloud thunder rainbow flower rose jasmine lotus tree leaf fruit grape lemon mango papaya coconut jackfruit pineapple watermelon carrot potato tomato onion garlic ginger pepper salt sugar milk tea coffee juice bread rice wheat egg chicken fish meat curry soup salad cake chocolate biscuit candy honey butter cheese pizza burger sandwich noodle pasta cat dog bird fish lion tiger elephant monkey rabbit horse cow goat sheep pig duck chicken snake frog bear deer fox wolf zebra giraffe panda koala kangaroo penguin owl eagle peacock butterfly bee ant spider red blue green yellow pink purple orange black white brown grey gold silver violet indigo turquoise maroon cream beige one two three four five six seven eight nine ten hundred thousand million first second third man woman boy girl baby child friend mother father sister brother uncle aunt cousin family people person human king queen prince princess hero villain actor actress singer dancer artist writer teacher doctor nurse engineer farmer driver cook police soldier student baby house home room kitchen bathroom bedroom garden door window table chair bed sofa lamp clock phone computer laptop camera television radio book pen pencil paper bag key car bus train plane boat bicycle motorbike road bridge city village town market shop hospital school college office bank hotel restaurant park beach island mountain valley desert forest jungle river lake ocean sea morning evening night today tomorrow yesterday week month year time day hour minute second monday tuesday wednesday thursday friday saturday sunday january february march april may june july august september october november december summer winter spring autumn monsoon season weather rain sunshine storm cloud wind snow happy sad angry afraid tired hungry thirsty sick healthy strong weak fast slow big small tall short long wide narrow heavy light hot cold warm cool soft hard rough smooth bright dark loud quiet beautiful ugly good bad easy difficult simple hard right wrong true false new old young happy lovely pretty cute sweet kind brave smart funny serious busy free ready early late go come run walk jump swim fly drive ride read write speak listen talk sing dance play work sleep wake eat drink cook buy sell give take bring carry open close start stop wait watch look see hear feel think know learn teach help love like hate want need make do say tell ask answer call meet visit travel live stay leave arrive return smile laugh cry shout whisper ball game cricket football tennis hockey chess carrom ludo puzzle story song music movie cinema theatre drama comedy action romance horror thriller cartoon anime series episode season actor director camera screen ticket popcorn heart mind soul dream hope wish luck peace joy sorrow pain fear courage strength power magic wonder mystery secret memory future past present life death birth wedding birthday festival party gift surprise journey adventure treasure island castle palace temple church mosque school hospital market garden beach mountain north south east west left right up down inside outside front back top bottom near far here there where when why how what who which alpha beta gamma delta omega zero hero super mega ultra micro mini maxi extra special general normal local global digital online offline mobile android iphone samsung google youtube instagram whatsapp facebook twitter telegram spotify netflix amazon flipkart kochi kozhikode thrissur trivandrum kollam kannur palakkad malappuram wayanad idukki kottayam alappuzha pathanamthitta kasaragod ernakulam calicut trichur alleppey quilon tellicherry mohanlal mammootty dulquer fahadh nivin tovino prithviraj asif soubin sreenath sai nazriya anupama manju shobana urvashi jayaram dileep suresh indrajith unni basil vineeth aju dhyan siju anna darshana rajisha nimisha prayaga kalyani aishwarya trisha nayanthara samantha rashmika keerthy pooja tamanna kajal anushka deepika priyanka alia katrina kareena shraddha kiara kriti janhvi sara ananya football cricket stadium goal keeper striker defender captain trophy medal champion winner loser score match team player coach referee umpire innings wicket century boundary sixer yorker bouncer spinner pacer batsman bowler fielder exam result mark grade class subject maths science english hindi malayalam physics chemistry biology history geography civics economics commerce accountancy computer programming coding python java javascript flutter dart react angular node database server website application software hardware keyboard mouse monitor printer scanner speaker headphone charger battery cable internet wifi bluetooth network signal data memory storage processor camera display screen touch button bus stop station airport harbour port railway metro auto taxi rickshaw cycle scooter bike helmet petrol diesel engine wheel tyre brake gear clutch mirror horn seat ticket passenger driver conductor route traffic signal zebra crossing footpath highway expressway toll plaza parking garage workshop petrol pump amazing awesome beautiful brilliant excellent fantastic wonderful perfect lovely pretty gorgeous stunning elegant graceful charming delightful pleasant enjoyable exciting thrilling adventurous mysterious magical mystical spiritual divine sacred holy blessed peaceful calm quiet silent gentle tender loving caring sharing giving helping serving leading guiding teaching learning growing glowing shining sparkling glittering twinkling floating flying dancing singing laughing smiling dreaming hoping wishing praying believing trusting waiting watching listening feeling thinking knowing remembering forgetting forgiving accepting respecting honouring celebrating enjoying relaxing resting sleeping waking rising falling running walking jumping swimming diving climbing hiding seeking finding losing winning playing working studying reading writing drawing painting cooking eating drinking talking chatting calling messaging meeting greeting welcoming thanking apologising promising umbrella elephant adventure afternoon airplane airport alphabet ambulance america animal answer apartment apple april artist august autumn banana bathroom battery beach beautiful because bedroom bicycle birthday blanket bottle bottom bridge brother bubble bucket butterfly button camera candle captain carrot castle ceiling centre chair cheese chicken chocolate cinema circle city class clock closet cloud clown coffee college colour comet compass computer cookie corner cotton country cousin crayon cricket crocodile cupcake curtain cushion cycle dancer danger daughter december desert diamond dinner dinosaur doctor dolphin donkey dragon drawer dress driver drum duck eagle earth easel elbow elephant elevator engine english eraser evening exercise eyebrow factory family farmer feather february fence festival finger fireman fisherman flag flame flower forest fork fountain fox friend frog fruit garden garlic ghost giraffe glass glove goat goldfish goose gorilla grapes grass guitar hammer hamster handbag harbour hat headphone heart helicopter helmet hen hill hippo hockey holiday honey horse hospital hotel house icecream igloo iguana illness image insect island jacket jaguar jam jar jellyfish jewel juice jump jungle kangaroo kettle key keyboard kick kite kitten knee knife koala ladder ladybug lake lamp laptop laugh leaf lemon leopard letter lettuce library light lightning lion lipstick listen lizard lobster lock lollipop magnet mango map marble march market mask mat match maths mattress meat melon memory menu merry message metal mice microscope microwave milk mirror mitten mobile monkey monster moon morning mosquito mother mountain mouse mouth muffin mushroom music mustard nail napkin nature necklace needle nest net newspaper night noodle nose notebook november number nurse nut ocean october octopus office oil olive onion orange ostrich otter oven owl ox oyster paint palace palm panda paper parade parcel park parrot party pasta patch path patient pavement paw peach peanut pear pearl peas pelican pen pencil penguin pepper perfume pet phone photo piano picnic picture pie pig pigeon pillow pilot pin pineapple pink pirate pizza planet plant plate playground plum pocket poem poet point police pond pony pool popcorn porch potato pouch powder power pram prawn present pretty prince princess printer prison prize puddle pumpkin puppy purple purse puzzle pyramid queen quilt rabbit raccoon radio rail rain rainbow rake raspberry rat rattle raven reading recipe rectangle red reed refrigerator reindeer ribbon rice ring river road robot rocket rooster rope rose ruler run sad sail salad salt sand sandwich sapphire sardine saturn sauce sausage saw scarf school science scissors scooter scorpion screen screw sea seal search season seat secret seed seesaw september serpent servant shadow shampoo shark sheep sheet shelf shell shield ship shirt shoe shop shore shorts shoulder shower shrimp sign silver sing sink sister skate skeleton sketch ski skirt sky sled sleep slice slide slipper snail snake snow soap soccer sock sofa soldier soup south space spade spaghetti spark spider spinach spoon sport spot spring square squash squirrel stable stairs stamp star station statue steak steam steel step stick sting stocking stomach stone stool stop store storm story stove strawberry stream street string stripe student sugar suit summer sun supermarket surf surgeon surprise swan sweater sweet swim swing sword table tadpole tail tambourine tank tap tape target taxi tea teach teapot teddy teeth telephone telescope television temple tent termite test text thank theatre thief thimble thing thirsty thistle thorn thread throat throne thumb thunder ticket tie tiger tile time tin toast tobacco today toe toilet tomato tomorrow tongue tonight tool tooth top torch tornado tortoise tower towel town toy tractor traffic train trampoline trap tray treasure tree triangle trick tricycle trip trolley trousers truck trumpet trunk tub tulip tuna tunnel turkey turnip turtle tutor umbrella uncle under unicorn uniform union unit universe university unknown unlock until update upgrade upper upset urban urge usage use useful usual vacation valley van vanilla vase vegetable vehicle velvet vendor vent verb vest veteran village vine violin violet violin virtual virus visa vision visit voice volcano volume vote vulture wage wagon waist wait wake walk wall walnut wand want war warm wash wasp watch water wave wax way weak wealth weapon wear weather web wedding week weight welcome well west wet whale wheat wheel when where whip whisper whistle white who whole why wide wife wild will win wind window wine wing winter wipe wire wisdom wish witch wolf woman wonder wood wool word work world worm worry worth wrap wrist write wrong yard year yellow yesterday yet yoga yoghurt yolk young youth zebra zero zigzag zipper zone zoo zoom").split(" "));
         if (!w || w.length < 3 || w[0] !== current.slice(-1)) { draw(say120("That word must start with " + current.slice(-1).toUpperCase() + ".", "Aa vakku " + current.slice(-1).toUpperCase() + " kondu thudanganam.")); return; }
+        if (!WC_WORDS.has(w)) { draw(say120("\"" + w + "\" is not a word I know. Try a real, simple word.", "\"" + w + "\" enna vakku enikku ariyilla. Real aaya simple vakku try cheyyu.")); return; }
         if (used.has(w)) { draw(say120("Already used. Try another word.", "Athu already use cheythu. Vere vakku try cheyyu.")); return; }
         used.add(w); score++;
         if (score >= target) { area.innerHTML = `<p><b>${esc(say120("You: " + w + " — you win!", "Nee: " + w + " — nee jayichu!"))}</b></p>`; win("wordchain"); return; }
-        const nexts = (bank[w.slice(-1)] || []).filter((n) => !used.has(n));
-        const anyNext = Object.values(bank).flat().filter((n) => !used.has(n) && n !== w);
-        current = nexts.length ? pick(nexts) : pick(anyNext);
+        const nexts = (bank[w.slice(-1)] || []).filter((n) => !used.has(n) && n !== w);
+        if (!nexts.length) { /* Neelu has no word: user wins the round, no echo */
+          area.innerHTML = `<p><b>${esc(say120("You: " + w + " — I have no word. You win!", "Nee: " + w + " — enikku vakku illa. Nee jayichu!"))}</b></p>`;
+          win("wordchain"); return;
+        }
+        current = pick(nexts);
         used.add(current);
-        draw(say120("Good! My turn.", "Kollam! Ente turn."));
+        draw(say120("You: " + w + ". Good! My turn.", "Nee: " + w + ". Kollam! Ente turn."));
       };
     };
     draw("");
@@ -5358,7 +5330,6 @@ function sanitizeState140(state) {
     msgs: Array.isArray(c?.msgs) ? c.msgs.slice(-500).map(m => ({
       role: m?.role === "user" ? "user" : "zella", text: cleanStr(m?.text,4000),
       img: imgOk(m?.img), time: cleanStr(m?.time,20),
-      quote: cleanStr(m?.quote,200) || undefined,
       reactions: Array.isArray(m?.reactions) ? m.reactions.filter(r=>["❤️","😂","😮","😢","👍","🔥"].includes(r)).slice(0,6) : undefined
     })) : [] })) : [];
   out.activeChat = out.chats[0]?.id || null;

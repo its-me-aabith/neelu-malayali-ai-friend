@@ -6,7 +6,7 @@
 (function () {
   "use strict";
   window.ZELLA_ANDROID = true;
-  var WEBSITE = "https://its-me-aabith.github.io/neelu-malayali-ai-friend/";
+  var WEBSITE = "https://www.instagram.com/its.me_aabith_"; /* TODO v1.5.0: set Vercel website URL after deploy */
 
   /* ---------- /api/* offline shim ---------- */
   var realFetch = window.fetch ? window.fetch.bind(window) : null;
@@ -21,7 +21,7 @@
     if (u.indexOf("/api/gemini/test") !== -1) {
       return Promise.resolve(new Response(JSON.stringify({
         ok: false,
-        error: "APK offline mode aanu. Online Gemini-kku Website Mode-il poku (GitHub steps + swantham key)."
+        error: "APK offline mode aanu. Online Gemini-kku Website Mode-il poku (swantham free key vechu)."
       }), { status: 200, headers: { "Content-Type": "application/json" } }));
     }
     if (u.indexOf("/api/") !== -1) {
@@ -132,15 +132,15 @@
   /* ---------- Switch to Website Mode ---------- */
   var TXT = {
     en: { btn: "Switch to Website Mode",
-          note: "This app works fully offline. For online Gemini features, switch to Website Mode and follow the GitHub steps there with your own free Gemini key." },
+          note: "This app works fully offline. For online Gemini features, switch to Website Mode and use your own free Gemini key there." },
     manglish: { btn: "Website Mode-ilekku poku",
-          note: "Ee app full offline work cheyyum. Online Gemini feature-inu Website Mode-il poku, avide GitHub steps undu, swantham free Gemini key vechu use cheyyam." },
+          note: "Ee app full offline work cheyyum. Online Gemini feature-inu Website Mode-il poku, swantham free Gemini key vechu use cheyyam." },
     ml: { btn: "വെബ്സൈറ്റ് മോഡിലേക്ക് പോകൂ",
-          note: "ഈ ആപ്പ് പൂർണ്ണമായും ഓഫ്‌ലൈൻ ആയി പ്രവർത്തിക്കും. ഓൺലൈൻ Gemini ഫീച്ചറുകൾക്ക് വെബ്സൈറ്റ് മോഡിലേക്ക് പോകൂ, അവിടെ GitHub സ്റ്റെപ്പുകൾ ഉണ്ട്, സ്വന്തം ഫ്രീ Gemini കീ ഉപയോഗിക്കാം." },
+          note: "ഈ ആപ്പ് പൂർണ്ണമായും ഓഫ്‌ലൈൻ ആയി പ്രവർത്തിക്കും. ഓൺലൈൻ Gemini ഫീച്ചറുകൾക്ക് വെബ്സൈറ്റ് മോഡിലേക്ക് പോകൂ, സ്വന്തം ഫ്രീ Gemini കീ ഉപയോഗിക്കാം." },
     hi: { btn: "वेबसाइट मोड पर जाएँ",
-          note: "यह ऐप पूरी तरह ऑफ़लाइन चलता है। ऑनलाइन Gemini फ़ीचर के लिए वेबसाइट मोड पर जाएँ, वहाँ GitHub स्टेप्स हैं, अपनी मुफ़्त Gemini कुंजी से उपयोग करें।" },
+          note: "यह ऐप पूरी तरह ऑफ़लाइन चलता है। ऑनलाइन Gemini फ़ीचर के लिए वेबसाइट मोड पर जाएँ, अपनी मुफ़्त Gemini कुंजी से उपयोग करें।" },
     ta: { btn: "இணையதள பயன்முறைக்கு செல்",
-          note: "இந்த ஆப் முழுமையாக ஆஃப்லைனில் இயங்கும். ஆன்லைன் Gemini அம்சங்களுக்கு இணையதள பயன்முறைக்கு செல்லவும், அங்கு GitHub படிகள் உள்ளன, உங்கள் இலவச Gemini விசையுடன் பயன்படுத்தலாம்." }
+          note: "இந்த ஆப் முழுமையாக ஆஃப்லைனில் இயங்கும். ஆன்லைன் Gemini அம்சங்களுக்கு இணையதள பயன்முறைக்கு செல்லவும், உங்கள் இலவச Gemini விசையுடன் பயன்படுத்தலாம்." }
   };
   function curLang() {
     try {
@@ -214,16 +214,16 @@
   "use strict";
   var T = {
     en: { fb: "Feedback & Rating", rate: "Rate NEELU", ph: "Your feedback / suggestion...",
-      send: "Send Feedback", saved: "Saved on this phone. Thank you!",
-      note: "Sending opens GitHub (internet + GitHub sign-in needed). Your rating is also saved on this phone.",
+      send: "Copy Feedback", saved: "Copied and saved on this phone. Paste it to @its.me_aabith_ on Instagram. Thank you!",
+      note: "Copy copies your feedback — paste it to @its.me_aabith_ on Instagram. Your rating is also saved on this phone.",
       float: "Floating Avatar (Android)",
       floatNote: "Neelu floats over your home screen and other apps. Android will ask for 'Display over other apps' permission. Tap avatar = she speaks what she needs, tap again = mute, long-press = controls (open, talk, screen assist, music).",
       floatOn: "Turn On Floating Avatar", floatOff: "Turn Off Floating Avatar",
       floatPerm: "Permission needed: allow 'Display over other apps' for NEELU, then come back and turn it on.",
       prompt: "Enjoying NEELU? Give a rating in Settings.", later: "Later" },
     manglish: { fb: "Feedback & Rating", rate: "NEELU-vinu rating kodukku", ph: "Ninte feedback / suggestion...",
-      send: "Feedback Ayakku", saved: "Phone-il save cheythu. Thank you!",
-      note: "Ayakkumbol GitHub thurakkum (internet + GitHub sign-in venam). Rating phone-ilum save aavum.",
+      send: "Feedback Copy Cheyyu", saved: "Copy cheythu, phone-ilum save cheythu. Instagram-il @its.me_aabith_-inu paste cheyyam. Thank you!",
+      note: "Copy cheythaal feedback copy aakum — Instagram-il @its.me_aabith_-inu paste cheyyam. Rating phone-ilum save aavum.",
       float: "Floating Avatar (Android)",
       floatNote: "Neelu home screen-ilum mattu apps-inte mukalilum float cheyyum. Android 'Display over other apps' permission chodikkum. Avatar tap = avalkku enthu venam ennu parayum, veendum tap = mute, long-press = controls (open, talk, screen assist, music).",
       floatOn: "Floating Avatar On Aakku", floatOff: "Floating Avatar Off Aakku",
@@ -231,7 +231,7 @@
       prompt: "NEELU ishtamaano? Settings-il rating kodukku.", later: "Pinne" },
     ml: { fb: "ഫീഡ്ബാക്കും റേറ്റിംഗും", rate: "നീലുവിന് റേറ്റിംഗ് നൽകൂ", ph: "നിങ്ങളുടെ ഫീഡ്ബാക്ക് / നിർദ്ദേശം...",
       send: "ഫീഡ്ബാക്ക് അയയ്ക്കൂ", saved: "ഫോണിൽ സേവ് ചെയ്തു. നന്ദി!",
-      note: "അയയ്ക്കുമ്പോൾ GitHub തുറക്കും (ഇന്റർനെറ്റും GitHub സൈൻ-ഇന്നും വേണം). റേറ്റിംഗ് ഫോണിലും സേവ് ആകും.",
+      note: "Copy അമർത്തിയാൽ അഭിപ്രായം പകർത്തും — Instagram-ൽ @its.me_aabith_-ന് പേസ്റ്റ് ചെയ്യാം. റേറ്റിംഗ് ഫോണിലും സേവ് ആകും.",
       float: "ഫ്ലോട്ടിംഗ് അവതാർ (Android)",
       floatNote: "Neelu ഹോം സ്ക്രീനിലും മറ്റ് ആപ്പുകൾക്ക് മുകളിലും ഫ്ലോട്ട് ചെയ്യും. Android 'Display over other apps' അനുമതി ചോദിക്കും. അവതാർ ടാപ്പ് = അവൾക്ക് എന്ത് വേണമെന്ന് പറയും, വീണ്ടും ടാപ്പ് = മ്യൂട്ട്, ലോംഗ്-പ്രസ് = നിയന്ത്രണങ്ങൾ (open, talk, screen assist, music).",
       floatOn: "ഫ്ലോട്ടിംഗ് അവതാർ ഓൺ ആക്കൂ", floatOff: "ഫ്ലോട്ടിംഗ് അവതാർ ഓഫ് ആക്കൂ",
@@ -239,7 +239,7 @@
       prompt: "NEELU ഇഷ്ടമാണോ? Settings-ൽ റേറ്റിംഗ് നൽകൂ.", later: "പിന്നെ" },
     hi: { fb: "फ़ीडबैक और रेटिंग", rate: "NEELU को रेटिंग दें", ph: "आपका फ़ीडबैक / सुझाव...",
       send: "फ़ीडबैक भेजें", saved: "फ़ोन पर सेव हो गया। धन्यवाद!",
-      note: "भेजने पर GitHub खुलेगा (इंटरनेट + GitHub साइन-इन चाहिए)। रेटिंग फ़ोन पर भी सेव होगी।",
+      note: "Copy से प्रतिक्रिया कॉपी होगी — Instagram पर @its.me_aabith_ को पेस्ट करें। रेटिंग फ़ोन पर भी सेव होगी।",
       float: "फ़्लोटिंग अवतार (Android)",
       floatNote: "Neelu होम स्क्रीन और अन्य ऐप्स के ऊपर फ़्लोट करेगी। Android 'Display over other apps' अनुमति मांगेगा। अवतार टैप = वह बताएगी उसे क्या चाहिए, फिर टैप = म्यूट, लॉन्ग-प्रेस = नियंत्रण (open, talk, screen assist, music)।",
       floatOn: "फ़्लोटिंग अवतार चालू करें", floatOff: "फ़्लोटिंग अवतार बंद करें",
@@ -247,7 +247,7 @@
       prompt: "NEELU पसंद है? Settings में रेटिंग दें।", later: "बाद में" },
     ta: { fb: "கருத்து மற்றும் மதிப்பீடு", rate: "நீலுவுக்கு மதிப்பீடு கொடுங்கள்", ph: "உங்கள் கருத்து / பரிந்துரை...",
       send: "கருத்தை அனுப்பு", saved: "தொலைபேசியில் சேமிக்கப்பட்டது. நன்றி!",
-      note: "அனுப்பும்போது GitHub திறக்கும் (இணையம் + GitHub உள்நுழைவு தேவை). மதிப்பீடு தொலைபேசியிலும் சேமிக்கப்படும்.",
+      note: "Copy அழுத்தினால் கருத்து நகலாகும் — Instagram-இல் @its.me_aabith_-க்கு ஒட்டவும். மதிப்பீடு தொலைபேசியிலும் சேமிக்கப்படும்.",
       float: "மிதக்கும் அவதார் (Android)",
       floatNote: "Neelu முகப்புத் திரையிலும் மற்ற ஆப்ஸின் மேலும் மிதக்கும். Android 'Display over other apps' அனுமதி கேட்கும். அவதார் தட்டு = அவளுக்கு என்ன வேண்டும் என்று சொல்வாள், மீண்டும் தட்டு = மியூட், நீண்ட அழுத்தம் = கட்டுப்பாடுகள் (open, talk, screen assist, music).",
       floatOn: "மிதக்கும் அவதாரை இயக்கு", floatOff: "மிதக்கும் அவதாரை நிறுத்து",
@@ -348,10 +348,16 @@
         var title = "NEELU Android feedback" + (rating ? " - " + rating + "/5 stars" : "");
         var body = "Rating: " + (rating ? rating + "/5" : "not given") +
           "\n\nFeedback:\n" + (text || "(no text)") +
-          "\n\nSent from NEELU Android app v" + ((window.AndroidBridge && AndroidBridge.appVersion && AndroidBridge.appVersion()) || "1.3.5") + " (offline APK). Created by Aabith.";
-        var url = "https://github.com/its-me-aabith/neelu-malayali-ai-friend/issues/new?title=" +
-          encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
-        window.open(url, "_blank");
+          "\n\nSent from NEELU Android app v" + ((window.AndroidBridge && AndroidBridge.appVersion && AndroidBridge.appVersion()) || "1.5.0") + " (offline APK). Created by Aabith.";
+        var full = title + "\n\n" + body;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(full).catch(function () {});
+        } else {
+          var ta2 = document.createElement("textarea");
+          ta2.value = full; document.body.appendChild(ta2); ta2.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          ta2.remove();
+        }
       };
       c.appendChild(h); c.appendChild(rp); c.appendChild(stars);
       c.appendChild(ta); c.appendChild(note); c.appendChild(send); c.appendChild(msg);

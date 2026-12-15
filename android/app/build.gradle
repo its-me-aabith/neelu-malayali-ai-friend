@@ -10,8 +10,8 @@ android {
         applicationId "com.aabith.zella"
         minSdk 24
         targetSdk 33
-        versionCode 15
-        versionName "1.3.5"
+        versionCode 16
+        versionName "1.5.0"
     }
 
     signingConfigs {

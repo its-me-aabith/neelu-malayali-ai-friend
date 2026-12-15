@@ -4,9 +4,8 @@
    localStorage "zella-site-lang". First Version only: 28 live V1
    features in 7 category tabs + 1 Coming Soon tab. */
 /* === UPDATE AFTER APK BUILD: version + size strings live HERE === */
-const APK_VERSION = "v1.4.2";
+const APK_VERSION = "v1.5.0";
 const APK_SIZE = "1.9 MB";
-/* Existing download mechanism kept: direct GitHub Release asset. */
 const APK_URL = ""; /* APK download removed v1.4.0 */
 const I18N = {
  "en": {
@@ -16,13 +15,13 @@ const I18N = {
   "use_zella_note": "Full Neelu in your browser — chat, care, levels, Brain memory and voice. No install needed; more features are in the Android app.",
   "nav_creator": "Creator",
   "nav_suggestions": "Suggestions",
-  "nav_install": "Install",
+  "nav_install": "Use Neelu",
   "hero_eyebrow": "● Online · Malayali AI Friend",
   "hero_title": "Hi, I'm <span class=\"grad\">Neelu</span>",
   "hero_tagline": "Your live Malayali friend, with memory.<br><span>She remembers you, talks in Malayalam, checks on you gently, and levels up when you care for her.</span>",
   "hero_created": "Created by <strong>Aabith</strong>",
   "hero_chat_btn": "Chat with Neelu",
-  "hero_install_btn": "Install from GitHub",
+  "hero_install_btn": "Android App — Coming Soon",
   "android_badge": "Android App — Coming Soon",
   "apk_btn": "Android App — Coming Soon",
   "apk_note": "Android app coming soon. Flutter version in progress — use Neelu in your browser now.",
@@ -50,17 +49,17 @@ const I18N = {
   "creator_eyebrow": "// Who Created",
   "creator_title": "Created by Aabith",
   "creator_p": "Visual creator and video editor behind cinema edits, typography and posters. He built Neelu so a Malayali could have an AI friend who speaks his language, remembers him, and grows with him — offline as a care game, online as a smart assistant.",
-  "github_repo": "GitHub Repo",
+  "creator_use_btn": "Use Neelu",
   "whats_new_title": "What's new in {version}",
-  "whats_new_text": "Chat overlap fixed, floating avatar bubble follows her, keyboard hides the tab bar, Gemini key errors are now specific, Word Chain / Movie Guess / Number Puzzle are playable, password-encrypted backup, and the web app can be added to your home screen. First Version Core Friend — Created by Aabith.",
-  "tutorial_title": "Install Neelu from GitHub (Web Version)",
+  "whats_new_text": "New pink 2D Neelu avatar, simpler chat (copy/retry/reactions), feedback by copy + Instagram, and minor game/care fixes. First Version Core Friend — Created by Aabith.",
+  "tutorial_title": "Use Neelu in Your Browser (Web Version)",
   "voice_cmd_title": "Commands to try — voice or text",
   "voice_cmd_note": "Say it or type it — app controls work both ways. Tap the mic, speak in Manglish or Malayalam, check the text, then send.",
   "xp_title": "How to gain XP",
   "games_title": "Basic mini games",
   "routine_title": "Daily routine ≈ 85 XP",
   "routine_li1": "Care actions through the day — up to 30 XP",
-  "routine_li2": "Win each mini game 3 times — up to 45 XP",
+  "routine_li2": "Win all 6 mini games once — 30 XP",
   "routine_li3": "Daily missions — 12 XP",
   "routine_li4": "Chat 10 unique messages — 10 XP",
   "routine_note": "At that pace: Lv.2 in about 2 days, Lv.4 Max Neelu in about a week of real care.",
@@ -98,18 +97,19 @@ const I18N = {
   "license_line": "License: personal, non-commercial use only. No renaming, republishing, or selling. Created by Aabith — credit must remain.",
   "sugg_eyebrow": "// Suggestions & Comments",
   "sugg_title": "Suggest Something for Neelu",
-  "sugg_intro": "Got an idea, a comment, or something to fix? Write it here — submitting opens GitHub with your suggestion pre-filled as an <strong>issue</strong> on Neelu's repo. You need a <strong>free GitHub account</strong> to post it, and once posted, <strong>everyone can read it</strong> and join the discussion. This website itself stores nothing.",
+  "sugg_intro": "Got an idea, a comment, or something to fix? Write it here and tap <strong>Copy Suggestion</strong> — it copies on your device, then paste it to <strong>@its.me_aabith_ on Instagram</strong>. This website itself stores and posts nothing.",
   "sugg_name_label": "Your name (optional)",
   "sugg_name_placeholder": "Your name...",
   "sugg_text_label": "Your suggestion",
   "sugg_text_placeholder": "What should Neelu get next? What did you like, or what went wrong?...",
-  "sugg_submit": "Post Suggestion on GitHub",
-  "sugg_see_all": "See All Suggestions",
+  "sugg_submit": "Copy Suggestion",
+  "sugg_see_all": "Message @its.me_aabith_ on Instagram",
   "sugg_error": "Please write your suggestion first — the box can't be empty.",
-  "sugg_warning": "Public warning: suggestions are posted publicly on GitHub where everyone can read them. Never share your phone number, password, API key, or other private details here. Maximum 1000 characters.",
+  "sugg_warning": "Your suggestion is only copied on your device — nothing is posted from here. Still, never share your phone number, password or API key. Maximum 1000 characters.",
   "sugg_too_long": "Your suggestion is too long — please keep it under 1000 characters.",
+  "sugg_copied": "Copied! Paste it to @its.me_aabith_ on Instagram.",
   "unlocks": "Unlocks:",
-  "game_xp": "<strong>XP:</strong> 15 / 10 / 5 for your first 3 wins each day.",
+  "game_xp": "<strong>XP:</strong> win all 6 games once today for 30 XP.",
   "marquee": [
    "LIVE FRIEND",
    "BRAIN OF NEELU",
@@ -131,38 +131,12 @@ const I18N = {
    ]
   ],
   "steps": [
-   [
-    "Open the GitHub repo",
-    "github.com/its-me-aabith/neelu-malayali-ai-friend"
-   ],
-   [
-    "Download Neelu",
-    "Code → Download ZIP and extract, or git clone the repo."
-   ],
-   [
-    "Install requirements",
-    "In the folder terminal: <code>pip install -r requirements.txt</code>"
-   ],
-   [
-    "Add your Gemini key",
-    "Copy .env.example to .env and add <code>GEMINI_API_KEY</code>. Optional — offline works without it. Never share your key."
-   ],
-   [
-    "Run the app",
-    "<code>python app.py</code>"
-   ],
-   [
-    "Open in browser",
-    "Go to <code>127.0.0.1:5000</code> — Chrome is best for the mic."
-   ],
-   [
-    "Login",
-    "Log in with your name. Creator is always Aabith. Set a fingerprint/PIN lock if you like."
-   ],
-   [
-    "Choose a mode",
-    "Offline to care and level up, Online to chat and talk."
-   ]
+   ["Tap Use Neelu", "Neelu opens right in your browser — no install needed."],
+   ["Login", "Log in with your name. Creator is always Aabith."],
+   ["Add to home screen (optional)", "Browser menu → Add to Home Screen, and Neelu opens like an app."],
+   ["Add your Gemini key (optional)", "Settings → paste your own free Gemini API key for online chat. It stays only on your device. Never share your key."],
+   ["Choose a mode", "Offline to care and level up, Online to chat and talk."],
+   ["Android app", "Coming soon — the Flutter version is in progress. Use Neelu in your browser now."]
   ],
   "commands": [
    "YouTube thurakku",
@@ -317,8 +291,8 @@ const I18N = {
       "Simple copy and retry on every reply — retry regenerates a different answer."
      ],
      [
-      "Swipe-to-Reply & Reactions",
-      "WhatsApp-style swipe-to-reply and emoji reactions. Neelu sometimes reacts back, by context."
+      "Copy, Retry & Reactions",
+      "Copy or retry Neelu's replies, and long-press a message for emoji reactions. Neelu sometimes reacts back, by context."
      ],
      [
       "Gemini Chat — Your Own Key",
@@ -469,7 +443,7 @@ const I18N = {
    "wish_fix": "Hehe, it's {part} now. {wish}!",
    "creator": "I was created by Aabith, my creator — AEMP4 visual creator. Instagram: @its.me_aabith_",
    "level": "Lv.1 New 0 XP, Lv.2 Friend 150, Lv.3 Smart 350, Lv.4 Max Neelu 600. Care for me — food, water, sleep, bath, play, talk — finish missions and win basic games. Cooldowns and daily caps keep it real.",
-   "install": "The Android app is coming soon (Flutter version in progress). Use Neelu in your browser now, or get the web version from GitHub: github.com/its-me-aabith/neelu-malayali-ai-friend",
+   "install": "The Android app is coming soon (Flutter version in progress). Use Neelu in your browser now — tap Use Neelu, no install needed.",
    "voice": "In the real app I talk in a clean female voice — Manglish, Malayalam and English — and I never read emojis aloud. This is only a small demo.",
    "brain": "My Brain of Neelu remembers what you teach me — add, edit, pin or delete facts anytime. It stays on your phone only.",
    "livefriend": "I'm your live friend! If you go quiet I'll check on you, and if I need care I'll tell you myself. Late at night I'll gently ask — aren't you sleeping? Shall we talk or play?",
@@ -489,13 +463,13 @@ const I18N = {
   "use_zella_note": "Browser-il thanne full Neelu — chat, care, levels, Brain memory, voice. Install venda; kooduthal features Android app-il undu.",
   "nav_creator": "Creator",
   "nav_suggestions": "Suggestions",
-  "nav_install": "Install",
+  "nav_install": "Use Neelu",
   "hero_eyebrow": "● Online · Malayali AI Friend",
   "hero_title": "Hai, njan <span class=\"grad\">Neelu</span>",
   "hero_tagline": "Memory ulla ninte live Malayali friend.<br><span>Aval ninne orkkum, Malayalam samsaarikkum, gently ninne check cheyyum, nee care cheythaal level up aakum.</span>",
   "hero_created": "Undaakkiyathu <strong>Aabith</strong>",
   "hero_chat_btn": "Neelu-vinodu Chat Cheyyu",
-  "hero_install_btn": "GitHub-il Ninnu Install Cheyyu",
+  "hero_install_btn": "Android App — Coming Soon",
   "android_badge": "Android App — Coming Soon",
   "apk_btn": "Android App — Coming Soon",
   "apk_note": "Android app coming soon. Flutter version in progress — use Neelu in your browser now.",
@@ -523,17 +497,17 @@ const I18N = {
   "creator_eyebrow": "// Aaraanu Undaakkiyathu",
   "creator_title": "Undaakkiyathu Aabith",
   "creator_p": "Cinema edits, typography, posters ennivayude pinnile visual creator-um video editor-um aanu Aabith. Oru Malayalikku avante bhaashayil samsaarikkunna, avane orkkunna, avanodu koode valarunna oru AI friend venam ennu karuthi aanu avan Neelu-vine undaakkiyathu — offline-il care game aayi, online-il smart assistant aayi.",
-  "github_repo": "GitHub Repo",
+  "creator_use_btn": "Use Neelu",
   "whats_new_title": "{version}-il puthiyathu enthellam",
-  "whats_new_text": "Chat overlap fix aayi, floating avatar bubble avalude koode neengum, keyboard varumbol tab bar marayum, Gemini key errors ippo clear aayi parayum, Word Chain / Movie Guess / Number Puzzle kalikkam, password-encrypted backup, web app home screen-ilekku add cheyyam. First Version Core Friend — Created by Aabith.",
-  "tutorial_title": "GitHub-il Ninnu Neelu Install Cheyyu (Web Version)",
+  "whats_new_text": "Puthiya pink 2D Neelu avatar, simple chat (copy/retry/reactions), feedback copy + Instagram vazhi, cheriya game/care fixes. First Version Core Friend — Created by Aabith.",
+  "tutorial_title": "Browser-il Neelu Use Cheyyu (Web Version)",
   "voice_cmd_title": "Try cheyyenda commands — voice allenkil text",
   "voice_cmd_note": "Parayaam allenkil type cheyyaam — app controls randu vazhiyum work cheyyum. Mic tap cheyyu, Manglish-ilo Malayalam-ilo samsaarikkuka, text check cheythu send cheyyu.",
   "xp_title": "XP engane kittum",
   "games_title": "Basic mini games",
   "routine_title": "Daily routine ≈ 85 XP",
   "routine_li1": "Divasam muzhuvan care actions — 30 XP vare",
-  "routine_li2": "Oro mini game-um 3 pravashyam jayikkuka — 45 XP vare",
+  "routine_li2": "6 mini games-um one time jayikkuka — 30 XP",
   "routine_li3": "Daily missions — 12 XP",
   "routine_li4": "10 unique chat messages — 10 XP",
   "routine_note": "Aa speed-il: Lv.2 randu divasam kondu, Lv.4 Max Neelu oru aazhcha nalla care kondu.",
@@ -568,18 +542,19 @@ const I18N = {
   "license_line": "License: personal, non-commercial use mathram. Rename, republish, sell cheyyan paadilla. Created by Aabith — credit nilanirthanam.",
   "sugg_eyebrow": "// Suggestions & Comments",
   "sugg_title": "Neelu-vinu Enthenkilum Suggest Cheyyu",
-  "sugg_intro": "Oru idea, comment, allenkil fix cheyyenda enthenkilum undo? Ivide ezhuthu — submit cheythaal GitHub thurakkum, ninte suggestion Neelu-vinte repo-yil oru <strong>issue</strong> aayi pre-fill cheythirikkum. Post cheyyan <strong>free GitHub account</strong> venam, post cheythaal <strong>ellaavarkkum vaayikkaam</strong>, discussion-il cherukayum cheyyaam. Ee website onnum store cheyyilla.",
+  "sugg_intro": "Oru idea, comment, allenkil fix cheyyenda enthenkilum undo? Ivide ezhuthi <strong>Suggestion Copy Cheyyu</strong> amarthu — ninte device-il copy aakum, pinne <strong>Instagram-il @its.me_aabith_-inu</strong> paste cheythu ayakkam. Ee website onnum store/post cheyyilla.",
   "sugg_name_label": "Ninte peru (optional)",
   "sugg_name_placeholder": "Ninte peru...",
   "sugg_text_label": "Ninte suggestion",
   "sugg_text_placeholder": "Neelu-vinu aduthathu enthu kittanam? Enthu ishtappettu, allenkil enthu thetti?...",
-  "sugg_submit": "GitHub-il Suggestion Post Cheyyu",
-  "sugg_see_all": "Ella Suggestions-um Kaanu",
+  "sugg_submit": "Suggestion Copy Cheyyu",
+  "sugg_see_all": "Instagram-il @its.me_aabith_-inu Message Ayakku",
   "sugg_error": "Aadyam ninte suggestion ezhuthu — box empty aakaan paadilla.",
-  "sugg_warning": "Public warning: suggestions GitHub-il publicly post cheyyum, ellaavarkkum vaayikkaam. Ninte phone number, password, API key, mattu private details ivide orikkalum share cheyyaruthu. Maximum 1000 characters.",
+  "sugg_warning": "Ninte suggestion ninte device-il mathram copy aakum — ivide ninnu onnum post aavilla. Ennaalum phone number, password, API key share cheyyaruthu. Maximum 1000 characters.",
   "sugg_too_long": "Ninte suggestion valare neelam kooduthal aanu — 1000 characters-inu thazhe nirthu.",
+  "sugg_copied": "Copy cheythu! Instagram-il @its.me_aabith_-inu paste cheyyu.",
   "unlocks": "Unlocks:",
-  "game_xp": "<strong>XP:</strong> divasathe aadyathe 3 jayangalukku 15 / 10 / 5.",
+  "game_xp": "<strong>XP:</strong> innu 6 games-um one time jayichaal 30 XP.",
   "marquee": [
    "LIVE FRIEND",
    "BRAIN OF NEELU",
@@ -601,38 +576,12 @@ const I18N = {
    ]
   ],
   "steps": [
-   [
-    "GitHub repo thurakku",
-    "github.com/its-me-aabith/neelu-malayali-ai-friend"
-   ],
-   [
-    "Neelu download cheyyu",
-    "Code → Download ZIP, extract cheyyu, allenkil repo git clone cheyyu."
-   ],
-   [
-    "Requirements install cheyyu",
-    "Folder terminal-il: <code>pip install -r requirements.txt</code>"
-   ],
-   [
-    "Gemini key add cheyyu",
-    ".env.example .env aakki copy cheythu <code>GEMINI_API_KEY</code> add cheyyu. Optional aanu — offline athillathe work cheyyum. Key orikkalum share cheyyaruthu."
-   ],
-   [
-    "App run cheyyu",
-    "<code>python app.py</code>"
-   ],
-   [
-    "Browser-il thurakku",
-    "<code>127.0.0.1:5000</code> poku — mic-inu Chrome aanu best."
-   ],
-   [
-    "Login cheyyu",
-    "Ninte peru vechu login cheyyu. Creator eppozhum Aabith thanne. Venamenkil fingerprint/PIN lock set cheyyu."
-   ],
-   [
-    "Mode choose cheyyu",
-    "Care-um level-up-um aanel Offline, chat-um talk-um aanel Online."
-   ]
+   ["Use Neelu amarthu", "Neelu browser-il thanne thurakkum — install venda."],
+   ["Login", "Ninte peru vechu login cheyyu. Creator eppozhum Aabith."],
+   ["Home screen-ilekku add cheyyu (optional)", "Browser menu → Add to Home Screen, Neelu app pole thurakkum."],
+   ["Gemini key add cheyyu (optional)", "Settings → online chat-inu swantham free Gemini API key paste cheyyu. Athu ninte device-il mathram nilkkum. Key share cheyyaruthu."],
+   ["Mode choose cheyyu", "Offline care + level up, Online chat + samsaaram."],
+   ["Android app", "Coming soon — Flutter version undaakkunnu. Ippo browser-il Neelu use cheyyu."]
   ],
   "commands": [
    "YouTube thurakku",
@@ -787,8 +736,8 @@ const I18N = {
       "Oro reply-kkum simple copy-um retry-um — retry vere oru answer undaakkum."
      ],
      [
-      "Swipe-to-Reply & Reactions",
-      "WhatsApp-style swipe-to-reply-um emoji reactions-um. Chilappol Neelu context anusarichu react cheyyum."
+      "Copy, Retry & Reactions",
+      "Neelu-vinte replies copy/retry cheyyam, message long-press cheythaal emoji reactions. Chilappol Neelu context anusarichu react cheyyum."
      ],
      [
       "Gemini Chat — Ninte Swantham Key",
@@ -965,7 +914,7 @@ const I18N = {
   "hero_tagline": "ഓർമ്മയുള്ള നിന്റെ ലൈവ് മലയാളി ഫ്രണ്ട്.<br><span>അവൾ നിന്നെ ഓർക്കും, മലയാളം സംസാരിക്കും, സ്നേഹത്തോടെ നിന്നെ ചെക്ക് ചെയ്യും, നീ പരിചരിച്ചാൽ ലെവൽ അപ്പ് ആകും.</span>",
   "hero_created": "ഉണ്ടാക്കിയത് <strong>Aabith</strong>",
   "hero_chat_btn": "നീലുവിനോട് ചാറ്റ് ചെയ്യൂ",
-  "hero_install_btn": "GitHub-ൽ നിന്ന് ഇൻസ്റ്റാൾ ചെയ്യൂ",
+  "hero_install_btn": "Android App — Coming Soon",
   "android_badge": "Android App — Coming Soon",
   "apk_btn": "Android App — Coming Soon",
   "apk_note": "Android app coming soon. Flutter version in progress — use Neelu in your browser now.",
@@ -993,17 +942,17 @@ const I18N = {
   "creator_eyebrow": "// ആരാണ് ഉണ്ടാക്കിയത്",
   "creator_title": "ഉണ്ടാക്കിയത് Aabith",
   "creator_p": "സിനിമ എഡിറ്റുകൾ, ടൈപ്പോഗ്രഫി, പോസ്റ്ററുകൾ എന്നിവയുടെ പിന്നിലെ വിഷ്വൽ ക്രിയേറ്ററും വീഡിയോ എഡിറ്ററുമാണ് Aabith. ഒരു മലയാളിക്ക് അവന്റെ ഭാഷയിൽ സംസാരിക്കുന്ന, അവനെ ഓർക്കുന്ന, അവനോട് കൂടെ വളരുന്ന ഒരു AI ഫ്രണ്ട് വേണമെന്ന് കരുതിയാണ് അവൻ നീലുവിനെ ഉണ്ടാക്കിയത് — ഓഫ്‌ലൈനിൽ കെയർ ഗെയിമായി, ഓൺലൈനിൽ സ്മാർട്ട് അസിസ്റ്റന്റായി.",
-  "github_repo": "GitHub റെപ്പോ",
+  "creator_use_btn": "Neelu ഉപയോഗിക്കൂ",
   "whats_new_title": "{version}-ൽ പുതിയത് എന്തെല്ലാം",
-  "whats_new_text": "ചാറ്റ് ഓവർലാപ്പ് പരിഹരിച്ചു, ഫ്ലോട്ടിംഗ് അവതാർ ബബിൾ അവളോടൊപ്പം നീങ്ങും, കീബോർഡ് വരുമ്പോൾ ടാബ് ബാർ മറയും, Gemini കീ പിശകുകൾ ഇപ്പോൾ വ്യക്തമായി പറയും, Word Chain / Movie Guess / Number Puzzle കളിക്കാം, പാസ്‌വേഡ് എൻക്രിപ്റ്റ് ചെയ്ത ബാക്കപ്പ്, വെബ് ആപ്പ് ഹോം സ്ക്രീനിലേക്ക് ചേർക്കാം. ഫസ്റ്റ് വേർഷൻ കോർ ഫ്രണ്ട് — ആബിത് സൃഷ്ടിച്ചത്.",
-  "tutorial_title": "GitHub-ൽ നിന്ന് Neelu ഇൻസ്റ്റാൾ ചെയ്യൂ (വെബ് പതിപ്പ്)",
+  "whats_new_text": "പുതിയ പിങ്ക് 2D Neelu അവതാർ, ലളിതമായ ചാറ്റ് (copy/retry/reactions), feedback copy + Instagram വഴി, ചെറിയ game/care പരിഹാരങ്ങൾ. First Version Core Friend — Created by Aabith.",
+  "tutorial_title": "ബ്രൗസറിൽ Neelu ഉപയോഗിക്കൂ (വെബ് പതിപ്പ്)",
   "voice_cmd_title": "ശ്രമിക്കേണ്ട കമാൻഡുകൾ — വോയ്സ് അല്ലെങ്കിൽ ടെക്സ്റ്റ്",
   "voice_cmd_note": "പറയാം അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യാം — ആപ്പ് കൺട്രോളുകൾ രണ്ട് വഴിയും പ്രവർത്തിക്കും. മൈക്ക് ടാപ്പ് ചെയ്യൂ, മംഗ്ലീഷിലോ മലയാളത്തിലോ സംസാരിക്കൂ, ടെക്സ്റ്റ് ചെക്ക് ചെയ്ത് അയക്കൂ.",
   "xp_title": "XP എങ്ങനെ കിട്ടും",
   "games_title": "ബേസിക് മിനി ഗെയിമുകൾ",
   "routine_title": "ദൈനംദിന റൂട്ടീൻ ≈ 85 XP",
   "routine_li1": "ദിവസം മുഴുവൻ പരിചരണ പ്രവർത്തനങ്ങൾ — 30 XP വരെ",
-  "routine_li2": "ഓരോ മിനി ഗെയിമും 3 പ്രാവശ്യം ജയിക്കൂ — 45 XP വരെ",
+  "routine_li2": "6 മിനി ഗെയിമുകളും ഒരു തവണ ജയിക്കൂ — 30 XP",
   "routine_li3": "ഡെയ്ലി മിഷനുകൾ — 12 XP",
   "routine_li4": "10 യുണീക്ക് ചാറ്റ് മെസ്സേജുകൾ — 10 XP",
   "routine_note": "ആ വേഗത്തിൽ: Lv.2 രണ്ട് ദിവസം കൊണ്ട്, Lv.4 Max Neelu ഒരാഴ്ച നല്ല പരിചരണം കൊണ്ട്.",
@@ -1038,18 +987,19 @@ const I18N = {
   "license_line": "ലൈസൻസ്: വ്യക്തിഗത, വാണിജ്യേതര ഉപയോഗം മാത്രം. പേര് മാറ്റാനോ വീണ്ടും പ്രസിദ്ധീകരിക്കാനോ വിൽക്കാനോ പാടില്ല. Created by Aabith — ക്രെഡിറ്റ് നിലനിർത്തണം.",
   "sugg_eyebrow": "// നിർദ്ദേശങ്ങളും അഭിപ്രായങ്ങളും",
   "sugg_title": "നീലുവിന് എന്തെങ്കിലും നിർദ്ദേശിക്കൂ",
-  "sugg_intro": "ഒരു ആശയം, അഭിപ്രായം, അല്ലെങ്കിൽ ശരിയാക്കേണ്ട എന്തെങ്കിലും ഉണ്ടോ? ഇവിടെ എഴുതൂ — സമർപ്പിച്ചാൽ GitHub തുറക്കും, നിന്റെ നിർദ്ദേശം നീലുവിന്റെ റെപ്പോയിൽ ഒരു <strong>issue</strong> ആയി മുൻകൂട്ടി നിറച്ചിരിക്കും. പോസ്റ്റ് ചെയ്യാൻ <strong>സൗജന്യ GitHub അക്കൗണ്ട്</strong> വേണം, പോസ്റ്റ് ചെയ്താൽ <strong>എല്ലാവർക്കും വായിക്കാം</strong>, ചർച്ചയിൽ ചേരുകയും ചെയ്യാം. ഈ വെബ്സൈറ്റ് ഒന്നും സൂക്ഷിക്കുന്നില്ല.",
+  "sugg_intro": "ഒരു ആശയം, അഭിപ്രായം, അല്ലെങ്കിൽ ശരിയാക്കേണ്ട എന്തെങ്കിലും ഉണ്ടോ? ഇവിടെ എഴുതി <strong>നിർദ്ദേശം പകർത്തൂ</strong> അമർത്തൂ — നിന്റെ ഉപകരണത്തിൽ പകർത്തും, പിന്നെ <strong>Instagram-ൽ @its.me_aabith_-ന്</strong> പേസ്റ്റ് ചെയ്ത് അയക്കാം. ഈ വെബ്സൈറ്റ് ഒന്നും സൂക്ഷിക്കുകയോ പോസ്റ്റ് ചെയ്യുകയോ ഇല്ല.",
   "sugg_name_label": "നിന്റെ പേര് (ഓപ്ഷണൽ)",
   "sugg_name_placeholder": "നിന്റെ പേര്...",
   "sugg_text_label": "നിന്റെ നിർദ്ദേശം",
   "sugg_text_placeholder": "നീലുവിന് അടുത്തത് എന്ത് കിട്ടണം? എന്ത് ഇഷ്ടപ്പെട്ടു, അല്ലെങ്കിൽ എന്ത് തെറ്റി?...",
-  "sugg_submit": "GitHub-ൽ നിർദ്ദേശം പോസ്റ്റ് ചെയ്യൂ",
-  "sugg_see_all": "എല്ലാ നിർദ്ദേശങ്ങളും കാണൂ",
+  "sugg_submit": "നിർദ്ദേശം പകർത്തൂ",
+  "sugg_see_all": "Instagram-ൽ @its.me_aabith_-ന് സന്ദേശം അയക്കൂ",
   "sugg_error": "ആദ്യം നിന്റെ നിർദ്ദേശം എഴുതൂ — ബോക്സ് ശൂന്യമാകാൻ പാടില്ല.",
-  "sugg_warning": "പൊതു മുന്നറിയിപ്പ്: നിർദ്ദേശങ്ങൾ GitHub-ൽ പരസ്യമായി പോസ്റ്റ് ചെയ്യും, എല്ലാവർക്കും വായിക്കാം. നിന്റെ ഫോൺ നമ്പർ, പാസ്‌വേഡ്, API കീ, മറ്റ് സ്വകാര്യ വിവരങ്ങൾ ഇവിടെ ഒരിക്കലും പങ്കിടരുത്. പരമാവധി 1000 അക്ഷരങ്ങൾ.",
+  "sugg_warning": "നിന്റെ നിർദ്ദേശം നിന്റെ ഉപകരണത്തിൽ മാത്രം പകർത്തും — ഇവിടെ നിന്ന് ഒന്നും പോസ്റ്റ് ആവില്ല. എന്നാലും ഫോൺ നമ്പർ, പാസ്‌വേഡ്, API കീ പങ്കിടരുത്. പരമാവധി 1000 അക്ഷരങ്ങൾ.",
   "sugg_too_long": "നിന്റെ നിർദ്ദേശം വളരെ നീളമുള്ളതാണ് — 1000 അക്ഷരങ്ങൾക്ക് താഴെ നിർത്തൂ.",
+  "sugg_copied": "പകർത്തി! Instagram-ൽ @its.me_aabith_-ന് പേസ്റ്റ് ചെയ്യൂ.",
   "unlocks": "അൺലോക്ക്:",
-  "game_xp": "<strong>XP:</strong> ദിവസത്തെ ആദ്യത്തെ 3 ജയങ്ങൾക്ക് 15 / 10 / 5.",
+  "game_xp": "<strong>XP:</strong> ഇന്ന് 6 ഗെയിമുകളും ഒരു തവണ ജയിച്ചാൽ 30 XP.",
   "marquee": [
    "ലൈവ് ഫ്രണ്ട്",
    "BRAIN OF NEELU",
@@ -1071,38 +1021,12 @@ const I18N = {
    ]
   ],
   "steps": [
-   [
-    "GitHub റെപ്പോ തുറക്കൂ",
-    "github.com/its-me-aabith/neelu-malayali-ai-friend"
-   ],
-   [
-    "Neelu ഡൗൺലോഡ് ചെയ്യൂ",
-    "Code → Download ZIP, എക്സ്ട്രാക്റ്റ് ചെയ്യൂ, അല്ലെങ്കിൽ റെപ്പോ git clone ചെയ്യൂ."
-   ],
-   [
-    "ആവശ്യകതകൾ ഇൻസ്റ്റാൾ ചെയ്യൂ",
-    "ഫോൾഡർ ടെർമിനലിൽ: <code>pip install -r requirements.txt</code>"
-   ],
-   [
-    "Gemini കീ ചേർക്കൂ",
-    ".env.example .env ആക്കി പകർത്തി <code>GEMINI_API_KEY</code> ചേർക്കൂ. ഓപ്ഷണൽ ആണ് — ഓഫ്‌ലൈൻ അതില്ലാതെ പ്രവർത്തിക്കും. കീ ഒരിക്കലും പങ്കിടരുത്."
-   ],
-   [
-    "ആപ്പ് റൺ ചെയ്യൂ",
-    "<code>python app.py</code>"
-   ],
-   [
-    "ബ്രൗസറിൽ തുറക്കൂ",
-    "<code>127.0.0.1:5000</code> പോകൂ — മൈക്കിന് Chrome ആണ് മികച്ചത്."
-   ],
-   [
-    "ലോഗിൻ ചെയ്യൂ",
-    "നിന്റെ പേര് വെച്ച് ലോഗിൻ ചെയ്യൂ. ക്രിയേറ്റർ എപ്പോഴും Aabith തന്നെ. വേണമെങ്കിൽ ഫിംഗർപ്രിന്റ്/PIN ലോക്ക് സെറ്റ് ചെയ്യൂ."
-   ],
-   [
-    "മോഡ് തിരഞ്ഞെടുക്കൂ",
-    "പരിചരണവും ലെവൽ-അപ്പും ആണെങ്കിൽ ഓഫ്‌ലൈൻ, ചാറ്റും സംസാരവും ആണെങ്കിൽ ഓൺലൈൻ."
-   ]
+   ["Use Neelu അമർത്തൂ", "Neelu ബ്രൗസറിൽ തന്നെ തുറക്കും — ഇൻസ്റ്റാൾ വേണ്ട."],
+   ["Login", "നിന്റെ പേര് വെച്ച് login ചെയ്യൂ. Creator എപ്പോഴും Aabith."],
+   ["Home screen-ലേക്ക് add ചെയ്യൂ (optional)", "Browser menu → Add to Home Screen, Neelu app പോലെ തുറക്കും."],
+   ["Gemini key add ചെയ്യൂ (optional)", "Settings → online chat-ന് സ്വന്തം free Gemini API key പേസ്റ്റ് ചെയ്യൂ. അത് നിന്റെ ഉപകരണത്തിൽ മാത്രം നിൽക്കും. Key പങ്കിടരുത്."],
+   ["Mode തിരഞ്ഞെടുക്കൂ", "Offline care + level up, Online chat + സംസാരം."],
+   ["Android app", "Coming soon — Flutter version ഉണ്ടാക്കുന്നു. ഇപ്പോൾ ബ്രൗസറിൽ Neelu ഉപയോഗിക്കൂ."]
   ],
   "commands": [
    "YouTube thurakku",
@@ -1257,8 +1181,8 @@ const I18N = {
       "ഓരോ മറുപടിക്കും ലളിതമായ copy-യും retry-യും — retry വേറൊരു ഉത്തരം ഉണ്ടാക്കും."
      ],
      [
-      "Swipe-to-Reply-യും റിയാക്ഷനുകളും",
-      "WhatsApp-ശൈലി swipe-to-reply-യും ഇമോജി റിയാക്ഷനുകളും. ചിലപ്പോൾ Neelu സന്ദർഭം അനുസരിച്ച് പ്രതികരിക്കും."
+      "Copy, Retry & റിയാക്ഷനുകൾ",
+      "Neelu-വിന്റെ മറുപടികൾ copy/retry ചെയ്യാം, സന്ദേശം long-press ചെയ്താൽ emoji reactions. ചിലപ്പോൾ Neelu സന്ദർഭം അനുസരിച്ച് പ്രതികരിക്കും."
      ],
      [
       "Gemini ചാറ്റ് — നിന്റെ സ്വന്തം കീ",
@@ -1483,21 +1407,18 @@ function demoHello(lang) {
   return d.hello.split("{wish}").join(wishPart(lang, new Date().getHours()).wish);
 }
 
-/* ---------- suggestions: pre-filled GitHub issue, nothing stored ---------- */
+/* ---------- suggestions: copied locally, nothing stored/posted ---------- */
 const SUGGESTION_MAX_CHARS = 1000;
 const SUGGESTION_NAME_MAX_CHARS = 60;
-function buildSuggestionUrl(name, suggestion) {
+function buildSuggestionText(name, suggestion) {
   const text = String(suggestion == null ? "" : suggestion).trim().slice(0, SUGGESTION_MAX_CHARS);
   if (!text) return null;
   const who = String(name == null ? "" : name).trim().slice(0, SUGGESTION_NAME_MAX_CHARS) || "Anonymous";
-  const title = "Suggestion from " + who;
-  const body = "Name: " + who + "\n\nSuggestion:\n" + text +
-    "\n\n---\nSent from the NEELU website suggestions form.";
-  return "https://github.com/its-me-aabith/neelu-malayali-ai-friend/issues/new?title=" +
-    encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+  return "Suggestion from " + who + "\n\n" + text +
+    "\n\n---\nSent from the NEELU website suggestions form (v" + APK_VERSION.replace(/^v/, "") + ").";
 }
 if (typeof module !== "undefined" && module.exports)
-  module.exports = { I18N, demoReply, demoHello, buildSuggestionUrl, SUGGESTION_MAX_CHARS, APK_VERSION, APK_SIZE, APK_URL };
+  module.exports = { I18N, demoReply, demoHello, buildSuggestionText, SUGGESTION_MAX_CHARS, APK_VERSION, APK_SIZE, APK_URL };
 
 /* ---------- DOM init (browser only) ---------- */
 if (typeof document !== "undefined") {
@@ -1650,14 +1571,21 @@ $("#suggestForm").onsubmit = (e) => {
     err.textContent = I18N[lang].sugg_too_long; err.hidden = false;
     $("#suggText").classList.add("invalid"); $("#suggText").focus(); return;
   }
-  const url = buildSuggestionUrl($("#suggName").value, $("#suggText").value);
-  if (!url) {
+  const text150 = buildSuggestionText($("#suggName").value, $("#suggText").value);
+  if (!text150) {
     err.textContent = I18N[lang].sugg_error; err.hidden = false;
     $("#suggText").classList.add("invalid"); $("#suggText").focus(); return;
   }
-  err.hidden = true;
   $("#suggText").classList.remove("invalid");
-  window.open(url, "_blank", "noopener");
+  const done150 = () => { err.textContent = I18N[lang].sugg_copied; err.hidden = false; };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text150).then(done150).catch(() => { err.textContent = text150; err.hidden = false; });
+  } else {
+    const ta = document.createElement("textarea");
+    ta.value = text150; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done150(); } catch { err.textContent = text150; err.hidden = false; }
+    ta.remove();
+  }
 };
 $("#suggText").addEventListener("input", () => {
   if ($("#suggText").value.trim()) {
@@ -1666,7 +1594,7 @@ $("#suggText").addEventListener("input", () => {
   }
 });
 
-/* APK download buttons (existing direct-release mechanism) */
+/* Android app: coming soon, no download yet */
 /* APK download removed v1.4.0 */
 
 const io = new IntersectionObserver((entries) => {

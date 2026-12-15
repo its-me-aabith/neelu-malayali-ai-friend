@@ -1,5 +1,5 @@
 "use strict";
-/* NEELU web mode (v1.4.0) — Created by Aabith.
+/* NEELU web mode (v1.5.0) — Created by Aabith.
    Loaded before app.js in docs/app/ only (never in the Android APK).
    - window.ZELLA_WEB routes Android-only features to an honest popup
      with the Android download instead of dead/fake behaviour.
@@ -125,7 +125,7 @@ window.ZELLA_APK_URL =
       });
   } catch (e) {}
 
-  /* ---------- /api/* has no server on GitHub Pages: answer offline ----------
+  /* ---------- /api/* has no server on static hosting: answer offline ----------
      Same approach as the Android shell, so the local brain / own-key
      Gemini path in app.js is used and nothing fakes a server reply. */
   var realFetch = window.fetch ? window.fetch.bind(window) : null;
