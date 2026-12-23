@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neelu-malayali-ai-friend.vercel.app/sitemap.xml

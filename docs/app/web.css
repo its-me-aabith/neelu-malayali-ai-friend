@@ -15,7 +15,7 @@ body.chat-open.web-kb-open #scrollBottomBtn{bottom:calc(82px + var(--web-kb,0px)
 body.web-kb-open #bottomNav{display:none}
 
 /* ---------- Android-only feature popup (auto-vanishes, web.js) ---------- */
-#webLimitPopup{position:fixed;left:50%;transform:translateX(-50%);z-index:94;
+#webLimitPopup{position:fixed;left:12px;right:12px;margin:0 auto;z-index:94;
   width:min(520px,calc(100vw - 24px));box-sizing:border-box;
   bottom:calc(104px + env(safe-area-inset-bottom));
   background:var(--glass);backdrop-filter:blur(20px);
@@ -37,6 +37,7 @@ body.chat-open #webLimitPopup{bottom:calc(176px + env(safe-area-inset-bottom) + 
 
 /* ---------- settings Android download card ---------- */
 #webDownloadCard .btn{text-align:center;text-decoration:none;display:inline-block}
+#webDownloadCard .web-dl-back{color:var(--text)}
 
 /* v1.4.0: download popup fully in viewport, close visible */
 #webLimitPopup{max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box}
@@ -49,3 +50,11 @@ body.kb-open #webLimitPopup{bottom:calc(16px + var(--kb-inset,0px))}
 body.chat-open.kb-open #screen-chat,body.chat-open.web-kb-open #screen-chat{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
 body.chat-open.kb-open #screen-chat .composer,body.chat-open.web-kb-open #screen-chat .composer{bottom:calc(10px + env(safe-area-inset-bottom))}
 body.kb-open #bottomNav{display:none!important}
+
+/* wake alarm banner: center without transform (rise animation overrides translateX, half-screen) */
+#wakeBanner{left:12px;right:12px;margin:0 auto;transform:none}
+
+/* v1.5.2: feedback buttons stacked full-width, no overlap, no blue link */
+.feedback-actions{display:flex;flex-direction:column;gap:.6rem}
+.feedback-actions .btn{width:100%;box-sizing:border-box;text-align:center;text-decoration:none;color:var(--text)}
+.feedback-actions .btn.primary{color:#fff}

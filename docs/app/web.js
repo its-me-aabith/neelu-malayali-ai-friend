@@ -158,7 +158,7 @@ window.ZELLA_APK_URL =
     popupEl.setAttribute("aria-live", "polite");
     popupEl.innerHTML =
       '<p class="web-limit-title"></p><p class="web-limit-text muted small"></p>' +
-      '<div class="row"><a class="btn primary web-limit-download" href="' + APK_URL + '"></a>' +
+      '<div class="row"><button class="btn primary web-limit-download" type="button"></button>' +
       '<button class="btn soft web-limit-close" type="button"></button></div>';
     document.body.appendChild(popupEl);
     popupEl.querySelector(".web-limit-close").onclick = hidePopup;
@@ -361,7 +361,7 @@ window.ZELLA_APK_URL =
     card.id = "webDownloadCard";
     card.innerHTML =
       '<b class="web-dl-title"></b><p class="muted small web-dl-text"></p>' +
-      '<div class="row"><a class="btn primary web-dl-btn" href="' + APK_URL + '"></a>' +
+      '<div class="row"><button class="btn primary web-dl-btn" type="button"></button>' +
       '<a class="btn soft web-dl-back" href="../"></a></div>';
     profile.appendChild(card);
     renderDownloadCard();
